@@ -39,3 +39,11 @@ Verifiche sulle fonti di Nostrano e sui modelli usati per generazione, distillaz
 - Obblighi di avviso solo se si ridistribuisce il modello stesso (non lo facciamo). Nessuna policy d'uso, nessun divieto di addestrare modelli concorrenti. Clausola di revoca in caso di cause per brevetti o copyright contro il modello: irrilevante per noi.
 - Il modello base (Ministral-3-8B-Instruct) è Apache-2.0. La scheda non aggiunge termini NVIDIA.
 - Conseguenza: i punteggi di Nemotron si possono pubblicare con qualunque licenza del dataset.
+
+## 10. Licenza di Setaccio (reranker) — positivo: Apache-2.0 (4/12/2026)
+
+- Modello base `DeepMount00/Italian-ModernBERT-base@36bd00d96b69`: **Apache-2.0** (metadati del repository). Il modello derivato può essere distribuito con Apache-2.0, conservando l'avviso di licenza e indicando le modifiche (affinamento come reranker).
+- Etichette di addestramento: logit di Nemotron-3.5-Rerank-8B (OpenMDW-1.1): gli output non hanno vincoli né obblighi (§3c). Il teacher non viene ridistribuito.
+- Domande generate da Qwen 3.8 27B (Apache-2.0): nessun vincolo sull'uso dell'output (§1).
+- Testi dei passaggi: Wikipedia (CC BY-SA 4.0) e Normattiva (CC BY 4.0). I pesi non contengono il dataset; se siano un "adattamento" di testi CC BY-SA resta una questione aperta, ma la prassi li considera non soggetti allo share-alike (§3b). Nella scheda del modello vanno indicati i dati di addestramento con le loro licenze e l'attribuzione di Normattiva.
+- Conseguenza: Setaccio si pubblica con **Apache-2.0**, con la scheda che dichiara base, teacher, dati e licenze.

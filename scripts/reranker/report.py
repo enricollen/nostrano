@@ -1,7 +1,8 @@
 """Reranker benchmark, step 3: table of every evaluated reranker + paired bootstrap of ours against each.
 
 Reads results/reranker/per_query/*.json and the first-stage numbers of the candidates; writes
-results/reranker/rapporto.md and results/reranker/bootstrap.json. Benchmark score = mean nDCG@10
+results/reranker/rapporto.md and results/reranker/bootstrap.json. Speed columns from
+results/reranker/velocita.json (scripts/reranker/speed.py), when present. Benchmark score = mean nDCG@10
 (NanoBEIR-it: mean of its 13 set means). "Esterni" = mean of the four public benchmarks;
 "giuridici" = NanoMuPLeR-it and JuriFindIT.
 """
@@ -19,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "m5"))
 from bootstrap import bootstrap  # noqa: E402
 
 PER_QUERY = Path("results/reranker/per_query")
+SPEED = Path("results/reranker/velocita.json")
 CANDIDATES = Path("/mnt/e/it-ir-data/reranker/candidates")
 BENCHES = ["test-A", "test-B", "NanoBEIR-it", "NanoMuPLeR-it", "JuriFindIT", "MLDR-it"]
 EXTERNAL = ["NanoBEIR-it", "NanoMuPLeR-it", "JuriFindIT", "MLDR-it"]
@@ -41,9 +43,11 @@ def main() -> None:
     parser.add_argument("--candidates", type=Path, default=CANDIDATES)
     parser.add_argument("--first-stage", default="BM25 + bge-m3")
     parser.add_argument("--out", type=Path, default=Path("results/reranker"))
+    parser.add_argument("--speed", type=Path, default=SPEED)
     parser.add_argument("--top", type=int, help="only print the names of the N best other models (external mean)")
     args = parser.parse_args()
     models = {p.stem: json.loads(p.read_text()) for p in sorted(args.per_query.glob("*.json"))}
+    speed = json.loads(args.speed.read_text()) if args.speed.exists() else {}
     first = {}
     for b in BENCHES:
         path = args.candidates / f"{b}.json"
@@ -62,17 +66,24 @@ def main() -> None:
     lines = ["# Setaccio: confronto con i reranker esistenti", "",
              f"nDCG@10 dopo il riordino dei primi 50 candidati ({args.first_stage}, RRF), stessi candidati per tutti; "
              "input troncati a 512 token. Esterni = media dei 4 benchmark pubblici; giuridici = NanoMuPLeR-it e "
-             "JuriFindIT. Test A/B sono i nostri (in dominio per il nostro modello e per il teacher Nemotron-8B).", "",
-             "| Modello | Gruppo | Anno | Parametri (M) | Coppie/s | " + " | ".join(BENCHES) +
-             " | Esterni | Giuridici |", "|" + "---|" * (len(BENCHES) + 7)]
-    lines.append(f"| primo stadio ({args.first_stage}) | | | | | " +
+             "JuriFindIT. Test A/B sono i nostri (in dominio per il nostro modello e per il teacher Nemotron-8B). "
+             "Pesi in bf16 per tutti. Velocità alla pari (scripts/reranker/speed.py): GPU = coppie al secondo "
+             "in bf16, stesso campione di 5.000 coppie e stesso batch (32), RTX 3090; CPU = secondi per "
+             "riordinare i 50 candidati di una domanda, float32, 8 thread, mediana su 10 domande (solo modelli "
+             "fino a ~650M). jina-reranker-v3 è listwise (tutti i candidati in un solo input): "
+             "la sua velocità non è confrontabile coppia per coppia.", "",
+             "| Modello | Gruppo | Anno | Parametri (M) | GPU coppie/s | CPU s/domanda | " + " | ".join(BENCHES) +
+             " | Esterni | Giuridici |", "|" + "---|" * (len(BENCHES) + 8)]
+    lines.append(f"| primo stadio ({args.first_stage}) | | | | | | " +
                  " | ".join(f"{first.get(b, float('nan')):.3f}" for b in BENCHES) +
                  f" | {np.mean([first[b] for b in EXTERNAL]):.3f} | {np.mean([first[b] for b in LEGAL]):.3f} |"
                  if all(b in first for b in BENCHES) else "")
     for name, m, score, ext, legal in rows:
         bold = "**" if name == args.ours else ""
+        gpu = speed.get(name, {}).get("cuda", {}).get("coppie_al_secondo")
+        cpu = speed.get(name, {}).get("cpu", {}).get("ms_per_query_mediana")
         lines.append(f"| {bold}{name}{bold} | {m['gruppo']} | {m['anno']} | {m['parametri'] / 1e6:.0f} | "
-                     f"{m['coppie_al_secondo']:.0f} | " + " | ".join(f"{score.get(b, float('nan')):.3f}" for b in BENCHES)
+                     f"{'' if gpu is None else f'{gpu:.0f}'} | {'' if cpu is None else f'{cpu / 1000:.1f}'} | " + " | ".join(f"{score.get(b, float('nan')):.3f}" for b in BENCHES)
                      + f" | {ext:.3f} | {legal:.3f} |")
     results = {}
     if args.ours in models:

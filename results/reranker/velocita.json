@@ -1,0 +1,297 @@
+{
+  "setaccio-v1": {
+    "cuda": {
+      "coppie_al_secondo": 312.5,
+      "memoria_picco_gb": 0.63,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7596,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "setaccio-v2": {
+    "cuda": {
+      "coppie_al_secondo": 303.7,
+      "memoria_picco_gb": 0.63,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7623,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "modernbert-it-lighton": {
+    "cuda": {
+      "coppie_al_secondo": 311.7,
+      "memoria_picco_gb": 0.63,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7512,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "vincolle-bert-italian": {
+    "cuda": {
+      "coppie_al_secondo": 304.5,
+      "memoria_picco_gb": 0.63,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7530,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "bge-reranker-v2-m3-italian": {
+    "cuda": {
+      "coppie_al_secondo": 203.8,
+      "memoria_picco_gb": 1.41,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 17334,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "osiria-minilm-l12-italian": {
+    "cuda": {
+      "coppie_al_secondo": 995.7,
+      "memoria_picco_gb": 0.2,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 1769,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "bert-multilingual-msmarco": {
+    "cuda": {
+      "coppie_al_secondo": 564.2,
+      "memoria_picco_gb": 0.59,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 5270,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "mmarco-mMiniLMv2-L12": {
+    "cuda": {
+      "coppie_al_secondo": 926.3,
+      "memoria_picco_gb": 0.36,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 1680,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "bge-reranker-large": {
+    "cuda": {
+      "coppie_al_secondo": 204.2,
+      "memoria_picco_gb": 1.4,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 17313,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "bge-reranker-v2-m3": {
+    "cuda": {
+      "coppie_al_secondo": 207.8,
+      "memoria_picco_gb": 1.41,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 17378,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "jina-reranker-v2-multilingual": {
+    "cuda": {
+      "coppie_al_secondo": 462.3,
+      "memoria_picco_gb": 1.07,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 6377,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "gte-multilingual-reranker": {
+    "cuda": {
+      "coppie_al_secondo": 405.0,
+      "memoria_picco_gb": 0.96,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7339,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "horizon-multilingual-small": {
+    "cuda": {
+      "coppie_al_secondo": 520.7,
+      "memoria_picco_gb": 0.48,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 3490,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "horizon-multilingual-base": {
+    "cuda": {
+      "coppie_al_secondo": 294.4,
+      "memoria_picco_gb": 0.95,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 7856,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "mxbai-rerank-base-v2": {
+    "cuda": {
+      "coppie_al_secondo": 131.4,
+      "memoria_picco_gb": 1.49,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 23544,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "qwen3-reranker-0.6b": {
+    "cuda": {
+      "coppie_al_secondo": 83.1,
+      "memoria_picco_gb": 1.54,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 35815,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "jina-reranker-v3": {
+    "cuda": {
+      "coppie_al_secondo": 13.7,
+      "memoria_picco_gb": 8.82,
+      "precisione": "bf16",
+      "batch": 32
+    },
+    "cpu": {
+      "ms_per_query_mediana": 86981,
+      "candidati_per_query": 50,
+      "precisione": "float32",
+      "batch": 32,
+      "thread": 8
+    }
+  },
+  "kalm-reranker-nano-r2": {
+    "cuda": {
+      "coppie_al_secondo": 159.9,
+      "memoria_picco_gb": 7.03,
+      "precisione": "bf16",
+      "batch": 32
+    }
+  },
+  "llama-nemotron-rerank-1b-v2": {
+    "cuda": {
+      "coppie_al_secondo": 62.1,
+      "memoria_picco_gb": 3.31,
+      "precisione": "bf16",
+      "batch": 32
+    }
+  },
+  "nemotron-3.5-rerank-1b": {
+    "cuda": {
+      "coppie_al_secondo": 69.5,
+      "memoria_picco_gb": 3.72,
+      "precisione": "bf16",
+      "batch": 32
+    }
+  },
+  "mxbai-rerank-large-v2": {
+    "cuda": {
+      "coppie_al_secondo": 45.9,
+      "memoria_picco_gb": 3.89,
+      "precisione": "bf16",
+      "batch": 32
+    }
+  },
+  "zerank-1-small": {
+    "cuda": {
+      "coppie_al_secondo": 18.5,
+      "memoria_picco_gb": 6.96,
+      "precisione": "bf16",
+      "batch": 32
+    }
+  }
+}

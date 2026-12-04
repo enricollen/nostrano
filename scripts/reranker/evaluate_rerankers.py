@@ -3,8 +3,8 @@
 Per model: the score of each (query, candidate) pair, then per-query nDCG@10 (binary relevance) on
 every benchmark set, pairs per second and parameters. One file per model in
 results/reranker/per_query/<name>.json (skipped if present, so the run can be resumed or extended);
-a model that fails to load or score is logged and skipped. Inputs truncated to 512 tokens for every
-model.
+a model that fails to load or score is logged and skipped. Inputs truncated to 512 tokens and weights
+in bf16 for every model.
 
 Kinds: "ce" = sentence-transformers CrossEncoder (also the LLM rerankers that ship a template, which
 score logit(yes) - logit(no)); "jina" = jina-reranker-v3/v3.5 listwise model.rerank();
@@ -40,7 +40,7 @@ class Spec:
     repo: str
     kind: str = "ce"
     batch: int = 64
-    kwargs: dict = field(default_factory=dict)
+    kwargs: dict = field(default_factory=lambda: dict(BF16))
     year: int = 0
     group: str = ""
     large: bool = False  # 4B and up: evaluated only with --large (out of scope of the main comparison)
@@ -115,17 +115,17 @@ def _compat_xlm_roberta() -> None:
 class Scorer:
     """score(query, docs) -> one relevance score per document, higher = more relevant."""
 
-    def __init__(self, spec: Spec):
-        self.spec = spec
+    def __init__(self, spec: Spec, device: str = DEVICE, dtype: torch.dtype = torch.bfloat16):
+        self.spec, self.device = spec, device
         if spec.kind == "ce":
             from sentence_transformers import CrossEncoder
             _compat_xlm_roberta()
-            self.model = CrossEncoder(spec.repo, max_length=MAX_LENGTH, trust_remote_code=True, device=DEVICE,
-                                      model_kwargs=spec.kwargs)
+            self.model = CrossEncoder(spec.repo, max_length=MAX_LENGTH, trust_remote_code=True, device=device,
+                                      model_kwargs={**spec.kwargs, "dtype": dtype})
             self.params = sum(p.numel() for p in self.model.model.parameters())
         elif spec.kind == "jina":
             from transformers import AutoModel
-            self.model = AutoModel.from_pretrained(spec.repo, dtype="auto", trust_remote_code=True).to(DEVICE).eval()
+            self.model = AutoModel.from_pretrained(spec.repo, dtype=dtype, trust_remote_code=True).to(device).eval()
             self.params = sum(p.numel() for p in self.model.parameters())
         elif spec.kind == "nemotron-v2":
             from transformers import AutoModelForSequenceClassification, AutoTokenizer
@@ -133,7 +133,7 @@ class Scorer:
             if self.tok.pad_token is None:
                 self.tok.pad_token = self.tok.eos_token
             self.model = AutoModelForSequenceClassification.from_pretrained(
-                spec.repo, trust_remote_code=True, dtype=torch.bfloat16).to(DEVICE).eval()
+                spec.repo, trust_remote_code=True, dtype=dtype).to(device).eval()
             self.model.config.pad_token_id = self.tok.pad_token_id
             self.params = sum(p.numel() for p in self.model.parameters())
         else:
@@ -155,7 +155,7 @@ class Scorer:
         out = []
         for i in range(0, len(texts), self.spec.batch):
             enc = self.tok(texts[i:i + self.spec.batch], padding=True, truncation=True, max_length=MAX_LENGTH,
-                           return_tensors="pt").to(DEVICE)
+                           return_tensors="pt").to(self.device)
             out += self.model(**enc).logits[:, 0].float().cpu().tolist()
         return out
 
@@ -181,7 +181,7 @@ def evaluate(spec: Spec, benches: dict) -> dict:
         print(spec.name, bench, round(float(np.mean([np.mean(list(v.values())) for v in result[bench].values()])), 4),
               flush=True)
     seconds = time.time() - start
-    return {"modello": spec.repo, "gruppo": spec.group, "anno": spec.year, "parametri": scorer.params,
+    return {"modello": spec.repo, "gruppo": spec.group, "anno": spec.year, "parametri": scorer.params, "precisione": "bf16",
             "coppie_al_secondo": round(pairs / seconds, 1), "ndcg@10": result}
 
 

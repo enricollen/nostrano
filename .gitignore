@@ -89,6 +89,7 @@
 /results/reranker/*
 !/results/reranker/rapporto.md
 !/results/reranker/bootstrap.json
+!/results/reranker/velocita.json
 !/results/reranker/robustezza/
 /results/reranker/robustezza/*
 !/results/reranker/robustezza/rapporto.md
