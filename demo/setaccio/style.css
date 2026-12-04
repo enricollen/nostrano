@@ -18,6 +18,12 @@ a { color: var(--forest); text-underline-offset: 0.25em; font-weight: 650; }
 :focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; }
 h1, h2, h3, .ordinal { font-family: Georgia, "Times New Roman", serif; }
 
+.banner { margin: 0 0 clamp(0.75rem, 2vw, 1.25rem); }
+.banner img {
+  display: block; width: 480px; max-width: 92%; height: auto; margin: 0 auto;
+  border: 1px solid var(--line); border-radius: 12px;
+}
+
 .masthead {
   position: relative; isolation: isolate; overflow: hidden;
   padding: clamp(1.3rem, 4vw, 3rem);
@@ -28,7 +34,7 @@ h1, h2, h3, .ordinal { font-family: Georgia, "Times New Roman", serif; }
   background: radial-gradient(circle, #748572 0.85px, transparent 1px) 0 0 / 10px 10px;
   mask-image: linear-gradient(90deg, transparent, black); opacity: 0.5;
 }
-.eyebrow, .result-meta, .section-num {
+.result-meta, .section-num {
   color: var(--muted); font: 0.75rem/1.55 var(--mono); text-transform: uppercase; letter-spacing: 0.08em;
 }
 .masthead h1 { font-size: clamp(3.55rem, 9.5vw, 7.25rem); line-height: 0.98; letter-spacing: -0.07em; margin: 0.12em 0; }
