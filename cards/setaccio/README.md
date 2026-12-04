@@ -157,6 +157,12 @@ Measured on the same 5,000 (query, passage) pairs drawn from the benchmarks, wit
 
 Peak GPU memory for Setaccio at batch 32 is 0.6 GB.
 
+<div align="center">
+  <img src="https://huggingface.co/enricollen/setaccio-reranker-base/resolve/main/assets/quality_vs_cpu.png" alt="Quality against CPU cost of Italian rerankers" width="760">
+</div>
+
+Quality against CPU cost for the rerankers above (mean nDCG@10 on the four public benchmarks). The dashed line is the best quality reachable within each CPU budget, and Setaccio lies on it. Models above 650M parameters were not timed on CPU and are shown on the right by quality only.
+
 ## Training
 
 **Data.** The train split of Nostrano subsets A (retrieval) and B (reasoning): 65,787 queries, each with at least 10 hard negatives.

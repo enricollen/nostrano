@@ -216,6 +216,12 @@ The released counts are lower than the kept counts of [Filters](#filters) becaus
 
 ## Dataset creation
 
+<div align="center">
+  <img src="https://huggingface.co/datasets/enricollen/nostrano/resolve/main/assets/pipeline.png" alt="Nostrano pipeline" width="760">
+</div>
+
+A and B go through the cascade that mines and scores the hard negatives; D is judged by the generator on the mined candidates; C skips negative mining.
+
 ### Generation
 
 - **Model:** Qwen 3.8 27B (Apache-2.0), quantized `UD-Q4_K_XL`, served by llama.cpp. Thinking is off; output is constrained to a JSON schema and validated with Pydantic.

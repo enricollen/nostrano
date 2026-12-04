@@ -6,10 +6,12 @@ Run from the repository root:
 
 Writes paper/figures/pipeline.pdf and paper/figures/rerankers.pdf. The reranker numbers are read
 from results/reranker/rapporto.md, the report that also produces the tables of the paper.
+With --png DIR, PNG copies for the web (blog posts, model and dataset cards) are written to DIR.
 """
 
 from __future__ import annotations
 
+import argparse
 import re
 from pathlib import Path
 
@@ -21,6 +23,13 @@ from matplotlib.patches import FancyBboxPatch  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
+PNG_DIR = None
+
+
+def save(fig, name):
+    fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight", pad_inches=0.02, metadata={"CreationDate": None})
+    if PNG_DIR is not None:
+        fig.savefig(PNG_DIR / f"{name}.png", bbox_inches="tight", pad_inches=0.06, dpi=220, facecolor="white")
 
 plt.rcParams.update({
     "font.family": "DejaVu Sans",
@@ -123,7 +132,7 @@ def pipeline():
                                     linewidth=0.5, edgecolor=INK, facecolor=fill))
         ax.text(x + 0.3, -0.29, label, ha="left", va="center", fontsize=6.4, color=INK)
 
-    fig.savefig(OUT / "pipeline.pdf", bbox_inches="tight", pad_inches=0.02)
+    save(fig, "pipeline")
     plt.close(fig)
 
 
@@ -257,10 +266,15 @@ def rerankers():
             if box.x0 < frame.x0 + 1 or box.x1 > frame.x1 - 1 or box.y0 < frame.y0 + 1 or box.y1 > frame.y1 - 1:
                 print("label outside its panel:", text.get_text())
 
-    fig.savefig(OUT / "rerankers.pdf", bbox_inches="tight", pad_inches=0.02)
+    save(fig, "rerankers")
     plt.close(fig)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--png", type=Path, help="also write PNG copies to this directory")
+    PNG_DIR = parser.parse_args().png
+    if PNG_DIR is not None:
+        PNG_DIR.mkdir(parents=True, exist_ok=True)
     pipeline()
     rerankers()
