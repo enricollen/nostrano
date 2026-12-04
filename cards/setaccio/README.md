@@ -29,6 +29,8 @@ Setaccio ("sieve" in Italian) is a cross-encoder reranker for Italian. It reorde
 
 ## Usage
 
+[Try Setaccio in the browser](https://huggingface.co/spaces/enricollen/Setaccio-demo): edit the Italian passages, compare input and reranked order, and inspect tokenization and scores. The demo runs a quantized INT8 version locally in the browser, so its scores can differ from the original checkpoint.
+
 ### Sentence Transformers
 
 ```python

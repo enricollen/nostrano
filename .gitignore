@@ -64,6 +64,19 @@
 !/scripts/review/collect_test_review.py
 !/scripts/review/template_test.html
 
+# public Hugging Face demo
+!/demo/
+/demo/*
+!/demo/setaccio/
+/demo/setaccio/*
+!/demo/setaccio/index.html
+!/demo/setaccio/app.js
+!/demo/setaccio/worker.js
+!/demo/setaccio/examples.js
+!/demo/setaccio/style.css
+!/demo/setaccio/export_onnx.py
+!/demo/setaccio/README.md
+
 # documents
 !/cards/
 /cards/*

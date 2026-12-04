@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo di Setaccio: prova il riordino di passaggi in italiano, direttamente nel browser.">
+  <title>Setaccio — Laboratorio di ricerca</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <p class="eyebrow">Nostrano / Laboratorio di ricerca</p>
+      <h1>Setaccio<span>.</span></h1>
+      <p class="lede">Una domanda, più passaggi. Guarda come cambia l’ordine.</p>
+      <nav aria-label="Risorse">
+        <a href="https://huggingface.co/enricollen/setaccio-reranker-base" target="_blank" rel="noopener">Modello ↗</a>
+        <a href="https://huggingface.co/datasets/enricollen/nostrano" target="_blank" rel="noopener">Dataset ↗</a>
+        <a href="https://github.com/enricollen/nostrano/tree/main/demo/setaccio" target="_blank" rel="noopener">Codice ↗</a>
+      </nav>
+    </header>
+
+    <div class="bench">
+      <form id="rerank-form" class="panel inputs">
+        <h2><span class="section-num">01</span> Ingresso</h2>
+        <label for="preset">Prova un esempio</label>
+        <select id="preset"></select>
+        <label for="query">Domanda</label>
+        <textarea id="query" rows="2" maxlength="600" required></textarea>
+        <details>
+          <summary>Modifica il corpus <span id="passage-count"></span></summary>
+          <label for="corpus">Un passaggio per riga</label>
+          <textarea id="corpus" rows="9" maxlength="120040"></textarea>
+          <p class="note">Da 1 a 20 passaggi. Le righe vuote vengono ignorate.</p>
+        </details>
+        <button id="run" class="primary" type="submit" disabled>Riordina i passaggi <span aria-hidden="true">→</span></button>
+        <p class="note">Il primo utilizzo scarica il modello INT8 (~140 MB). Le domande e i passaggi restano nel browser.</p>
+        <noscript>Attiva JavaScript per provare Setaccio nel browser.</noscript>
+      </form>
+
+      <section class="panel output" aria-labelledby="ranking-heading">
+        <h2 id="ranking-heading"><span class="section-num">02</span> Ranking</h2>
+        <p id="status" role="status" aria-live="polite">Scegli una domanda e riordina per vedere i risultati.</p>
+        <progress id="progress" aria-label="Avanzamento" hidden></progress>
+        <ol id="results" class="results"></ol>
+        <details id="explanation" class="walkthrough" hidden>
+          <summary>Come nasce il punteggio</summary>
+          <div id="analysis"></div>
+        </details>
+      </section>
+    </div>
+    <footer>Setaccio base · 135M · variante INT8 nel browser. Esempi illustrativi, non consulenza legale.</footer>
+  </main>
+</body>
+</html>

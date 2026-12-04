@@ -13,6 +13,7 @@ Two resources for Italian information retrieval.
 |---|---|
 | Dataset (Hugging Face) | [`enricollen/nostrano`](https://huggingface.co/datasets/enricollen/nostrano) |
 | Reranker (Hugging Face) | [`enricollen/setaccio-reranker-base`](https://huggingface.co/enricollen/setaccio-reranker-base) |
+| Interactive demo | [Setaccio on Hugging Face Spaces](https://huggingface.co/spaces/enricollen/Setaccio-demo) |
 | Python package | `nostrano` |
 
 The cards in `cards/` describe data, training, evaluation and limitations. In the reports, the two reranker versions are `setaccio-v1` (teacher temperature 0.525) and `setaccio-v2` (sharper teacher, 0.36). The published model is v2.
@@ -31,6 +32,7 @@ The cards in `cards/` describe data, training, evaluation and limitations. In th
 | `scripts/pub/` | pre-release checks (benchmark contamination) |
 | `configs/` | sources, personas, prompts |
 | `cards/` | Hugging Face cards of the dataset and of the reranker |
+| `demo/setaccio/` | browser-only reranker demo and ONNX export |
 | `results/` | reports and comparison results (in Italian) |
 | `docs/licenze.md` | dataset and model licensing notes (in Italian) |
 
