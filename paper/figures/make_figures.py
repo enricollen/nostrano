@@ -42,80 +42,86 @@ RANK_FILL = "#dde8e0"
 
 # --------------------------------------------------------------------------- pipeline
 
-def box(ax, x, y, w, h, title, body, fill):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.08",
-                                linewidth=0.6, edgecolor=INK, facecolor=fill))
-    ax.text(x + w / 2, y + h - 0.13, title, ha="center", va="top", fontsize=7.2, fontweight="bold", color=INK)
-    ax.text(x + w / 2, y + h - 0.40, body, ha="center", va="top", fontsize=6.0, color=INK, linespacing=1.25)
+def panel(ax, x, y, w, h, fill, title, body, edge=INK, title_color=INK, dashed=False, size=6.4):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.015,rounding_size=0.07",
+                                linewidth=0.6, edgecolor=edge, facecolor=fill,
+                                linestyle=(0, (3, 2)) if dashed else "-"))
+    ax.text(x + w / 2, y + h - 0.1, title, ha="center", va="top", fontsize=7.4, fontweight="bold",
+            color=title_color)
+    ax.text(x + w / 2, y + h - 0.36, body, ha="center", va="top", fontsize=size, color=INK, linespacing=1.22)
 
 
-def arrow(ax, points):
-    xs, ys = zip(*points)
-    ax.plot(xs[:-1], ys[:-1], color=INK, linewidth=0.7, solid_capstyle="butt")
-    ax.annotate("", xy=points[-1], xytext=points[-2],
+def link(ax, start, end, label=None, label_side="above"):
+    ax.annotate("", xy=end, xytext=start,
                 arrowprops=dict(arrowstyle="-|>", color=INK, linewidth=0.7, mutation_scale=7, shrinkA=0, shrinkB=0))
+    if label:
+        mx, my = (start[0] + end[0]) / 2, (start[1] + end[1]) / 2
+        ax.text(mx, my + (0.07 if label_side == "above" else -0.07), label, ha="center",
+                va="bottom" if label_side == "above" else "top", fontsize=5.6, color=MUTED)
 
 
 def pipeline():
-    fig, ax = plt.subplots(figsize=(6.3, 3.55))
+    fig = plt.figure(figsize=(6.3, 3.25))
+    ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 10)
-    ax.set_ylim(0, 5.65)
+    ax.set_ylim(-0.42, 4.75)
     ax.axis("off")
 
-    w, h, gap = 2.3, 1.12, 0.25
-    xs = [0.02 + i * (w + gap) for i in range(4)]
-    y1, y2, y3 = 4.45, 2.6, 0.15
+    # lanes: A and B on top, D in the middle, C at the bottom
+    yab, yd, yc, lh = 3.0, 1.55, 0.1, 1.2
+    lanes = [(yab, "A, B"), (yd, "D"), (yc, "C")]
+    for y, name in lanes:
+        ax.add_patch(FancyBboxPatch((1.72, y - 0.08), 8.26, lh + 0.16, boxstyle="round,pad=0,rounding_size=0.06",
+                                    linewidth=0, facecolor="#f8f6ef", zorder=0))
 
-    row1 = [
-        ("Sources", "Italian Wikipedia\nNormattiva (legislation)\nnative Italian text", DATA_FILL),
-        ("Corpus", "33,617 passages\n120–350 words each\nno benchmark documents", DATA_FILL),
-        ("Generation", "Qwen 3.8 27B, local\nA and B per passage\nC per passage pair", LLM_FILL),
-        ("Filters", "faithfulness (LLM judge)\nretrievability, copying\nduplicates: 72,231 kept", LLM_FILL),
-    ]
-    row2 = [
-        ("Hybrid search", "BM25 and\nQwen3-Embedding-8B\nfused, top 100", RANK_FILL),
-        ("First stage", "bge-reranker-v2-m3\norders the positive\nand the top 50", RANK_FILL),
-        ("Teacher", "Nemotron-3.5-Rerank-8B\nscores the positive\nand the top 15", RANK_FILL),
-        ("Negatives", "drop if logit ≥ pos. − 0.5\nkeep the 10 hardest\nLLM relabel if < 5 left", LLM_FILL),
-    ]
-    for x, (title, body, fill) in zip(xs, row1):
-        box(ax, x, y1, w, h, title, body, fill)
-    for x, (title, body, fill) in zip(xs, row2):
-        box(ax, x, y2, w, h, title, body, fill)
-    for i in range(3):
-        arrow(ax, [(xs[i] + w, y1 + h / 2), (xs[i + 1], y1 + h / 2)])
-        arrow(ax, [(xs[i] + w, y2 + h / 2), (xs[i + 1], y2 + h / 2)])
-    # from the filters down to the hybrid search
-    mid = (y1 + y2 + h) / 2
-    arrow(ax, [(xs[3] + w / 2, y1), (xs[3] + w / 2, mid), (xs[0] + w / 2, mid), (xs[0] + w / 2, y2 + h)])
+    # stage headers
+    cols = {"gen": (1.85, 1.65), "filt": (3.75, 1.65), "mine": (5.65, 2.15), "out": (8.15, 1.75)}
+    for key, label in [("gen", "generate"), ("filt", "filter"), ("mine", "mine and score negatives"),
+                       ("out", "release")]:
+        x, w = cols[key]
+        ax.text(x + w / 2, 4.5, label, ha="center", va="center", fontsize=7.0, color=MUTED, style="italic")
 
-    # outputs
-    ow, oh, ogap = 1.88, 1.42, 0.15
-    outs = [
-        ("A  retrieval", "59,815 queries\n10 negatives each\nteacher logits"),
-        ("B  reasoning", "12,371 queries\none logical step\nexplanation, answer"),
-        ("C  conversations", "7,571 dialogues\n3 turns, full rewrites\nper-turn signals"),
-        ("D  decisions", "9,996 queries\nrelevance 0–3\n“contains the answer”"),
-        ("Splits", "by document\nLLM-reviewed test\n(another family)"),
-    ]
-    oxs = [0.02 + i * (ow + ogap) for i in range(5)]
-    for i, (x, (title, body)) in enumerate(zip(oxs, outs)):
-        fill = DATA_FILL if i < 4 else "#ffffff"
-        ax.add_patch(FancyBboxPatch((x, y3), ow, oh, boxstyle="round,pad=0.02,rounding_size=0.08",
-                                    linewidth=0.6 if i < 4 else 0.6, edgecolor=FOREST if i < 4 else INK,
-                                    facecolor=fill, linestyle="-" if i < 4 else (0, (3, 2))))
-        ax.text(x + ow / 2, y3 + oh - 0.15, title, ha="center", va="top", fontsize=7.2, fontweight="bold",
-                color=FOREST if i < 4 else INK)
-        ax.text(x + ow / 2, y3 + oh - 0.46, body, ha="center", va="top", fontsize=6.0, color=INK, linespacing=1.25)
-    mid2 = (y2 + y3 + oh) / 2
-    ax.plot([xs[3] + w / 2, xs[3] + w / 2], [y2, mid2], color=INK, linewidth=0.7)
-    ax.plot([oxs[0] + ow / 2, xs[3] + w / 2], [mid2, mid2], color=INK, linewidth=0.7)
-    for x in oxs[:4]:
-        ax.annotate("", xy=(x + ow / 2, y3 + oh + 0.02), xytext=(x + ow / 2, mid2),
-                    arrowprops=dict(arrowstyle="-|>", color=INK, linewidth=0.7, mutation_scale=7,
-                                    shrinkA=0, shrinkB=0))
-    ax.annotate("", xy=(oxs[4], y3 + oh / 2), xytext=(oxs[3] + ow, y3 + oh / 2),
-                arrowprops=dict(arrowstyle="-|>", color=INK, linewidth=0.7, mutation_scale=7, shrinkA=0, shrinkB=0))
+    # corpus spans all lanes
+    panel(ax, 0.02, yc, 1.5, yab + lh - yc, DATA_FILL, "Corpus",
+          "33,617\npassages\n\nWikipedia\n18,002\n\nNormattiva\n15,615\n\n120–350\nwords each\n\nbenchmark\ndocuments\nremoved")
+
+    gx, gw = cols["gen"]; fx, fw = cols["filt"]; mx, mw = cols["mine"]; ox, ow = cols["out"]
+    # A, B lane
+    panel(ax, gx, yab, gw, lh, LLM_FILL, "Qwen 3.8 27B", "2 A + 1 B questions\nper passage\n100,699 queries")
+    panel(ax, fx, yab, fw, lh, LLM_FILL, "Filters", "faithfulness (LLM)\ncopying, language\nretrievability\n72,231 kept")
+    panel(ax, mx, yab, mw, lh, RANK_FILL, "Cascade",
+          "hybrid search: top 100\nbge-reranker-v2-m3: top 15\nNemotron-Rerank-8B: logits\nmargin −0.5, 10 hardest")
+    panel(ax, ox, yab, ow, lh, DATA_FILL, "A and B",
+          "59,815 retrieval\n12,371 reasoning\n10 negatives each\nteacher logits", edge=FOREST, title_color=FOREST)
+    # D lane: the generator judges ten mined candidates per question
+    panel(ax, mx, yd, mw, lh, LLM_FILL, "Qwen 3.8 27B judges",
+          "10,000 questions\npositive + 9 negatives\nrelevance 0–3\n“contains the answer”")
+    panel(ax, ox, yd, ow, lh, DATA_FILL, "D", "9,996 queries\n10 candidates each\nsoft labels",
+          edge=FOREST, title_color=FOREST)
+    # C lane: conversations skip the negative mining
+    panel(ax, gx, yc, gw, lh, LLM_FILL, "Qwen 3.8 27B", "3-turn dialogue\nper passage pair\n15,383 dialogues")
+    panel(ax, fx, yc, fw, lh, RANK_FILL, "Filters", "rewrite finds its\npassage; question\nalone does not\n7,571 kept")
+    panel(ax, ox, yc, ow, lh, DATA_FILL, "C", "7,571 dialogues\nfull rewrites\nper-turn signals",
+          edge=FOREST, title_color=FOREST)
+
+    mid = lambda y: y + lh / 2  # noqa: E731
+    link(ax, (1.52, mid(yab)), (gx, mid(yab)))
+    link(ax, (1.52, mid(yc)), (gx, mid(yc)))
+    link(ax, (gx + gw, mid(yab)), (fx, mid(yab)))
+    link(ax, (fx + fw, mid(yab)), (mx, mid(yab)))
+    link(ax, (mx + mw, mid(yab)), (ox, mid(yab)))
+    link(ax, (mx + mw / 2, yab), (mx + mw / 2, yd + lh))
+    link(ax, (mx + mw, mid(yd)), (ox, mid(yd)))
+    link(ax, (gx + gw, mid(yc)), (fx, mid(yc)))
+    link(ax, (fx + fw, mid(yc)), (ox, mid(yc)), "no negative mining", "above")
+
+    # legend
+    for x, fill, label in [(1.85, LLM_FILL, "the generator (Qwen) writes or judges"),
+                           (5.25, RANK_FILL, "retrieval and reranking models"),
+                           (8.2, DATA_FILL, "data")]:
+        ax.add_patch(FancyBboxPatch((x, -0.36), 0.22, 0.14, boxstyle="round,pad=0,rounding_size=0.03",
+                                    linewidth=0.5, edgecolor=INK, facecolor=fill))
+        ax.text(x + 0.3, -0.29, label, ha="left", va="center", fontsize=6.4, color=INK)
 
     fig.savefig(OUT / "pipeline.pdf", bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)
@@ -150,7 +156,7 @@ NAMES = {
 OFFSETS = {
     "setaccio-v2": (-6, 6, "right"),
     "horizon-multilingual-base": (6, 6, "left"),
-    "horizon-multilingual-small": (-5, -6, "right"),
+    "horizon-multilingual-small": (4, -7, "left"),
     "bge-reranker-v2-m3": (-6, 6, "right"),
     "jina-reranker-v3": (0, -9, "center"),
     "qwen3-reranker-0.6b": (5, -2, "left"),
@@ -158,7 +164,7 @@ OFFSETS = {
     "bge-reranker-large": (5, -2, "left"),
     "bert-multilingual-msmarco": (-5, 3, "right"),
     "gte-multilingual-reranker": (4, -8, "left"),
-    "jina-reranker-v2-multilingual": (-5, -7, "right"),
+    "jina-reranker-v2-multilingual": (5, -6, "left"),
     "mmarco-mMiniLMv2-L12": (4, 7, "left"),
     "vincolle-bert-italian": (5, -2, "left"),
     "modernbert-it-lighton": (5, -4, "left"),
@@ -188,12 +194,12 @@ def rerankers():
     large = {k: v for k, v in rows.items() if v["cpu"] is None and k in NAMES}
 
     fig, (ax, side) = plt.subplots(1, 2, figsize=(6.3, 3.0), sharey=True,
-                                   gridspec_kw={"width_ratios": [4.6, 1.0], "wspace": 0.05})
+                                   gridspec_kw={"width_ratios": [4.4, 1.6], "wspace": 0.04})
     ax.set_xscale("log")
-    ax.set_xlim(1.2, 140)
+    ax.set_xlim(1.2, 260)
     ax.set_ylim(0.55, 0.745)
-    ax.set_xticks([2, 5, 10, 20, 50, 100])
-    ax.set_xticklabels(["2", "5", "10", "20", "50", "100"])
+    ax.set_xticks([2, 5, 10, 20, 50, 100, 200])
+    ax.set_xticklabels(["2", "5", "10", "20", "50", "100", "200"])
     ax.minorticks_off()
     ax.set_xlabel("CPU seconds to rerank 50 candidates (log scale, lower is better)")
     ax.set_ylabel("Mean nDCG@10, four public Italian benchmarks")
@@ -237,11 +243,19 @@ def rerankers():
     side.set_axisbelow(True)
     side.tick_params(axis="y", length=0)
     for key, v in sorted(large.items(), key=lambda kv: -kv[1]["public"]):
-        side.scatter(0.12, v["public"], s=marker(v["params"]), color=FOREST,
+        side.scatter(0.09, v["public"], s=marker(v["params"]), color=FOREST,
                      edgecolor=FOREST, linewidth=0.7, zorder=3)
         dy = {"nemotron-3.5-rerank-1b": 2.0, "llama-nemotron-rerank-1b-v2": 1.5, "zerank-1-small": -2.5}.get(key, 0)
-        side.annotate(f"{NAMES[key]}", (0.12, v["public"]), xytext=(6, dy), textcoords="offset points",
-                      ha="left", va="center", fontsize=5.9, color=INK)
+        side.annotate(f"{NAMES[key]}", (0.09, v["public"]), xytext=(5, dy), textcoords="offset points",
+                      ha="left", va="center", fontsize=6.0, color=INK)
+
+    renderer = fig._get_renderer()
+    for axis in (ax, side):
+        frame = axis.get_window_extent(renderer)
+        for text in axis.texts:
+            box = text.get_window_extent(renderer)
+            if box.x0 < frame.x0 + 1 or box.x1 > frame.x1 - 1 or box.y0 < frame.y0 + 1 or box.y1 > frame.y1 - 1:
+                print("label outside its panel:", text.get_text())
 
     fig.savefig(OUT / "rerankers.pdf", bbox_inches="tight", pad_inches=0.02)
     plt.close(fig)

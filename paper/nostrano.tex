@@ -207,9 +207,10 @@ each stage.
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/pipeline.pdf}
-\caption{The Nostrano pipeline. Copper boxes use the generator (Qwen 3.8 27B) as writer
-or judge; green boxes are the retrieval and reranking models that mine and score the
-negatives. Every stage ran on one RTX 3090.}
+\caption{The Nostrano pipeline. A and B go through the cascade that mines and scores the
+negatives; D is judged by the generator on the mined candidates; C skips negative mining.
+All four subsets are split by document, and the test splits of A, B and C are reviewed by
+an LLM of another family. Every stage ran on one RTX 3090.}
 \label{fig:pipeline}
 \end{figure}
 
