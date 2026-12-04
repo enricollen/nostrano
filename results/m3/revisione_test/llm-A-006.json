@@ -1,0 +1,466 @@
+{
+ "batch": "llm-A-006",
+ "esportato": "2026-11-27T16:08:03.411177+00:00",
+ "valutazioni": {
+  "A:normattiva:17G00222:p69:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2756351:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice solo che il titolo fu revocato e non assegnato, senza spiegarne il motivo. Query da riformulare, ad esempio chiedendo chi vinse il girone finale o cosa accadde al titolo.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:8702939:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2662375:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Le parole 'distanza anni luce stella Aquario' valgono per decine di stelle della costellazione, quindi la query non individua HD 200375. Servirebbero identificativi più specifici, come magnitudine 6,25 o nana bianco-gialla.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2364689:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:076U1026:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:20G00136:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9259954:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che Scamozzi progettò la chiesetta privata e il palazzo, non le sei cappelle. Come risultato per le parole chiave resta pertinente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:073U0731:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:099G0479:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:007G0224:p48:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:1909081:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:1809517:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:17G00222:p472:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:4190883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2928863:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:095G0011:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:092G0443:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:7740520:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:907415:p5:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:4193464:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9144318:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9452778:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:098G0451:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9157018:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:907415:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:070U0578:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:273880:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:24G00060:p29:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:8733249:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice che l'attore che sostituì Benassi aveva un 'nome ignoto' e morì pochi giorni dopo. La query presuppone un nome che il testo non fornisce (Emilio Baldanello fu un successivo sostituto, che non morì).",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2405549:p14:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:1971925:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:001G0007:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Chi può apportare le variazioni di bilancio è il Ministro del tesoro, non un 'ente statale'. Meglio 'Quale ministro è autorizzato...'.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:3229530:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:7581062:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9086147:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:4136501:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:1523989:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:090G0319:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9399512:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:3791263:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:15G00148:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:9804824:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:2950225:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:1499201:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:4956602:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:wiki:3591840:p15:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:25G00008:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  },
+  "A:normattiva:14G00174:p28:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:03.411177+00:00"
+  }
+ }
+}

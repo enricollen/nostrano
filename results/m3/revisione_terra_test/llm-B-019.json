@@ -1,0 +1,123 @@
+{
+ "batch": "llm-B-019",
+ "esportato": "2026-11-27T18:09:24.753791+00:00",
+ "valutazioni": {
+  "B:normattiva:005G0232:p130:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:normattiva:18G00074:p23:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il corrispettivo maturato è indicato esplicitamente; il testo non dice che senza il registro sia impossibile calcolarlo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:3744717:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:9777566:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:2796892:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Lo scopo di assicurarsi la Chiesa locale è dichiarato esplicitamente nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:normattiva:001G0490:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La destinazione dei riferimenti è riportata esplicitamente; la domanda non richiede un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:2548882:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:261464:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il pregiudizio presente fin dalla partenza è esplicito; il passaggio non precisa che la partenza fosse dalla Germania.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:wiki:4619668:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde",
+    "tipo"
+   ],
+   "nota": "Il testo dice che il secondo volume del prequel non era tradotto, non che l'intero prequel fosse indisponibile in italiano; non chiarisce inoltre l'attuale disponibilità in libreria. La domanda non richiede propriamente un confronto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  },
+  "B:normattiva:098G0261:p13:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La norma riguarda strumenti finanziari non ridenominati, non qualsiasi certificato. Non dice che il numero in lire diventi direttamente lo stesso numero in euro; inoltre prevede un numero illimitato, non necessariamente infinito, di cifre decimali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:24.753791+00:00"
+  }
+ }
+}

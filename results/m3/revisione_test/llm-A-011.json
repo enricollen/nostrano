@@ -1,0 +1,462 @@
+{
+ "batch": "llm-A-011",
+ "esportato": "2026-11-27T16:09:00.981006+00:00",
+ "valutazioni": {
+  "A:wiki:1911106:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:9157018:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:1366617:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:090G0069:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio parla di 'subentrante' che non sottoscrive l'impegno, e in tal caso l'aiuto va al proprietario. La query parla di 'nuovo proprietario' che non firma, il che confonde i due ruoli. Meglio: 'al subentrante che non sottoscrive l'impegno'.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:005G0232:p47:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:4153293:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:542092:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:7233110:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:17G00130:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:322273:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:099G0396:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:9671776:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:907415:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:004G0066:p82:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:3312347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:072U0880:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:051U0558:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:007G0213:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:094G0516:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:476598:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice che gli encoder relativi non leggono la posizione istantanea, ma non descrive l'encoder assoluto. Manca quindi il termine di confronto e la differenza richiesta non emerge.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:2548882:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:24G00128:p21:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:8798701:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:3548577:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:678522:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:012G0124:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:3744717:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:7570942:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:9577745:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:276727:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:2651378:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:729780:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:7422242:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:2218865:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio riguarda i rifiuti organici umani e cita solo di passaggio le fosse settiche nelle aree rurali. Per la query sulle acque reflue ci sono testi più pertinenti, quindi il risultato è solo marginale.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:010G0248:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:8702939:p17:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:099G0432:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:8960212:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:8367960:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:009G0143:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:012G0069:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:8079603:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:3399837:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:1221315:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:7885412:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:normattiva:24G00128:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  },
+  "A:wiki:3537880:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:00.981006+00:00"
+  }
+ }
+}

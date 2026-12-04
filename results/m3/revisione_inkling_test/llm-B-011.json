@@ -1,0 +1,215 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T20:27:16.750094+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La spiegazione usa il 2018 (citato come anno dei flashback/apertura del Mandalay) come anno di partenza del viaggio di 22 anni, ma il passaggio non dichiara che i ragazzi partano proprio nel 2018; l'aritmetica 2018+22=2040 è valida solo nel contesto condizionale del quesito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "L'aritmetica 1936-17=1919 assume che Colangeli entrò in contatto con il cinema a 17 anni nel 1936, ma il passaggio descrive un percorso (Radiotecnica, cinema Barberini, EIA, esame di montaggio) antecedente al lavoro nel 1936: il nato intorno al 1919 non è desumibile; l'ingresso preceduto dal lavoro nella Radiotecnica implica una data di nascita probabilmente antecedente al 1919.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'ampiezza dell'abito (volume) è ricavata da una parafrasi quasi letterale ('si utilizzavano ulteriori gonne per dare volume'); il ragionamento impiegato è minimo e il tipo implicazione è forzato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'incidente è la notte del 31 dicembre 1984 e Allen uscì poco dopo meno di quattro settimane; il termine preciso dell'ospedalizzazione (gennaio 1985) è plausibile ma non deducibile con certezza dal passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:27:16.750094+00:00"
+  }
+ }
+}

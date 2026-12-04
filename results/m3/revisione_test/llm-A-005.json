@@ -1,0 +1,466 @@
+{
+ "batch": "llm-A-005",
+ "esportato": "2026-11-27T16:08:07.093240+00:00",
+ "valutazioni": {
+  "A:normattiva:099G0479:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:14G00174:p14:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:34814:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8006513:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:2460329:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:9098161:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:5872390:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "La query non nomina il film (Sausage Party); 'protagonista', 'umani' e 'prodotti del supermercato' la rendono abbastanza riconoscibile, ma resta generica.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8767543:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:5243003:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:3471387:p5:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:5106481:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8252967:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:090G0319:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:005G0232:p127:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:1163749:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:5089460:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:090G0225:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8755177:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8082144:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:9804824:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:001G0429:p38:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:804271:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:21G00199:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:074U0393:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:14G00050:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:048U0530:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8949931:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:15G00148:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:078U0467:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:16G00119:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:1442357:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:4119375:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio elenca cinque specie di orchidee e dice che tre sono minacciate, ma non indica quali. La query chiede proprio quali siano le minacciate. Riformulare: 'Quali specie di orchidee sono state ritrovate nel Parco delle gole della Breggia?'.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:085U0019:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:3955101:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:3183032:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:009G0143:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:13G00156:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:1426347:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:476598:p1:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio descrive gli encoder assoluti e menziona l'incrementale solo di passaggio (homing); non c'è un confronto esplicito. È pertinente ma risponde solo in parte alla differenza.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:1234352:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:14G00101:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Gli articoli 29 e 35 dell'Accordo sono citati per gli oneri derivanti dalla loro applicazione, non per la partecipazione agli organi (che riguarda gli articoli 19, 21 e 22). La risposta (ENAC ed ENAV) resta valida. Correzione: 'oneri derivanti dagli articoli 29, 31, 32 e 35'.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:063U2211:p6:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:133332:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:22G00169:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:835919:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:8706000:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:086U0494:p0:1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio rimanda ai requisiti dell'art. 28 della legge 1957, n. 1293, senza elencarli. La query chiede quali siano, e il passaggio non lo dice.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:normattiva:099G0479:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  },
+  "A:wiki:5459461:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:07.093240+00:00"
+  }
+ }
+}

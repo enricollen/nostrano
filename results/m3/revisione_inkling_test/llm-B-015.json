@@ -1,0 +1,212 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T20:34:26.083145+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La specifica 'luogo romano' non è dedotta dal testo: il passaggio afferma solo che, nell'Atto II concentrata in Grecia, viene nominato il Campidoglio; l'attribuzione di Roma è conoscenza esterna. La sostanza (incongruenza tra ambientazione greca e nomina di un luogo esterno) è giusta, ma la risposta dovrebbe essere formulata senza il dettaglio 'romano' o indicandolo come deduzione autonoma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query dice 'decennio precedente' ma il confronto reale è 1891-1911 (20 anni), e il valore 58 è dato direttamente dal testo (la spiegazione dice 'calcolando'). La differenza aritmetica 58-26=32 e la risposta ('32 in meno rispetto al 1891') sono corrette; solo la formula è imprecisa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La domanda chiama la modella Attrice pornografica (il passaggio non chiama mai 'modella'); la derivazione dell'anno di nascita (1988) è superflua e incentrata sull'età, non sulla data di inizio di carriera. Il calcolo 2006→giugno 2009 (~tre anni e mezzo) è corretto; consigliare di riformulare la spiegazione sui due anni, non sull'età.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:34:26.083145+00:00"
+  }
+ }
+}

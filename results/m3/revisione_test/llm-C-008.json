@@ -1,0 +1,213 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T16:17:54.540676+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 dicono solo «il generale russo» senza nominare Suvorov né la battaglia di Praga (il turno 3 dice solo «vittoria sui polacchi»). Meglio: «Quale titolo ricevette Suvorov dopo la battaglia di Praga?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non nominano il Santuario/Villa Duodo. Il turno 3 parla di un «evento storico del 1816» senza indicare l'edificio, quindi non si capisce senza la conversazione. Va aggiunto il contesto (cupola/tempietto di San Giorgio, Santuario di Villa Duodo).",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la risposta dice che Stilwell «richiese il dispiegamento», ma il passaggio non dice chi guidò i Merrill's Marauders (il nome fa solo intuire Merrill). La riscrittura «l'altro generale americano che guidò» è fuorviante e non corrisponde alla domanda, che chiede chi guidava la squadra. Da correggere o togliere.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 dicono solo «dell'aerogeneratore» senza nominare il Gamesa G80-2MW, quindi non sono autosufficienti (potrebbero riferirsi a qualunque turbina). Aggiungere il nome del modello.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: la domanda presuppone dei moltiplicatori per i terreni agricoli, ma l'art. 5 dice solo che i criteri restano invariati. La risposta è corretta ma la domanda è mal posta; meglio «Come si determinano i canoni per i terreni agricoli?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura restringe al «personale artistico», ma il comma 4 parla di personale in generale. Nel turno 2 la riscrittura contiene un errore di forma («alla licenziamento»).",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le risposte contengono artefatti di generazione come «(20 parole)» e «(14 parole)», e il conteggio indicato è anche sbagliato. Il contenuto è corretto, basta togliere le note.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura dice che il personale transita «dall'Amministrazione civile dell'interno», ma il passaggio dice «nell'Amministrazione civile dell'interno» (dalla Presidenza del Consiglio). La direzione è invertita. La risposta è invece corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «lo hanno arrestato» non ha alcun antecedente nel turno 1 (sui musulmani nel 1921), quindi la conversazione è innaturale. La risposta è sbagliata: il giovane turco fu arrestato perché aveva sparato ai giovani greci e confessato, non perché il greco rifiutò il risarcimento. Dopo la confessione il rifiuto è solo l'antefatto narrativo.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura aggiunge «del 2018», che nella domanda non c'è («recente» è vago e c'è anche la serie del 2022). Turno 3: «Da dove viene» è riscritto come «dove è cresciuto», uno scarto di significato piccolo.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Turno 1: la risposta parla di «vaccinazioni pubbliche obbligatorie», ma il testo dice programmi pubblici di vaccinazione contro le malattie contagiose (con eccezione del capo IV). «Obbligatorie» è inventato e l'eccezione è omessa.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura dice «questa pianta» senza nominare il Ranunculus arvensis, quindi non è autosufficiente. Il turno 2 è anche P2 mentre il turno 1 è P1, ma il riferimento resta chiaro.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:54.540676+00:00"
+  }
+ }
+}

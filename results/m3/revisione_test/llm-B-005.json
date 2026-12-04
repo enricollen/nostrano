@@ -1,0 +1,226 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T16:13:42.845652+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che quando fa freddo e il Sim esce di casa indossa gli 'Abiti per l'aria aperta'. È più una ricerca che un ragionamento. Query e risposta sono però corrette e il passaggio è l'unico pertinente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La query non nomina la persona, ma il passaggio permette di risalire a Jan Hooks (SNL, 1986-1994) con una sottrazione. La risposta 'circa otto anni' è corretta. L'imitazione delle first lady è dedotta da Nancy Reagan, Hillary Clinton e Betty Ford. Query un po' vaga.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'art. 3 comma 3 dice che il livello di sostegno è quello più elevato tra quelli riconosciuti per ciascuna patologia, quindi la risposta è quasi letterale. La query è imprecisa: parla di 'due diagnosi' senza contesto e il passaggio vale per le sole patologie oggetto della sperimentazione con comorbilità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che il ruolo del nonno fu svolto in seguito dal padre di Anne. La risposta si legge quasi alla lettera. La query è formulata in modo contorto, e la spiegazione dice 'ereditato' mentre il testo dice solo 'ruolo che in seguito svolgerà il padre'. Il tipo 'implicazione' è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dà Baricella 2, Fortitudo Nova 1, Castellana 1, FGC Noicattaro 1, Porticello 1, per un totale di 6. La spiegazione è corretta e la risposta 'sei punti' pure. Le penalizzazioni sono però riferite ai gironi regionali sparsi e la query 'in quel torneo' senza nome è irrisolvibile fuori contesto. Voce da correggere nella formulazione, non nei contenuti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che l'album è ispirato al concetto di 'dreamtime' degli aborigeni australiani. La risposta è quasi letterale. Il legame con il 'cambio di stile' è un'inferenza lieve e la query resta ambigua senza nominare l'album.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il passaggio dice XII, XIII e XIV legislatura, quindi tre; basta contarle, il che è un'operazione minima. Il tipo 'calcolo' è tirato e la spiegazione parla impropriamente di 'sommare'. Il nome della legge e delle legislature è presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice letteralmente 'ha vinto 10 medaglie mondiali'. Non serve alcun calcolo; la somma 4+4+2 è solo una conferma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che nessuna sua opera è stata o risulta pubblicata. La conclusione sul prestito in biblioteca comunale è un'inferenza ragionevole ma un po' forzata: una biblioteca potrebbe avere manoscritti. La spiegazione parla di 'archivio pubblico' e 'copie ufficiali', non dichiarati nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta di 4 anni è calcolata contando 1761 come un anno e 1762-64 come tre. Il testo indica solo date, non durate esatte: si può supporre 4 anni scolastici (1761, 1762, 1763, 1764), ma il calcolo è ambiguo e non verificabile. L'intervallo 1762-64 può valere 2 o 3 anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:42.845652+00:00"
+  }
+ }
+}

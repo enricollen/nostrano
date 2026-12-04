@@ -1,0 +1,229 @@
+{
+ "batch": "llm-C-011",
+ "esportato": "2026-11-27T19:14:11.730863+00:00",
+ "valutazioni": {
+  "C:normattiva:093G0591:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:16G00215:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 chiede «chi ne è il presidente» dopo aver parlato soltanto dei piani, non del Comitato; la riscrittura introduce un referente assente dalla conversazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «li» si riferisce al personale richiamato, ma la riscrittura cambia il soggetto nei vincitori dei concorsi. I due gruppi non sono collegati nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:2796892:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Le dimissioni di Suawe non sono mai introdotte nella conversazione, quindi «il suo posto» è incomprensibile; anche il «fedele collaboratore finale» cambia bruscamente referente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:2337402:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La distruzione della Piscina di Betesda è un indizio per la datazione, non il termine ultimo. Il passaggio indica come termine ultimo l'inclusione della fonte nel Vangelo di Giovanni.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:011G0098:12-16": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le risposte 1 e 2 sono incomplete: mancano tra l'altro le aree protette di ecosistemi o specie e quattro delle convenzioni OIL elencate nel passaggio.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:2684001:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il pronome «lei» al turno 2 non ha alcun referente introdotto in precedenza, e la decisione di riprendere in studio compare senza collegamento conversazionale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:505717:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La conversazione non ha ancora nominato portico e madrasa al turno 2; «quei due elementi» e poi «quella struttura scolastica» risultano privi di antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:6350419:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta sulle competenze educative è corretta ma omette le competenze che restano federali, rilevanti rispetto alla richiesta «esattamente».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:20G00136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 3 passa senza antecedente dalla gestione dei rifiuti fotovoltaici allo statuto dei sistemi collettivi; «tutto» non indica che cosa debba essere corretto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:5312763:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La promozione del 2011 non è stata introdotta al turno 1. Inoltre il turno 3 riferisce «quella stagione» al 2011, mentre la riscrittura e la risposta riguardano il 2014.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:076U0614:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:24G00226:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 omette dalla risposta procura per i minorenni e procure generali. Il turno 3 cambia inoltre implicitamente dall'elenco degli uffici del 2027 alla procura ordinaria del regime 2025.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:16G00119:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:092G0131:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:1041896:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:095G0520:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 chiede genericamente «per la qualifica di dirigente superiore» dopo una domanda sulle competenze della Divisione II; la riscrittura introduce senza antecedente la modifica alla dotazione organica.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:normattiva:011G0108:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 riporta solo il requisito del 50% e omette, fra gli altri, lo status di piccola impresa e il rapporto di subfornitura con le committenti ammesse ad amministrazione straordinaria.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:5243003:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "La reazione di Amalia è corretta, ma il passaggio afferma la vendetta senza specificare esplicitamente che il suo intento fosse causare l'annegamento; questa motivazione va formulata come conseguenza implicita.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  },
+  "C:wiki:9673388:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Orde Wingate non viene menzionato nel dialogo: «sua brigata» al turno 2 viene risolto come quella di Wingate, mentre il turno precedente parlava di Bagnold. Anche l'altra forza del turno 3 resta priva di antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:11.730863+00:00"
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T18:06:44.936148+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il divieto riguarda la pubblicità televisiva di alcolici; la query non specifica né il prodotto né il mezzo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il 2018 è l'anno di alcuni flashback, non necessariamente quello di partenza del viaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Non si conosce l'anno in cui aveva 17 anni, precedente al lavoro del 1936; inoltre non è detto che allora abbia iniziato a lavorare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La competenza INPS per la valutazione non chiarisce cosa accada a una domanda presentata alla ASL. Mancano anche patologia, territorio e periodo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'uso di ulteriori gonne per dare volume è esplicito. La query dovrebbe almeno identificare il mantua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il requisito è esplicito e riguarda l'abilitazione alla procedura alla data della domanda, non l'attivazione del servizio prima di presentarla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'assenza di dolo non esclude la colpa, la cui assenza va dimostrata. Inoltre, oltre certe soglie si decade dall'aiuto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il 1985 è plausibile, ma meno di quattro settimane non esclude formalmente una dimissione il 31 dicembre; sarebbe meglio chiedere l'anno probabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il quadro era solo probabilmente noto a Goya; inoltre il passo non dà le date di vita necessarie per stabilire che il pittore sia vissuto prima di lui.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il caso dell'organismo appartenente a un'associazione di imprese e le relative condizioni sono già espliciti nel passo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passo indica il bidello-capo più anziano, senza specificare che il criterio sia l'anzianità di servizio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il confronto di prestigio è esplicito; inoltre il passo non specifica che la cupola debba essere grande.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice direttamente che la diffusione è ammessa solo in forma anonima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Dieci sono le navi della II Squadra; partecipò anche una flottiglia il cui materiale non è specificato. Il tipo sarebbe calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 25 febbraio all'inizio di novembre trascorrono circa otto anni e otto mesi; nove mesi è una stima per eccesso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La morte dei genitori avvenne nel 1822, ma il lavoro da istitutrice iniziò dopo, non necessariamente nello stesso anno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il comportamento è riferito esplicitamente; la risposta omette che non parlò delle violazioni e suggerisce un'intenzione non documentata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:44.936148+00:00"
+  }
+ }
+}

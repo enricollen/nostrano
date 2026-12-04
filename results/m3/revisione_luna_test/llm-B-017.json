@@ -1,0 +1,229 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T17:57:43.986757+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Non basta che il datore non sia fallito: l'esecuzione forzata deve mostrare che le garanzie patrimoniali sono in tutto o in parte insufficienti. La spiegazione, inoltre, parla erroneamente di un datore solvibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio riferisce sia sterzate per evitare i palloncini sia sguardi distolti per osservarli; non stabilisce che la distrazione fosse la causa principale né esclude la perdita di controllo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che la dichiarazione si considera conforme alla situazione di fatto, non che la registrazione diventi definitiva.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il massimale più alto riguarda la violazione del comma 1, che comprende sia l'omessa valutazione sia l'omessa o inesatta relazione; la risposta cita soltanto quest'ultima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice che il film non risulta nei cataloghi dell'E.N.I.C. e che è considerato perduto; non permette di concludere che non esistano copie o che sia assente dai cataloghi di tutti gli archivi pubblici.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio esclude condanne per reati non colposi sanzionati con reclusione non inferiore a due anni; la query non specifica la pena prevista per il furto aggravato, quindi non consente di concludere che il soggetto sia escluso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio riguarda il momento del concepimento, non quello della nascita: Camilo fu concepito dopo il ritorno del padre; Thiago prima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio enuncia direttamente la regola della metà della lunghezza: la query non presenta un caso da risolvere né richiede un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La sostituzione in euro è una possibilità che il Ministro può definire con decreto per i sottoscrittori che ne facciano richiesta; la spiegazione la presenta invece come automatica e aggiunge un'ipotesi non attestata sui vecchi titoli.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:43.986757+00:00"
+  }
+ }
+}

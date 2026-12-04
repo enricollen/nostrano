@@ -1,0 +1,222 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T19:13:39.040963+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il turno 2 introduce una cauzione senza antecedente nel dialogo. La risposta omette inoltre il limite minimo riferito alla media mensile dell’imposta.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il «nuovo ente» non è stato introdotto nel turno precedente. Il turno 3 elenca solo alcune delle materie indicate nel passaggio, omettendone molte.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 la riscrittura restringe la domanda generica sulle violazioni delle regole al solo divieto di indicare pubblicamente come colpevole.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa senza collegamento dalle norme sanitarie alle regole assicurative; anche la «differenza» del turno 3 non è stata introdotta nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il «titolo» del turno 2 non è presente nel contesto precedente, e il turno 3 introduce autonomamente una Battle Royal del 2019 senza antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 l’informatore Dominick Cersani e nel turno 3 il musicista Edwards sono introdotti senza alcun riferimento precedente nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che molti ginecologi preferiscono non prescrivere la spirale alle nullipare; per il parto cesareo indica soltanto che la cervice non si è aperta, non una sconsiglio categorico.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "L’«ufficio di ricerca» del turno 3 non è stato menzionato nella conversazione; la riscrittura introduce autonomamente questa nuova informazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il figlio di Enma compare in «Yu degli spettri», non in «Yu-Gi-Oh!». Inoltre il passaggio non specifica che la carta moneta debba essere bruciata.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La bolletta o il «documento» del turno 3 non ha alcun antecedente nella conversazione precedente, quindi la domanda dipende da fatti introdotti solo dalla riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il piano integrativo e il tavolo di coordinamento sono introdotti senza riferimenti precedenti. Inoltre la risposta del turno 3 omette diversi membri del Tavolo indicati nel passaggio.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La serie play-out e la finale europea non sono state introdotte nei turni precedenti, cui il dialogo non si collega.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le funzioni sono esercitate dalle province autonome di Trento e Bolzano; i comuni sono menzionati come ambito territoriale e non come enti delegati.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 cambia senza collegamento dal soggiorno degli stranieri alla riorganizzazione sanitaria; il successivo riferimento al mancato ritorno non ha un’intimazione precedentemente discussa.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:39.040963+00:00"
+  }
+ }
+}

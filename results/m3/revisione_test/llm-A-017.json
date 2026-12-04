@@ -1,0 +1,478 @@
+{
+ "batch": "llm-A-017",
+ "esportato": "2026-11-27T16:09:50.333711+00:00",
+ "valutazioni": {
+  "A:normattiva:011G0205:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che l'Amministrazione provvede affinché l'organismo riconosciuto effettui la visita addizionale; la query la presenta come obbligo di un soggetto, il che è compatibile. Nel testo però le lettere a) e b) richiamano gli artt. 4 e 5 del d.lgs. 104/2011, e la query parla di 'ex art. 4', che è ambiguo. Il riferimento è comprensibile, ma la formulazione è un po' forzata.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:20G00001:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:729780:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:8697300:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1716896:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:24G00067:p27:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:097G0158:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1979331:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio indica 'S-Hertogenbosch come secondo titolo in doppio con Cibulková; la risposta è presente. Tuttavia la query è giusta e il passaggio risponde: Cibulková. Voce corretta.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:2460329:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:4169823:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1068529:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:048U0334:p1:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio è pertinente (art. 2 su aumento delle pensioni alle vedove dei Mille), ma la query a parole chiave è un po' vaga e '1948' è una data del decreto, non un dato esplicito sulle pensioni.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:90425:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:2704510:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio parla dell'Itinerario del 1521 (di Antonio de Beatis), non di un 'inventario del 1521'. La query chiama 'inventario' un'opera che è un diario di viaggio; la risposta corretta è l'Itinerario di Antonio de Beatis. Il termine 'inventario' nel testo si riferisce ad altri documenti (Salaì, Liancourt). Riformulare: 'Quale opera del 1521 descrive l'incontro con Leonardo al castello di Cloux?'",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:9305421:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:34814:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:678522:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:8706523:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:071U0687:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:3890089:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio parla di 'dolori acuti per diversi giorni' e poi stato di semi incoscienza all'arrivo in ospedale. 'Sintomi fisici' al plurale è un po' forzato, ma la risposta è comunque nel testo.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:010G0248:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:090G0016:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:082U0883:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:5646488:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:17G00222:p69:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:22G00035:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Query a parole chiave molto telegrafica e poco naturale ('decreto 4 2022 abrogazione decreto 13'), ma il passaggio è pertinente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1454224:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:25G00098:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio risponde (WHODAS 2.0 usato con le scale specifiche e generiche), ma la query manca di contesto (autismo, diabete, sclerosi multipla, disabilità) ed è un po' generica.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:14G00028:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1234352:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:048U0664:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1909081:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:4965677:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:011G0098:p12:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:702455:p1:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query riprende fedelmente il passaggio (Premio Pulitzer), che però attribuisce 'Alison's House' a Emily Dickinson e dice che la pièce, non Le Gallienne, vinse il premio. La query dice che 'Eva Le Gallienne vinse' un premio per la pièce, attribuzione non corretta: il premio è della pièce. Riformulare: 'Quale premio vinse la pièce Alisons House?'",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:000G0185:p9:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:8084796:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:098G0261:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1749175:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:9777566:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:008G0012:p4:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il passaggio è pertinente, ma la query è un elenco di parole estratte dal testo, poco naturale e senza contesto (Guardia di finanza, ufficiali, avanzamento).",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:098G0101:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:9673388:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:21G00102:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il passaggio risponde (100.000 euro annui di contributo obbligatorio più 51.920 euro per missioni), ma la query chiede un'informazione precisa, quindi è più una domanda_specifica che generica.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:5639319:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio riguarda il solo Centro rurale di ristoro nelle Marche, mentre la query è generica e potrebbe riguardare molti testi sul turismo rurale.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:14G00050:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:2918752:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:wiki:1442357:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  },
+  "A:normattiva:17G00130:p17:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:09:50.333711+00:00"
+  }
+ }
+}

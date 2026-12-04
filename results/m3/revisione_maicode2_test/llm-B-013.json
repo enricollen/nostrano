@@ -1,0 +1,230 @@
+{
+ "batch": "llm-B-013",
+ "esportato": "2026-11-27T19:06:47.471139+00:00",
+ "valutazioni": {
+  "B:normattiva:14G00174:p28:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:090G0016:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:071U0687:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:5229608:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query inverte i ruoli: è Cinzia ad accogliere Leonora, non viceversa. Va riformulata distinguendo esplicitamente le due donne, ad esempio chiedendo se Cinzia sia la figlia biologica di Leonora.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:1617099:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Causa e conseguenza sono già formulate direttamente nel passaggio: non è necessario alcun ragionamento per rispondere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:17G00212:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La data di applicazione è indicata esplicitamente nel passaggio; la query non introduce un caso che richieda una vera elaborazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:7597731:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:095G0238:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:9293258:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:010G0108:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:493465:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il timore di nuove tassazioni è espresso alla lettera come motivo della bocciatura; manca un passaggio inferenziale effettivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:9305421:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio associa già esplicitamente write al data plane; la query si limita a ripetere quell'esempio in forma applicativa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:005G0085:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:17G00130:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio copre due esercizi finanziari precedenti e quello in corso, non tre anni completi trascorsi. La risposta dovrebbe precisare questa distinzione temporale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:5281304:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il testo afferma che la cinta rimase incompiuta, non che la singola torre non fosse mai completata né mai funzionante nella difesa. La risposta non è dimostrabile dal passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:9820136:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'analisi della disuguaglianza di genere è indicata direttamente come elemento trasversale della ricerca; la risposta è una semplice estrazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:074U0393:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:1911106:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La regola è esposta esplicitamente. Inoltre la risposta non indica la condizione richiesta dalla domanda: coincidenza dei soggetti o legame con la reggente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:normattiva:001G0230:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio riguarda l'esame per l'accesso alla professione di trasportatore, non l'esame per diventare autista professionista. Va corretta la professione indicata nella query.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  },
+  "B:wiki:1580686:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.471139+00:00"
+  }
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-004",
+ "esportato": "2026-11-27T17:31:33.048119+00:00",
+ "valutazioni": {
+  "B:normattiva:091G0036:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La scadenza di un mese vale solo in assenza di un termine diverso. Il passaggio dice 'salvo che sia previsto un termine diverso', riserva che la risposta omette.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:755488:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta ma quasi letterale: il passaggio dice che l'erede Victoria Kaiulani morì prima di Liliuokalani. Il ragionamento sulla successione è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:008G0046:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Corretta per gli autori noti, ma omette il caso di autori non noti, in cui il termine decorre dalla data di pubblicazione prevista dall'art. 47, comma 1.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio non nomina l'ergosfera a proposito della co-rotazione: l'identificazione della regione tra le superfici con l'ergosfera è dedotta. La risposta 'sì' ricalca una frase del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:3857547:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:5416451:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo indica solo gli anni 1986 e 1988, senza date precise. 'Due anni' è una stima per differenza di anni di calendario; meglio 'circa due anni'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:012G0100:p7:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta, ma la spiegazione dice che il presidente 'non sarà presente fisicamente'. Il testo dice solo che non è tenuto a partecipare alle sottocommissioni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:011G0205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:001G0490:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:6350419:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:2882721:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta (Chelsea) è corretta, ma la spiegazione ragiona sul trasferimento più costoso invece che sulla clausola rescissoria, che è il criterio della domanda.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:096G0667:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio è ambiguo ('redatte in lingua italiana o anche in lingua italiana') e il titolo parla di 'opzione linguistica'. La risposta regge se si legge un obbligo di italiano, ma la fonte andrebbe segnalata come poco chiara.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:096G0265:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Corretta, ma manca la condizione del passaggio: l'esenzione vale solo per carni controllate ai sensi del d.lgs. 93/1993 e preparate secondo le modalità del decreto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:1587127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La norma dice 'un solo pasto' per incarichi di durata non inferiore a otto ore. 'Giornaliero' non compare nel testo ed è un dettaglio impreciso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:normattiva:092G0131:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il comma 4 dice che il pagamento non è cumulabile 'fino a concorrenza degli importi' con l'indennità di mobilità nei tre mesi successivi: non è un divieto totale. Il 'No' va corretto: il risarcimento è ridotto solo per la parte coincidente con l'indennità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:3553456:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Calcolo per differenza di anni (1998-1999): 'un anno' è un'approssimazione, perché mesi e giorni non sono noti dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:804271:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:3222944:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è giusta nella sostanza, ma omette la condizione essenziale: il sequestro eseguito dalla polizia giudiziaria va convalidato dal GIP entro 48 ore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  },
+  "B:wiki:9081254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La differenza 2009-2006 dà tre anni, ma è una differenza di anni di calendario: la durata reale non è nota. Meglio 'circa tre anni'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:33.048119+00:00"
+  }
+ }
+}

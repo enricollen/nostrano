@@ -1,0 +1,242 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T16:14:41.513272+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice solo che la martellata è richiesta per i boschi a fustaia; non dice che per gli altri regimi non serva (inferenza per esclusione, non esplicita). Risposta plausibile ma leggermente forzata e vaga ('quel tipo di gestione').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 7 dice alla lettera che i titoli sono valutati solo per chi ha superato le prove; la deduzione è minima. Inoltre la query dice 'funzionario' e 'bocciava', formulazione imprecisa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio parla di decadenza dai diritti e prerogative, non di 'status di ente riconosciuto'; inoltre la condizione include il riconoscimento della fondatezza degli addebiti. La risposta è sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La spiegazione chiama le semifinali 'fase a eliminazione diretta'. Il testo dice 520 punti per serata, quindi 1040 su due serate: il calcolo è corretto. Ma i punti sono 520 per serata come somma di giuria (260) + pubblico (130) + demoscopico (130); la query è comprensibile ma ambigua. Verifica: 12+10+8+7+6+5+4=52 per giurato, x5 = 260, ok; 30+25+20+18+15+12+10=130, ok. La risposta 1040 è corretta, quindi la voce è in realtà valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che gli emolumenti esenti sono presi in considerazione per calcolare le imposte sugli altri redditi (progressività); la spiegazione dice 'non riduce l'aliquota', che è confusa. La risposta 'sì, aumentano' è un'interpretazione plausibile ma non esplicita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è quasi letterale nel passaggio (comma 2, ultima frase). La query è formulata in modo poco naturale e il tipo 'applicazione_a_un_caso' è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dice esplicitamente che l'evento fu il tentativo di sposare la figliastra perché la moglie era in menopausa: è una semplice ricerca di fatto, non implicazione. Inoltre la risposta è imprecisa: l'evento scatenante è la furia per la menopausa/impossibilità di avere figli.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice letteralmente che Rûdaw ha sede a Erbil; il ragionamento è minimo. La spiegazione parla di 'sede legale' mentre il testo dice solo 'sede'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La query chiede chi paga la benzina; la risposta 'Perché sono a carico dell'utilizzatore' non ha forma di risposta (inizia con 'Perché') e la spiegazione è contorta. Il contenuto corretto è: la paga l'utilizzatore, non lo Stato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Non' è un errore di lingua (dovrebbe essere 'No'). Inoltre la query dice 'uno insufficiente e uno valido' senza specificare l'ordine: il testo dice che se un elaborato è sotto il minimo non si esamina il successivo, quindi se l'insufficiente è il primo il secondo non viene corretto; se è il secondo, il primo è già stato corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il comma 5 dice solo che per la fornitura di libri alle elementari si applica l'art. 156 del d.lgs. 297/1994; la risposta 'No, segue una normativa diversa' è corretta ma la query parla di 'verificare il reddito', cosa che il passaggio non menziona per le elementari.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che l'apparecchio deve poter galleggiare 24 ore con appesa una massa di ferro di 14,5 kg per persona; la query 'peso massimo da sostenere' è accettabile, ma 4x14,5 = 58 kg è corretto. Tuttavia 'peso massimo' è improprio (è un requisito minimo di sostentamento).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio non permette di quantificare l'intervallo: anni '50 e 2017 danno circa 57-67 anni; la risposta 'almeno diversi decenni' è vaga e la spiegazione incerta ('60-70'). Domanda mal posta rispetto alla risposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la tavola era nelle collezioni reali entro il 1666 (non 'già' nel 1666) e l'inventario Le Brun è del 1683: la differenza 17 anni è un massimo, non una durata. La risposta 'circa 17' è una lettura approssimata di un termine ante quem.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo richiede almeno tre figli minori nella famiglia anagrafica; i figli del coniuge conviventi si contano ma la risposta 'Sì' omette la condizione dei tre figli minori e della potestà genitoria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è nel testo (decennio) ma richiede anche la condizione del riconoscimento entro il 30 giugno 1979, omessa nella query. Poco ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che le ostriche (in realtà molluschi d'acqua dolce) 'sono scomparse' per l'insabbiamento dovuto alla rettifica; la risposta contiene un 'No' ripetuto e un po' ridondante, e il passaggio non afferma esplicitamente lo stato attuale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:41.513272+00:00"
+  }
+ }
+}

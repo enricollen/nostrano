@@ -1,0 +1,212 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T19:11:55.550531+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La riscrittura del turno 3 aggiunge la domanda sull'attrezzatura non destinata alle persone; inoltre nel turno 1 si parla di registrazione «dei mezzi» anziché del controllo appropriato.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "risposta"
+   ],
+   "nota": "«Quelle dichiarazioni» al turno 2 non ha un referente nel turno precedente; inoltre la risposta del turno 3 fornisce soltanto un elenco parziale dei dati ulteriori della scheda.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio prevede la revoca in caso di inosservanza reiterata, ma non specifica che sia «definitiva», come afferma la risposta.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 inverte il soggetto dell'amore: Rossana ama Cristiano, mentre la riscrittura dice che il giovane si innamora di lei.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 3 omette le condizioni sugli intermediari emittenti o tratti e l'indicazione del beneficiario; andrebbero esplicitate per delimitare correttamente l'esenzione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il divieto riguarda attività economiche nella produzione e nel commercio dei materiali di moltiplicazione della vite, non qualsiasi attività nel settore vitivinicolo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "«Quella successiva» al turno 2 non ha una prova precedente nel dialogo e introduce senza antecedente l'idea di una seconda prova pratica; la riscrittura non può rendere comprensibile una domanda priva di contesto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Dopo una domanda sulle regole di circolazione, «fare diversamente» al turno 2 non rinvia naturalmente al sollevamento di persone; la riscrittura cambia l'argomento anziché chiarire il riferimento.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda iniziale chiede quali siano gli uffici centrali, ma la risposta non li identifica né ne elenca le sei competenze, limitandosi a una descrizione molto generica.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "«Lui» al turno 2 rimanda al comandante sul posto OSC, mentre riscrittura e risposta parlano del diverso ruolo CSS; il pronome e il contenuto risultano quindi incoerenti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:55.550531+00:00"
+  }
+ }
+}

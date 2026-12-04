@@ -1,0 +1,236 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T17:56:29.492624+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio non collega il 2018 all’anno di partenza del viaggio di 22 anni; non consente quindi di dedurre il 2040.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio non dice che Colangeli entrò in contatto con il cinema nel 1936: non si può sottrarre 17 da quell’anno per stimare la nascita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta è riportata direttamente nel passaggio («ulteriori gonne per dare volume»): è una ricerca di un fatto, non un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il requisito di essere abilitati alla procedura alla data della domanda è esplicito nel passaggio; la domanda lo ripropone senza un ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "L’assenza di dolo non esclude la colpa: il passaggio esenta dalla restituzione solo se la differenza non è imputabile né a dolo né a colpa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La presenza della cupola è indicata direttamente come elemento di prestigio; la domanda richiede solo di recuperare quel fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il vincolo dell’anonimato è espresso direttamente nel passaggio; la domanda ne ripropone la regola senza un ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il totale è ottenuto sommando le categorie numeriche indicate: il tipo appropriato è calcolo, non implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La durata è approssimativamente di 8 anni e 8 mesi dall’inizio dei voli a inizio novembre 2012; 8 anni e 9 mesi è una lieve sovrastima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio afferma direttamente che iniziò a lavorare come istitutrice dopo la morte dei genitori nel 1822; non serve un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La formulazione «evitato di chiedere scuse» è ambigua; meglio dire che non parlò delle violazioni e non si scusò.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:29.492624+00:00"
+  }
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "batch": "llm-B-002",
+ "esportato": "2026-11-27T20:06:52.597669+00:00",
+ "valutazioni": {
+  "B:wiki:729780:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:6501457:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:6501457:p0"
+   ],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:3971080:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il ragionamento è più un'inferenza (rilettura delle date e deduzione del fattore) che un vero confronto; la risposta è però corretta e il passaggio la sostiene.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:5872390:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:18G00074:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:22G00083:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:076U1026:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:6994387:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:7885412:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:097G0158:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:1366617:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:20G00001:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:2736577:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:701053:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:001G0230:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:15799:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:wiki:296442:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:097G0158:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:091G0423:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  },
+  "B:normattiva:078U0641:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:06:52.597669+00:00"
+  }
+ }
+}

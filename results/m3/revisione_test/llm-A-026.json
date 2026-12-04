@@ -1,0 +1,468 @@
+{
+ "batch": "llm-A-026",
+ "esportato": "2026-11-27T16:11:12.693992+00:00",
+ "valutazioni": {
+  "A:normattiva:099G0154:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:011G0098:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio definisce le foreste primarie (specie native, nessun segno visibile di attività umana, processi ecologici non perturbati) ma come uno dei casi di terreni ad alto valore di biodiversità da cui non si possono ottenere biocarburanti. La query è sostanzialmente coperta, formulata in modo leggermente diverso.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:21G00019:p31:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:094G0688:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:008G0012:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:099G0567:p44:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio indica 1.761 miliardi per il 2001 (comma 1) e 660 miliardi (comma 2) per categorie diverse di personale: la query non specifica quale, quindi la risposta è ambigua. Meglio precisare il comparto.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:093G0591:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:127668:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:099G0567:p44:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:7739656:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:6994387:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:20G00136:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:7757324:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:4577970:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:091G0036:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:2379703:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:4216792:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:24G00049:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:3417391:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:5334544:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:686320:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:15G00002:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:007G0152:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:3986710:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:083U0230:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:7647635:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:048U0254:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:14G00050:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:004G0007:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio elenca tre requisiti (abilitazione prenotamotorizzazione, collegamento telematico senza concentratori intermedi, stampante e apparecchiatura omologata): 'quale requisito' al singolare è ambiguo, la domanda andrebbe formulata al plurale.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:009G0143:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:22G00150:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:5334544:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:24G00049:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:004G0007:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:26G00192:p7:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio abroga gli articoli 9, 11, 12 e 20, la lettera p) del comma 3 dell'art. 1 e gli allegati I-IV del d.lgs. 158/2006: la risposta c'è ma la query chiede solo 'articoli'. La formulazione 'nuovo decreto' è vaga e non autonoma.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:2950225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:3980423:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio cita una sola squadra (Baricella) con 2 punti di penalizzazione, ma si tratta solo di alcuni gironi riportati nel testo: non permette di dire 'quante' squadre in tutto la subirono. La domanda presuppone un conteggio non fondato.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:1594863:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:2300818:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:5281304:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:261464:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:096G0457:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:011G0097:p18:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:3241950:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:normattiva:093G0591:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:4709434:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:7878647:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:8798701:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che nel giugno 1970 apparve per la prima volta come modella su Vogue America (fotografata da Berenson), non in copertina; la prima copertina di una modella afro-americana su Vogue America è dell'agosto 1974 e non è attribuita a lei. Correggere in 'apparve per la prima volta su Vogue America'.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:3341306:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  },
+  "A:wiki:7370852:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:11:12.693992+00:00"
+  }
+ }
+}

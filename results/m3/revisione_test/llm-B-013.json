@@ -1,0 +1,243 @@
+{
+ "batch": "llm-B-013",
+ "esportato": "2026-11-27T16:14:44.322299+00:00",
+ "valutazioni": {
+  "B:normattiva:14G00174:p28:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che l'art. 55-quater si applica ai contratti conclusi per la prima volta dal 21 dicembre 2012 e che le differenze restano consentite per quelli precedenti. La risposta è giusta, ma si lega a un nuovo divieto che il passaggio non scrive: il divieto sta nel comma 1 dell'art. 55-quater, che il passaggio modifica solo in parte. La spiegazione 'tariffe diverse non consentite' è dunque inferita. Il ragionamento è comunque valido.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:090G0016:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio non dice che l'Islanda abbia una clausola 'diversa': cita l'art. 5 del protocollo islandese e l'art. 10 degli altri protocolli. Sono articoli di testi distinti, quindi la numerazione diversa non prova una regola di entrata in vigore diversa. La domanda inoltre è mal posta ('tra i paesi nordici e l'Islanda'), mentre la risposta tratta come diversa la Svizzera, e anche il Liechtenstein, che ha un proprio articolo (art. 2). La spiegazione omette questo terzo caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:071U0687:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta (spese di manutenzione straordinaria a carico dello Stato), ma serve poco ragionamento: il testo lo dice quasi alla lettera. La query parla di 'mia auto ufficiale' senza precisare che si tratta di una rappresentanza diplomatica o consolare, e la riparazione 'urgente' è un'inferenza. Il passaggio rinvia inoltre a una procedura per le spese straordinarie, quindi 'interamente' è un po' forzato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:5229608:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che Cinzia tratta Leonora 'come se fosse' la vera madre, quindi l'inferenza che non siano parenti di sangue è plausibile. Il testo però non lo dice esplicitamente, e 'figura sostitutiva della madre biologica' è una formulazione un po' forte. È debole sul piano del ragionamento, ma resta valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:1617099:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice alla lettera che Yanluowang 'non possiede nessun tempio a lui dedicato, come tutte le divinità dall'aspetto troppo feroce': è ricerca di un fatto, senza ragionamento. La domanda parla inoltre di 'santuari maggiori', mentre il testo menziona rari santuari come quello di Yaumatei.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:17G00212:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta è corretta ma coincide con la frase finale del passaggio ('si applicano dal 1° gennaio dell'anno successivo'), quindi è semplice ricerca. Il tipo 'applicazione_a_un_caso' non è convincente, perché la query è generica e la spiegazione cita un commercialista inventato. La query parla di 'multe per violazioni al volo' e il decreto riguarda il flusso del traffico aereo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:7597731:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta (97,6% nativi americani) è corretta, ma il passaggio la dà direttamente nella percentuale, quindi il ragionamento è minimo. La spiegazione dice 'lo 0,4% da bianchi', dato giusto ma poco rilevante.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:095G0238:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:9293258:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che i Franchi occuparono Cipro fra il 1192 e il 1489 e che l'isola era governata dai Lusignano. 1489-1192 = 297, quindi il calcolo è corretto. Tuttavia il testo parla di 'dominio dei Franchi', e la 'dinastia francese' della query è un'inferenza non esplicita (i Lusignano). Il passaggio è un articolo su un villaggio, e il dato storico è marginale e approssimato ('fra alto e tardo Medioevo'). Voce accettabile come calcolo ma fragile; il tipo regge, la formulazione 'dinastia francese' travisa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:010G0108:p11:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che l'ente acquisisce il 75% e il 25% va al Fondo per l'ammortamento dei titoli di Stato, quindi 2.500 euro è corretto. La query dice 'fondo statale' senza precisare quale, ed è un po' vaga.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:493465:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è quasi una citazione ('bocciata per paura di nuove tassazioni necessarie alla municipalità'), quindi serve poco ragionamento. Il tipo implicazione è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:9305421:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che in Unix read e write appartengono al data plane, quindi la risposta è corretta. La domanda però chiede 'a quale livello della rete', mentre il testo parla di piano concettuale, non di livello di rete. Il tipo 'applicazione_a_un_caso' è forzato: è sostanzialmente una ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:005G0085:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:17G00130:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il passaggio parla di aiuti de minimis, non di 'piccolo aiuto statale' in generale. Il controllo copre i due esercizi precedenti e quello in corso: 'tre anni' è un'approssimazione, perché sono tre esercizi finanziari, non tre anni solari completi. La risposta è sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:5281304:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che il campanile è una delle torri dell'incompiuta cinta muraria. L'inferenza che la torre non sia mai stata completata come difesa è plausibile, ma 'era una torre incompiuta del castello' è formulato in modo impreciso: è la cinta a essere incompiuta, non è detto che la singola torre lo sia.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:9820136:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice alla lettera 'Nel suo lavoro di ricerca economica incorpora trasversalmente l'analisi della disuguaglianza di genere': è ricerca diretta. La spiegazione inventa inoltre un legame con la qualifica cum laude, che riguarda la tesi di dottorato e non c'entra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:074U0393:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il confronto (1-5 anni contro 6 mesi-3 anni) è corretto, ma la risposta 'fino a 5 anni' non dichiara esplicitamente quale sia la pena più lunga e non cita l'altra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:1911106:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che il participio congiunto 'viene impiegato quando l'ablativo assoluto non è utilizzabile', ad esempio quando i soggetti coincidono. È più ricerca che applicazione. La query inoltre è mal formulata ('un'assoluto').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:normattiva:001G0230:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio delega alle province autonome di Trento e Bolzano l'esame di idoneità per la professione di trasportatore. La risposta è corretta. Lo scenario è ben applicato, ma 'autista professionista' è impreciso rispetto a 'trasportatore'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  },
+  "B:wiki:1580686:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:44.322299+00:00"
+  }
+ }
+}

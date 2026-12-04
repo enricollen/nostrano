@@ -1,0 +1,221 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T17:57:26.066623+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio segnala il Campidoglio in una scena ambientata in Grecia, ma non dice che si tratti di un luogo romano; questa identificazione richiede conoscenze esterne al testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la sostituzione segue le norme nazionali, ma non stabilisce se in questo caso il farmacista possa dispensare il generico. La risposta dovrebbe essere condizionata a tali norme.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio confronta il 1911 con il 1891, non con il decennio precedente. I 32 in meno sono calcolabili solo rispetto al 1891; per rispondere alla query servirebbe il dato del 1901.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dà solo gli anni 2006 e 2009, senza indicare quando nel 2006 iniziò la carriera. Non consente di stabilire una durata di circa tre anni e mezzo; si può al più stimare circa tre anni sulla base degli anni indicati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio conferma una maggiore esposizione alla contraffazione, ma non quantifica l'aumento come «significativo». Meglio dire che aumentò l'esposizione al rischio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che partecipando alle attività si ricevono biglietti utilizzabili per gli acquisti, ma non afferma che siano l'unico modo per comprare né che senza partecipare non si possa acquistare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:26.066623+00:00"
+  }
+ }
+}

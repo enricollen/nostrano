@@ -1,0 +1,121 @@
+{
+ "batch": "llm-B-019",
+ "esportato": "2026-11-27T16:15:13.475679+00:00",
+ "valutazioni": {
+  "B:normattiva:005G0232:p130:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:normattiva:18G00074:p23:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che il registro determina l'avanzamento sotto il profilo del corrispettivo maturato dall'esecutore; il ragionamento è minimo. La query è inoltre vaga, perché usa un riferimento anaforico ('il documento che accentra la contabilizzazione'). Il tipo 'implicazione' è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:3744717:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice 'dal 1933 al 1942' e la sottrazione dà 9. Contando gli anni inclusivamente la durata sarebbe 10, quindi la risposta dipende dalla convenzione. In più la carriera non finì nel 1942 per la guerra in modo esplicito. Valida come calcolo semplice, ma ambigua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:9777566:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "2017-1931=86 è corretto. La spiegazione è però imprecisa quando parla di 'durata complessiva della storia dell'edificio'. La query chiede il tempo tra la costruzione e l'apertura come museo, e il testo dice 'risale al 1931', quindi la data è approssimativa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:2796892:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente 'per assicurarsi la Chiesa locale', quindi la risposta è quasi una ricerca letterale; la query inoltre non dice che si tratta di Filippo di Pomerania, dunque è poco autosufficiente. Il passo inferenziale è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:normattiva:001G0490:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il comma 2 stabilisce alla lettera che i riferimenti si intendono fatti agli articoli 1-14, quindi non serve ragionamento. La query è vaga ('questo regolamento') e la risposta 'rivolgono l'attenzione' è formulata male: i riferimenti si intendono fatti agli artt. 1-14 del nuovo regolamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:2548882:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:261464:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice 'pregiudizio antimeridionale lo aveva accompagnato fin dalla partenza' e cita Bologna. La conclusione è sensata. Ma 'portato dalla Germania' è un dettaglio non esplicito. Il testo parla di antimeridionale e della sua opinione sugli italiani in generale, quindi l'inferenza è ragionevole ma vicina a una lettura letterale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:wiki:4619668:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La query è vaga ('questa saga') e non identifica la serie. Il tipo 'confronto' è sbagliato: è una deduzione di disponibilità, quindi implicazione. Risposta coerente col passaggio: in italiano esistono solo i primi tre volumi e il prequel non è tradotto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  },
+  "B:normattiva:098G0261:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:13.475679+00:00"
+  }
+ }
+}

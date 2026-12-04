@@ -1,0 +1,207 @@
+{
+ "batch": "llm-C-005",
+ "esportato": "2026-11-27T16:16:57.547273+00:00",
+ "valutazioni": {
+  "C:wiki:3890089:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:9293258:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:26G00192:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:2918752:4-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il turno 2 parla di «quel legame ideologico», ma nel turno 1 (posizione in tracklist) non è stato introdotto nessun legame ideologico. La riscrittura è corretta e la risposta è giusta, però il riferimento non ha un antecedente nella conversazione.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:20G00056:0-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «li» e «l'ufficio» non hanno antecedente: il turno 1 riguarda la definizione di nave da passeggeri, non i dati personali. La riscrittura introduce «Amministrazione» e «dati personali», che nella conversazione non compaiono. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:093G0329:6-7": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda chiede «per quante volte» si può rinnovare, mentre la riscrittura chiede «per quanto tempo». Il significato cambia, anche se la risposta (non più di cinque volte) è corretta. Meglio: «Quante volte può essere rinnovata la licenza di attingimento?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:7993204:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 dice «in quegli anni», ma nella conversazione l'unico anno citato è il 1183. La riscrittura usa invece 1863-1865, che nella conversazione non compare: la domanda non è risolvibile e la riscrittura non ne conserva il significato. La risposta elenca anche rosone, finestre e statue, che non stanno «sopra la porta». Correzione: «E cosa venne fatto alla facciata tra il 1863 e il 1865?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:6501457:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:9157018:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:1442357:4-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta è vaga e non riporta il testo inciso («Spiavano i nostri passi...»), mentre la riscrittura chiede quale testo biblico sia inciso. Nella domanda, «le pietre lì vicino» sono in realtà le lastre di marmo sul vagone.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:091G0036:3-12": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:088G0076:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:5459461:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «l'ufficiale citato» non ha antecedente: il turno 1 parla solo dell'onorificenza «Bene Merito» e non nomina Pilecki. La riscrittura inserisce Pilecki, che nella conversazione non compare. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:4709434:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:093G0157:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:5243003:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:099G0374:11-15": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 3: la domanda parla di «gruppo di valutazione», un termine che non compare nel passaggio (che dice «comitato»). La riscrittura lo sostituisce con «comitato previsto per i servizi e la consulenza». Il turno 3 passa a un articolo diverso senza alcun legame con i turni precedenti, quindi la dipendenza dal contesto è debole. La risposta (quattro anni, rinnovabili una volta) è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:095G0520:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:wiki:2684001:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda chiede quanti riconoscimenti «ha ottenuto» e la riscrittura quanti Premi Oscar «ha ricevuto». Il passaggio parla solo di due candidature, quindi la risposta «due candidature» non risponde a quanto chiesto (nessun Oscar vinto). Anche «categoria più importante» è una formulazione vaga e non giustificata. Correzione: «A quanti Premi Oscar 1988 è stato candidato il film?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  },
+  "C:normattiva:011G0097:0-12": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «la dichiarazione» non ha antecedente: il turno 1 riguardava la definizione di immissione sul mercato, non la dichiarazione CE di conformità. La riscrittura aggiunge «CE di conformità», che nella conversazione non compare. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:57.547273+00:00"
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T18:13:58.920694+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La cauzione del turno 2 non è introdotta nella conversazione; la riscrittura non identifica adeguatamente i soggetti e la risposta omette il minimo legato alla media dell'imposta mensile.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il nuovo ente del turno 2 non è stato introdotto; nel turno 3 la riscrittura non identifica il Ministero e la risposta elenca solo una parte delle materie.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 segue quello sugli encoder assoluti, ma la riscrittura non identifica il dispositivo e sostituisce la mancanza di alimentazione con la perdita del segnale; la risposta sul riferimento non chiarisce il cambio di contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 generalizza le modalità di comunicazione senza precisarne l'ambito. Nel turno 3 la risposta sulla rettifica vale per la violazione del divieto di indicare una persona come colpevole, non per qualsiasi violazione delle regole appena citate.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 parla soltanto di «la valle» e non identifica la Valle San Giacomo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La riorganizzazione precede l'abrogazione, non la segue. Il turno 2 passa senza chiarimento dalle norme sanitarie a quelle assicurative; nel turno 3 la domanda riguarda la durata della differenza, mentre la riscrittura chiede la data dei contratti e la risposta omette le condizioni per mantenerla.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il titolo del turno 2 non è identificabile dalla conversazione: il turno precedente riguarda un incontro per individuare un contendente a un altro titolo. La riscrittura introduce una data mai menzionata.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "L'informatore e il musicista non sono stati introdotti nella conversazione, ma le riscritture li identificano. Il passaggio non dice inoltre che il furgone fosse rubato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 1 sono esclusi i titoli dei prestiti pubblici e privati, non genericamente tutti i «titoli pubblici e privati».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "La riscrittura del turno 2 non identifica il dispositivo e la risposta presenta come sconsiglio generale quanto il passo formula diversamente. Il turno 3 passa dalla spirale in rame a quella ormonale senza esplicitarlo nella domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Il turno 3 richiama un ufficio mai introdotto; la riscrittura attribuisce inoltre alla collega la qualifica di musicologo milanese, non attestata dal passaggio. Nel turno 2 andrebbe identificato il catalogo di Sartori.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 l'elenco non segnala le rilevanti limitazioni applicative; nel turno 3 la riscrittura dovrebbe specificare Presidenza del Consiglio dei Ministri.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 l'anime è Yu degli spettri, non Yu-Gi-Oh!. Nel turno 2 il passo parla di offerte di carta moneta, non di carta bruciata; i guardiani non erano stati introdotti nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 non identifica i prodotti e la riscrittura conserva il riferimento non autosufficiente «questi prodotti». Nel turno 3 andrebbe precisato che la bolletta rifiutata è in possesso del trasportatore.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "I ruoli del turno 2 non sono stati introdotti; la riscrittura chiede chi occupi le cariche anziché quali cariche rientrino nella categoria, e la risposta omette varie categorie indicate nel passo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il piano e il tavolo compaiono senza essere stati introdotti; la riscrittura del turno 2 aggiunge l'identificazione del piano. L'elenco del turno 3 omette alcuni partecipanti previsti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Né i play-out di Grosseto né la finale europea sono stati introdotti nella conversazione. Inoltre la città della finale è in P1, non nel riferimento P2 indicato per il turno 3.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 non è chiaro quali documenti «restano disponibili»: in precedenza si parla solo del conguaglio nel progetto. La riscrittura introduce il riferimento ai documenti di fusione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Le funzioni sono esercitate dalle province autonome, non dai comuni richiedenti. Nel turno 3 l'intervento sostitutivo del Ministro è soggetto alle condizioni indicate nel passo, omesse dalla risposta.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "I servizi sanitari del turno 2 non sono collegati al contesto precedente; nel turno 3 non è stata introdotta alcuna intimazione a tornare. Le riscritture aggiungono quindi informazioni indispensabili assenti dalla conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:13:58.920694+00:00"
+  }
+ }
+}

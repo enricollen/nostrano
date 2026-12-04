@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-014",
+ "esportato": "2026-11-27T16:14:45.362824+00:00",
+ "valutazioni": {
+  "B:wiki:3471387:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che Persano fu assolto e che il re gli serbò rancore; l'inferenza è modesta. Query vaga e risposta interpretativa ('percezione di colpa'), ma sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:005G0218:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La definizione dice 'in via esclusiva dalle autorità competenti': la risposta è quasi una lettura letterale, con un breve passo di implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:1163749:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il testo dice solo che oltre alla difficoltà il gioco non prevedeva il continue; il nesso causale con la 'frustrazione' è un'aggiunta del generatore, ma è plausibile. È più una ricerca che un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:4449387:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio afferma letteralmente 'a nemmeno un anno'; non c'è calcolo vero. La risposta 'meno di un anno' è corretta (17 gen 1772 dopo il 29 gen 1771 non è nemmeno citato come data precisa). Tipo 'calcolo' debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:048U0334:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta 'venti volte' è scritta alla lettera nell'art. 2; nessun calcolo, solo ricerca. Corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:1732038:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il testo non dice che Cyrano muore per la ferita: dice 'Cyrano muore' dopo l'incontro. La causa è un'inferenza non esplicita; inoltre la query chiama 'incontro finale' ciò che è un incontro settimanale. La spiegazione presenta come dedotto un nesso non supportato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:16G00119:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:004G0007:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:2548882:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La spiegazione confonde: la raccolta parte dal 1913 per i documenti pubblicati da quell'anno, non perché la biblioteca fu fondata nel 1912. La risposta resta corretta ('No, inizia dal 1913').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:7757324:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice 'prima società calcistica di Siracusa': la risposta è quasi alla lettera. Piccola inferenza ('prima di quella'), corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:24G00060:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:004G0066:p82:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "L'art. 103 dice che l'accesso può essere gratuito o a pagamento, quindi non si è gratis 'per forza di legge'. Il passaggio non nomina i musei esplicitamente, ma ragionamento valido; la risposta è però formulata ('può costare').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:1800446:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:052U0438:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La query è vaga ('che tipo di intervento'); la risposta 6 miliardi è letta alla lettera dal testo. La spiegazione aggiunge 'risorse aggiuntive rispetto a quelle già disponibili', non supportato (il testo dice che è coperta con maggiori entrate).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:8443465:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:011G0097:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:9804824:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo suggerisce che i cannabinoidi esogeni possano ridurre o aumentare la probabilità di gravidanza a seconda dei livelli di anandamide; la risposta 'mantenere i livelli ottimali' è una generalizzazione, con lieve extrapolazione. Query vaga ('studio ormonale').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:wiki:2684001:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo lega già lettera per lettera la malattia alle riprese in studio ('per questi motivi'). Risposta 'malattia fisica' leggermente interpretativa ma corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:093G0591:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  },
+  "B:normattiva:092G0136:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:45.362824+00:00"
+  }
+ }
+}

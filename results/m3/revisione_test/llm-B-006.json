@@ -1,0 +1,244 @@
+{
+ "batch": "llm-B-006",
+ "esportato": "2026-11-27T16:13:49.060856+00:00",
+ "valutazioni": {
+  "B:normattiva:098G0466:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio non dice che le competenze siano state trasferite ai consigli compartimentali: sostituisce il capo del compartimento con 'un componente eletto tra i membri stessi' e sposta le operazioni di voto e la sede presso i consigli compartimentali. La risposta e la spiegazione ('funzioni amministrative e decisionali trasferite') sono un'inferenza non supportata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:011G0098:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta (eccezione se si dimostra la non interferenza), ma la query dice solo 'pratiche che non danneggiano' e la spiegazione cita il sito Natura 2000 non menzionato nella query. Le lettere b) e c) richiedono di dimostrare l'assenza di interferenza, non una semplice assenza di danno. Il ragionamento è modesto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:2163901:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che le caveole trasmettono al reticolo le variazioni del potenziale di membrana e determinano la liberazione di calcio, ed è l'equivalente dei tubuli T. La risposta 'mediano il segnale per la contrazione' è corretta ma il passo verso la contrazione è appena inferito. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:4169823:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta (il Presidente interviene perché il parco resti aperto), ma la domanda è quasi letterale e la query è ambigua (non si specifica il film). Basta leggere il passaggio, poco ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:003G0098:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "'Ad anni alterni a decorrere dal 2003' implica 2003 e 2005, quindi la risposta è plausibile, anche se la lettura 'anni dispari' è un'interpretazione. Nessun vero calcolo: tipo più vicino a implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:8030083:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La query è vaga ('primo esploratore', 'sua fonte'). Il passaggio dice che l'avvistamento di Fuller 'deve essere messo seriamente in discussione' perché parafrasa Norris; 'si è probabilmente copiato' è inferenza ragionevole ma 'non ha osservato direttamente' è un'estrapolazione leggermente forzata. La query non è autosufficiente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:3207064:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è nel testo quasi alla lettera (vendita del canile per costruire alloggi, quindi ordine di riesumare). Poco ragionamento, ma non errato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:5459461:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Calcolo banale (2018-73=1945), ma tipo 'implicazione' e risposta corretta. Il passaggio non è sul tema (biografia di Patricelli). Dipende da conoscenza esterna per ricondurre a 'liberazione italiana'; ma la query chiede l'anno e il calcolo funziona. Tipo più adatto: calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:005G0232:p127:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:2004127:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Da febbraio 1948 al 15 dicembre 1949 sono circa 1 anno e 10 mesi: corretto. La spiegazione però dice 'sottraendo l'anno', cosa imprecisa. La query è ambigua sul nome della nave.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che Di Mizio ha insegnato a Londra 'negli anni 1975-1976'; non dice che fosse prima della carriera televisiva né quanti anni fossero: 1975-1976 può essere 1 o 2 anni. La risposta 'due anni' è incerta e il quadro temporale 'prima della carriera televisiva' non è nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:30857:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:15G00201:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La query chiede 'quante ruote a terra' ma il passaggio parla di assi a terra (tre assi per il tipo b, quattro altrimenti). La risposta 'tre assi sono sufficienti' non risponde alla forma della domanda (ruote vs assi) e la spiegazione parla di 'ruote'. Query e risposta incoerenti con il testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:005G0025:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta è corretta (un responsabile individuato dai servizi veterinari della regione). La formulazione 'servizi veterinari locali' è imprecisa (sono regionali). Ragionamento minimo (singolare/plurale).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:8082144:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice solo che la produzione è venduta in parte fresca o salata; non esclude l'inscatolatura. Concludere 'No' dal silenzio del testo è un argumentum e silentio non valido.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:002G0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:2918752:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è sostanzialmente affermata nel testo ('distacco dai canonici temi sentimentali adolescenziali', 'tematiche più adulte'). Ragionamento molto limitato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:098G0451:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta, ma l'obbligo non è l'unico preliminare (parere del Consiglio di Stato ecc.) e la query dice 'in materia di trasporti' mentre il testo è generale. La frase è praticamente letterale. Il negativo 1 contiene lo stesso art. 17 comma 3 e risponde ugualmente.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:097G0247:p3"
+   ],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:wiki:9659874:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  },
+  "B:normattiva:048U0380:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il contributo riguarda il carbone consumato da stabilimenti industriali appartenenti agli esercenti, con esclusione dei consumi interni della miniera; la risposta è corretta. Tuttavia il caso (miniera che brucia il carbone nelle gallerie) è ragionevolmente un consumo interno. Il contributo è temporaneo (marzo-giugno 1948), non menzionato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:49.060856+00:00"
+  }
+ }
+}

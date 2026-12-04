@@ -1,0 +1,240 @@
+{
+ "batch": "llm-B-006",
+ "esportato": "2026-11-27T17:39:05.734490+00:00",
+ "valutazioni": {
+  "B:normattiva:098G0466:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è una sostituzione letterale presente nell'art. 1, lett. a), senza passo di ragionamento. Riformulare come implicazione (ad esempio: come cambia la composizione o l'elezione dell'organo).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:011G0098:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Sì' è troppo netta: il comma 3, lett. c), vieta la produzione salvo dimostrazione di non interferenza. Il passaggio prevede anche una condizione temporale (terreni con lo status dal gennaio 2008 in poi), non menzionata. Precisare: 'Sì, ma solo se si dimostra la non interferenza'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:2163901:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio usa 'si pensa' (ipotesi) e non parla di contrazione. La risposta presenta come certo un ruolo ipotetico e aggiunge la contrazione, che non è nel testo. Attenuare la formulazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:4169823:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è nel passaggio (il Presidente interviene perché il parco resti aperto); il ragionamento è una negazione minima. Accettabile, ma debole come test di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:003G0098:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta corretta ma indiretta: il triennio 2003-2005 coinvolge il 2003 e il 2005. Meglio rispondere 'nel 2003 e nel 2005'. Il tipo 'calcolo' è eccessivo rispetto al passo richiesto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:8030083:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che la descrizione di Fuller parafrasa quasi alla lettera il diario di Norris e che l'avvistamento va messo in discussione. Non dice esplicitamente che Fuller abbia copiato. La risposta è plausibile ma va attenuata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:3207064:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il motivo è indicato nel passaggio con 'pertanto' dopo la vendita del canile. La risposta è troppo sintetica: manca che il corpo andava rimosso perché il terreno sarebbe stato edificato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:5459461:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Risposta corretta (2018 − 73 = 1945), ma il passo di calcolo è minimo e il tipo corretto è 'calcolo', non 'implicazione'. Accettabile per un test semplice.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:005G0232:p127:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:2004127:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta corretta (da febbraio 1948 a dicembre 1949 è circa un anno e dieci mesi), ma la spiegazione sottrae solo gli anni (1949 − 1948 = 1) e non giustifica i mesi. Correggere la spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Conteggio banale (1975 e 1976) su una premessa ipotetica. La domanda non richiede ragionamento e la spiegazione ammette che il passaggio non chiarisce la durata. Eliminare o sostituire.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:30857:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è nel passaggio (la famiglia cattolica di rito greco giustifica la presenza dell'icona). Il collegamento è esplicito e il ragionamento è basso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:15G00201:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è la deroga esplicita all'art. 6 (tre assi per la tipologia b). Il ragionamento consiste nel riconoscere l'eccezione alla regola generale dei quattro assi. Accettabile ma debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:005G0025:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta (un responsabile individuato dai servizi veterinari regionali), ma è una parafrasi diretta del comma. L'inferenza 'una sola regione, un solo membro' è banale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:8082144:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:002G0254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta: il comma 4 finanzia le funzioni del comma 3 con stanziamenti del bilancio dello Stato. Il collegamento è esplicito e il ragionamento è basso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:2918752:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta parafrasa il passaggio (distacco dai temi adolescenziali, tematiche più adulte). La domanda sul 'tono' è interpretativa, ma la risposta è quasi letterale. Accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:098G0451:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'obbligo preliminare è scritto alla lettera nel passaggio (comma 3 dell'art. 17 della L. 400/1988 citato), senza passo di ragionamento. Inoltre il negativo normattiva:097G0247:p3 (art. 17 della L. 400/1988 riportato per esteso) risponde alla stessa query: è un falso negativo, e i due testi si sovrappongono.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:097G0247:p3"
+   ],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:wiki:9659874:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  },
+  "B:normattiva:048U0380:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:05.734490+00:00"
+  }
+ }
+}

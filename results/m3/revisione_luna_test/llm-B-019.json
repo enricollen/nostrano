@@ -1,0 +1,121 @@
+{
+ "batch": "llm-B-019",
+ "esportato": "2026-11-27T17:58:03.033655+00:00",
+ "valutazioni": {
+  "B:normattiva:005G0232:p130:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:normattiva:18G00074:p23:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio indica esplicitamente che il registro determina il corrispettivo maturato: la risposta è una ripresa diretta del testo, non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:3744717:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:9777566:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:2796892:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L’obiettivo è dichiarato direttamente nel passaggio («per assicurarsi la Chiesa locale»), quindi la risposta non richiede un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:normattiva:001G0490:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta ripete direttamente la disposizione secondo cui i riferimenti alle norme abrogate si intendono fatti agli articoli da 1 a 14; non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:2548882:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:261464:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il testo afferma direttamente che il pregiudizio lo accompagnava fin dalla partenza; inoltre non specifica che fosse stato portato dalla Germania, né fornisce l’informazione geografica su Bologna aggiunta nella spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:wiki:4619668:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che il secondo volume del prequel non è tradotto, ma non chiarisce se lo sia il primo: non sostiene che il prequel in generale non sia disponibile in italiano.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  },
+  "B:normattiva:098G0261:p13:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La norma riguarda gli strumenti finanziari non ridenominati, non qualsiasi certificato; la query non specifica che il certificato rientri in tale ambito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:03.033655+00:00"
+  }
+ }
+}

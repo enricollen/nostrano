@@ -1,0 +1,238 @@
+{
+ "batch": "llm-C-005",
+ "esportato": "2026-11-27T18:12:49.322317+00:00",
+ "valutazioni": {
+  "C:wiki:3890089:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:9293258:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la riscrittura aggiunge il 1907, non menzionato nella conversazione. Nel turno 1 l'etimologia franca andrebbe presentata esplicitamente come ipotesi.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:26G00192:3-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 sarebbe più naturale «di quale gruppo si avvale»; la riscrittura restringe il supporto alla preparazione del piano e non scioglie l'acronimo PNR.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:2918752:4-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «quel legame ideologico» non è stato introdotto; la riscrittura aggiunge la controcultura. Nel turno 3 manca il titolo Love You To, necessario a identificare il brano.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:20G00056:0-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 i dati personali non sono stati menzionati: «li tiene l'ufficio» segue una domanda sulle persone a bordo. Le riscritture dei turni successivi non identificano il decreto né il contesto dei dati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:093G0329:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce una licenza non identificata e la riscrittura cambia «quante volte» in «per quanto tempo». Nel turno 3 si restringono arbitrariamente le opere ai pozzi e la risposta omette l'eccezione e la chiusura prevista.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:6501457:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:9157018:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non nominano Labello, perciò non identificano autonomamente i prodotti cui si riferiscono.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:1442357:4-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il monumento del turno 2 non è stato introdotto e le riscritture non identificano Westerbork. Il turno 3 chiede il testo inciso, ma la risposta lo riassume anziché riportarlo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:091G0036:3-12": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 manca l'eccezione espressa dalla norma: il termine è di un mese salvo che sia previsto un termine diverso.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:7993204:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «in quegli anni» segue il riferimento al 1183, ma la riscrittura lo cambia in 1863-1865. La risposta aggiunge finestre laterali e statue non poste sopra la porta.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:088G0076:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La risposta iniziale confonde dati alternativi e omette condizioni. Il turno 3 generalizza istruzioni previste per prodotti specifici destinati al consumatore finale e omette l'eccezione sul tenore di grassi.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:5459461:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 l'«ufficiale citato» non è stato nominato nella conversazione; la riscrittura introduce arbitrariamente Witold Pilecki.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:4709434:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 usano «questa figura storica» e «questo leader» senza identificare Xiang Yu.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:093G0157:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 3 l'esclusione dalla quota è generalizzata a tutte le assunzioni con precedenza; il passaggio la limita ai casi e alle condizioni specificati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:5243003:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la formulazione «quale destino minaccia il complice al pescatore» e la relativa riscrittura sono poco naturali, pur restando comprensibili.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:099G0374:11-15": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 lascia indeterminato «quel termine». Nel turno 3 compare un gruppo di valutazione mai introdotto, senza identificare sufficientemente il comitato nella riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:095G0520:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano la ragioneria centrale presso il Ministero dei trasporti e della navigazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:wiki:2684001:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la «categoria più importante» non è identificabile dal contesto; la riscrittura assume che siano gli Oscar e chiede premi ricevuti, mentre la risposta riporta candidature. Nel turno 3 la parentela non è attestata dal riferimento P2.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  },
+  "C:normattiva:011G0097:0-12": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la riscrittura non identifica il decreto. Nel turno 3 l'impossibilità di marcare il prodotto non basta a imporre la marcatura sull'espositore: la norma prevede altre possibilità e condizioni.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:49.322317+00:00"
+  }
+ }
+}

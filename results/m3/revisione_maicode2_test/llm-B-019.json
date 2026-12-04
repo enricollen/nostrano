@@ -1,0 +1,121 @@
+{
+ "batch": "llm-B-019",
+ "esportato": "2026-11-27T19:08:40.236449+00:00",
+ "valutazioni": {
+  "B:normattiva:005G0232:p130:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:normattiva:18G00074:p23:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il corrispettivo maturato è indicato esplicitamente nel passaggio, quindi non richiede un'implicazione sostanziale. Inoltre il testo non afferma che senza il registro sarebbe impossibile calcolarlo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:3744717:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:9777566:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:2796892:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è una semplice parafrasi dell'espressione «per assicurarsi la Chiesa locale», riportata espressamente nel passaggio, senza un reale passaggio inferenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:normattiva:001G0490:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La conversione dei riferimenti agli articoli da 1 a 14 è dichiarata letteralmente nel comma 2; la voce non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:2548882:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:261464:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il pregiudizio risulta preesistente, ma il passaggio non precisa che sia stato portato «dalla Germania». Si dovrebbe dire soltanto che era già presente prima dell'arrivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:wiki:4619668:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio prova che la serie si è fermata al terzo volume in Italia e che il secondo volume del prequel non è tradotto, ma non stabilisce che l'intero prequel sia indisponibile in italiano. Va limitata la risposta a questi dati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  },
+  "B:normattiva:098G0261:p13:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il testo non consente di dire che il numero nominale in lire va letto direttamente come uguale numero di euro. Occorre precisare che il riferimento è all'euro con cifre decimali illimitate ed è espresso, per le operazioni indicate, in una quantità convenzionale corrispondente al valore nominale originario, con eventuale arrotondamento al centesimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:40.236449+00:00"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T17:49:02.397063+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 la riscrittura parla dei «servizi indicati alle lettere A e B» senza citare l'articolo di riferimento (art. 1, comma 1). Senza la conversazione non si capisce a quali servizi ci si riferisca. Correzione: «...per i veicoli impiegati nei servizi di cui all'art. 1, comma 1, lettere A) e B) del decreto?»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Al turno 2 la riscrittura parla di «gara d'appalto», ma il testo parla di procedura di affidamento di una concessione. Al turno 1 la risposta dice «oltre agli interessi legali», che sembra sommare gli interessi alla base: il testo dice invece che la penale non supera il 7% delle somme dovute e degli interessi calcolati al saggio legale. Correzione: «...relativa alla concessione delle lotterie nazionali a estrazione istantanea»; risposta: «Non più del 7 per cento delle somme dovute e degli interessi calcolati al saggio legale.»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Al turno 2 la riscrittura definisce EUFOR Althea «operazione militare dell'Unione Europea», ma il passaggio non lo dice: attribuisce all'UE solo la missione di polizia EUPM. Correzione: «Quale operazione militare, EUFOR Althea, vede la partecipazione di oltre 900 soldati italiani in Bosnia?». Il turno 3 aggiunge inoltre «attuale», che non è nel testo.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Al turno 3 la domanda chiede se la pubblicità possa suggerire un aiuto nel successo «sociale o affettivo», ma la riscrittura scrive «sociale o sessuale»: cambia il significato e la risposta riguarda un concetto diverso. Correzione della riscrittura: «La pubblicità delle bevande alcooliche può far credere che il consumo aiuti nel successo sociale o affettivo?». Al turno 1 la risposta «perché può essere indiretta» attribuisce al divieto una motivazione che il testo non esprime: il testo vieta la pubblicità indiretta idonea a promuovere i prodotti.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 la domanda parla di chi «organizza» i mercenari, ma il testo punisce chi recluta, utilizza, finanzia o istruisce. La riscrittura passa a «recluta o finanzia», quindi non corrisponde alla domanda. Correzione: «E per chi recluta, utilizza, finanzia o istruisce persone per commettere tali atti?»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:02.397063+00:00"
+  }
+ }
+}

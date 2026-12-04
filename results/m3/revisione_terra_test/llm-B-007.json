@@ -1,0 +1,250 @@
+{
+ "batch": "llm-B-007",
+ "esportato": "2026-11-27T18:05:03.137743+00:00",
+ "valutazioni": {
+  "B:wiki:542092:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'unico strumentista è Preston, ma il testo non esclude che altri membri abbiano composto brani.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:2192995:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il Virginia Tech è indicato esplicitamente come sede del progetto; non serve un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:15G00002:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta per l'accesso ai dati consentito dal comune, ma la verifica ministeriale non riguarda soltanto le PA centrali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:1041896:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il confronto sul dettaglio è esplicito; inoltre «garantisce» generalizza un risultato descritto nel contesto storico dei videogiochi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:090G0184:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:26G00192:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'omogeneità dei comportamenti sul territorio nazionale è già esplicitamente prevista nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:088G0228:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il divieto di opporre il segreto industriale per ostacolare i controlli è espresso direttamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La relazione fra i due tempi di percorrenza è riportata letteralmente nell'ultima frase.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:1837713:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Manca nella query l'ipotesi che Adamo non abbia peccato: solo a tale condizione il testo sostiene che l'incarnazione non sarebbe dovuta avvenire.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:048U0466:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "L'autorizzazione riguarda tutti gli accordi, ma consiste nell'iscrivere le spese in bilancio: non attesta che siano già coperte.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:3643999:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio menziona Londra, ma non la identifica come capitale britannica. La query dovrebbe nominare Londra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:6917424:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La precedenza di sacerdoti e cittadini di Delfi non implica che siano sempre presenti in coda. La domanda dovrebbe riguardare l'ordine di priorità, non la presenza effettiva di una fila.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:1979331:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:099G0479:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il termine decorre dalla carica delle bombole, non dal gonfiaggio dello zatterone. Occorre specificare che le bombole sono state caricate nel 2024.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:3224730:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo attribuisce l'impollinazione agli Euglossini in generale, ma non stabilisce che siano specificamente i maschi raccoglitori di essenze a impollinare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:011G0098:p16:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La regola richiede che sia non positivo il valore specifico el e che esista un valore standard per la filiera; non basta un generico calcolo negativo delle emissioni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:048U0530:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:048U0018:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice direttamente che le disposizioni con maggiorazioni superiori restano salve.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:wiki:9284525:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "ricerca"
+   ],
+   "nota": "Il passaggio parla dell'alluvione del 2013, non di piogge torrenziali, e collega già esplicitamente le misure ai danni limitati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  },
+  "B:normattiva:007G0217:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La sola presenza di un'auto straniera non assicurata non dimostra le condizioni previste dal testo, né la responsabilità per il sinistro; manca anche il contenuto della lettera b).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:05:03.137743+00:00"
+  }
+ }
+}

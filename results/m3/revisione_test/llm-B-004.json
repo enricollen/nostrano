@@ -1,0 +1,224 @@
+{
+ "batch": "llm-B-004",
+ "esportato": "2026-11-27T16:13:43.246969+00:00",
+ "valutazioni": {
+  "B:normattiva:091G0036:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:755488:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La spiegazione dice che la nipote era morta già 'al momento dell'abdicazione', ma Kaiulani morì nel 1899 e l'abdicazione è del 1893. Il passaggio dice solo che morì prima di Liliuokalani. Inoltre il testo non afferma che la successione fu 'complicata': la premessa della query è inventata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:008G0046:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma quasi alla lettera che si può estrarre energia da un buco nero rotante. Il ragionamento è minimo: serve solo associare 'oggetto celeste in rotazione' a 'buco nero rotante'. Il passaggio non dice esplicitamente che l'ergosfera sia la condizione necessaria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:3857547:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:5416451:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:012G0100:p7:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice letteralmente che il presidente 'non è tenuto a parteciparvi', quindi è quasi una ricerca diretta. La spiegazione aggiunge che 'non sarà presente fisicamente', cosa che il testo non afferma: non essere tenuto a partecipare non significa essere assente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:011G0205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:001G0490:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:6350419:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che le Fiandre hanno oggi 'un solo parlamento ed un solo governo'. È più una ricerca di fatto che un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:2882721:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dice esplicitamente che il Chelsea ha pagato la clausola rescissoria, quindi è una ricerca diretta. Il tipo 'confronto' è debole. La spiegazione parla del 'trasferimento più costoso', che non è ciò che la query chiede.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:096G0667:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:096G0265:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query riprende quasi alla lettera la formulazione del passaggio ('i prodotti da esse ottenuti non devono essere sottoposti alla bollatura sanitaria'). Il ragionamento è quasi nullo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:1587127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:normattiva:092G0131:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che il pagamento non è cumulabile 'fino a concorrenza degli importi', cioè la prestazione si riduce per l'indennità di mobilità e non è esclusa del tutto. Il 'No' secco, con la motivazione 'perché coincide', è un'eccessiva semplificazione. Meglio: 'Solo in parte: non è cumulabile fino a concorrenza dell'indennità di mobilità'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:3553456:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:804271:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente che l'album fu composto, registrato e prodotto da Wolf da solo, senza alcun musicista. La query è quindi una ricerca di fatto con poca inferenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:3222944:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  },
+  "B:wiki:9081254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:43.246969+00:00"
+  }
+ }
+}

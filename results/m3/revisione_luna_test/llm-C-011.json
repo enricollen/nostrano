@@ -1,0 +1,215 @@
+{
+ "batch": "llm-C-011",
+ "esportato": "2026-11-27T18:00:58.732290+00:00",
+ "valutazioni": {
+  "C:normattiva:093G0591:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:16G00215:4-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce i vincitori dei concorsi senza un riferimento preparato nei turni precedenti; la riscrittura è autonoma, ma non conserva una reale dipendenza dal contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:2796892:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce Bartolomeo Suawe e la sua sede vescovile, mai menzionati prima; la domanda non dipende dal contesto della conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:2337402:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La distruzione della piscina nel 70 consente solo una datazione «prima o poco dopo» quell'anno; il passaggio indica come termine ultimo della composizione l'inclusione nel Vangelo di Giovanni.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:011G0098:12-16": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le risposte sono incomplete: il passaggio include anche aree per ecosistemi o specie rari e minacciati e riporta otto convenzioni OIL, non solo quelle citate.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:2684001:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:505717:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce la conversione in moschea e gli elementi aggiunti, non menzionati nei turni precedenti; la domanda non dipende dal contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:6350419:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:20G00136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 passa all'adeguamento degli statuti dei sistemi collettivi, un tema non introdotto nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:5312763:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno precedente riguarda il 2011, ma domanda e risposta del turno 3 passano alla stagione 2014: la riscrittura non mantiene il riferimento temporale della domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:076U0614:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce il controllo della capacità senza un riferimento contestuale che lo colleghi alla domanda precedente sui contrassegni.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:24G00226:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la lista degli uffici dal 2027 è incompleta: omette la procura generale presso la corte di appello e la Procura generale presso la Corte di cassazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:16G00119:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:092G0131:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:1041896:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:095G0520:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dalle competenze della Divisione II alla dotazione organica di una qualifica dirigenziale, senza un collegamento contestuale sufficiente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:normattiva:011G0108:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 cita solo la soglia del fatturato, ma il passaggio richiede anche il rapporto di subfornitura con committenti ammesse alle procedure indicate.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:5243003:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il passaggio dice che Amalia spegne il faro per vendetta, ma non afferma che intendesse causare l'annegamento di Salvatore.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  },
+  "C:wiki:9673388:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce la brigata comandata da Wingate, non menzionato prima; il turno 3 introduce a sua volta i Merrill's Marauders senza un riferimento precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:58.732290+00:00"
+  }
+ }
+}

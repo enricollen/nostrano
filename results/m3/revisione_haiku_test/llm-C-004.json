@@ -1,0 +1,213 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T17:45:43.979118+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Al turno 3 la domanda usa 'sua innocenza' ma l'ultimo soggetto nel dialogo è Ouattara, mentre la riscrittura riferisce l'assoluzione a Gbagbo, che nel dialogo non è mai nominato. Meglio: 'Quando è stata confermata l'assoluzione di Gbagbo?'. Al turno 1 'causa principale' riceve un elenco di quattro cause, che il passaggio non gerarchizza.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 1 la risposta attribuisce al CIPI l'aver 'sentito il parere della regione', ma nel passaggio è il Ministro a sentire la regione prima di sottoporre la domanda al CIPI. Correzione: 'Il CIPI approva la domanda, dopo che il Ministro, sentita la regione, l'ha sottoposta al suo esame'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 2 'quegli impegni' non ha un antecedente nel dialogo, perché il turno 1 parla di finalità e non di impegni. Il riferimento è comprensibile solo dal passaggio P2. Meglio: 'E quali conseguenze ci sono se una fondazione non rispetta gli obblighi assunti?'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Al turno 2 'E a chi li consegno io?' riprende 'li' dai riferimenti alla lira del turno 1, che non si consegnano a nessuno. La riscrittura passa a 'titoli', cioè un oggetto nuovo non menzionato. Il salto tematico è brusco: un dialogo più naturale collegherebbe la dematerializzazione agli strumenti del turno 1.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Al turno 3 la domanda 'cosa gli accade subito dopo?' riferisce il passaggio P2 alla rivelazione, dopo la quale Cyrano muore. La risposta invece descrive l'imboscata, che avviene prima della rivelazione e non dopo. La riscrittura è errata: parla di un evento 'poco prima che Cyrano muoia' e aggiunge che Cyrano 'si renda conto di essere amato', che il passaggio non dice (è Rossana a capire). Correzione: 'Cosa accade a Cyrano subito dopo che Rossana capisce chi scrive le lettere?' con risposta 'Muore'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 1 la domanda chiede quanto tempo ha l'utente per chiedere l'attestazione, ma la risposta indica il termine di quindici giorni per ottenerla dall'assicurazione. Il passaggio fissa il termine per l'assicurazione. Al turno 2 la risposta 'Sì' ometti il limite del passaggio: il ristoro vale 'nei limiti in cui sussista la responsabilità civile dei conducenti'. Correzione: 'Sì, nei limiti in cui sussista la responsabilità civile del conducente'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 2 'E se c'è sangue invece che solo acqua?' presuppone un accumulo di liquido 'd'acqua' che nel dialogo non è mai stato introdotto (il turno 1 riguarda la sinoviectomia). La risposta 'Si parla di emartro' è corretta ma incompleta: andrebbe precisato che con sola acqua si parla di idrarto.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 3 la domanda chiede 'quanto si paga', ma la riscrittura parla di 'sanzione minima', mentre la risposta riporta l'intervallo da centomila a un milione. Correzione: 'Quale multa è prevista per chi trasporta i prodotti rifiutando di esibire la bolletta di legittimazione?'. Anche al turno 1 'armi' generalizza il passaggio, che parla di 'prodotti' (armi, munizioni, esplosivi).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 1 la risposta colloca il minimo di temperatura 'alla mesopausa'. Il passaggio, però, dice anche che il minimo (tra -70 e -140 °C) si trova intorno agli 80 km, mentre la mesopausa è a circa 100 km. Meglio: 'Il minimo, tra -70 e -140 °C, si trova intorno agli 80 km; la mesopausa, sotto i 130 K (circa -143 °C), è il limite più freddo'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 1 la risposta dice che Federico 'era molto povero' e aveva bisogno dei soldi per 'spese e debiti'. Il passaggio parla solo di 'problemi pecuniari' e di un'unione con una ricca principessa gradita alla Casa d'Austria, e omette gli obiettivi politici (Boemia, Ungheria, prestigio imperiale). Correzione: 'Federico III aveva problemi finanziari e cercava, con un'unione con una ricca principessa, di sostenere le sue ambizioni politiche'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 3 la risposta scrive 'Volpi di paluzione', mentre il passaggio ha 'Volpi di palude'. Refuso da correggere.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 la riscrittura colloca le requisizioni 'tra il 1917 e il 1918', mentre il passaggio le data tra il 29 marzo e il 9 novembre 1917. Al turno 3 la riscrittura definisce la campana 'la più grande rifusa nel 1818', affermazione che il passaggio non fa (dice solo che è una delle maggiori realizzazioni dell'Ottocento). Correzioni: 'tra il 1917' e 'una delle campane più significative fuse nel 1818 a Trento'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 1 la risposta indica il procuratore generale come alternativa al presidente del tribunale nel presiedere la Conferenza. Il passaggio dice che, per le materie di sicurezza, il procuratore generale 'compone' la Conferenza nelle sedi che non sono capoluogo di distretto, senza presiederla. Correzione: 'Il presidente del tribunale; per le materie di sicurezza, la Conferenza può essere composta dal procuratore generale'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:43.979118+00:00"
+  }
+ }
+}

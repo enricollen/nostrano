@@ -1,0 +1,245 @@
+{
+ "batch": "llm-B-018",
+ "esportato": "2026-11-27T18:09:49.064822+00:00",
+ "valutazioni": {
+  "B:wiki:3088224:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "L'ordine degli eventi è esplicito; inoltre non si può dedurre che la decisione non fosse definitiva o attuata quando nacque il comitato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:099G0374:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:037U2358:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:098G0302:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il coefficiente 4 non vale indistintamente per ogni bene e uso: occorre specificare che il caso rientra nell'art. 6 e non nelle esclusioni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:90425:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:8030083:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "La discrepanza è riportata, ma il testo non dice che abbia contribuito alla dichiarazione di inesistenza, né che ne sia stata una causa fondamentale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:065U0028:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Il testo parla di prelievi, non stabilisce che siano dazi, e prevede limitazioni. Anche sostituendo «dazi» con «prelievi», l'estensione sarebbe esplicita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:5323977:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La query confonde grado e ordine: deve riferirsi a un'equazione differenziale lineare ordinaria del secondo ordine, non a una generica equazione di secondo grado.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:012G0124:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "I quindici mesi riguardano il permesso Carta blu per lavoratori stranieri altamente qualificati, non qualsiasi titolo di soggiorno legato a un impiego.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:008G0012:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La spiegazione include erroneamente i sottoposti. Le informazioni possono provenire da ufficiali in servizio permanente che hanno o hanno avuto l'interessato alle dipendenze; non si parla di testimonianza formale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:1217379:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma già che mancano stelle particolarmente massicce perché esplose come supernovae.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:090G0184:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "Alla domanda se perde le ferie la risposta deve iniziare con «No». Inoltre la norma contempla esplicitamente l'assenza per l'intero anno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:30857:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La media è calcolabile per il 1754; la query dovrebbe precisare l'anno anziché riferirsi genericamente al Settecento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:9157018:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:3248834:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Avere 21 anni nel momento dell'incarico del 1949 permette una nascita sia nel 1927 sia nel 1928, secondo la data del compleanno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:normattiva:076U1026:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La necessità della regolarizzazione quando manca la data presunta del parto è già esplicita nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:5675048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:273880:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta dovrebbe precisare che si tratta della posizione della dottrina prevalente, come indicato nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  },
+  "B:wiki:2163901:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Si può inferire che la rimozione del calcio tramite quella pompa sarebbe compromessa, non che la contrazione continuerebbe certamente senza possibilità di rilassamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:49.064822+00:00"
+  }
+ }
+}

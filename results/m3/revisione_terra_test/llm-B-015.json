@@ -1,0 +1,248 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T18:08:39.437653+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Il passaggio non dice che il Campidoglio si trovi a Roma. La menzione del Campidoglio in una scena greca è invece già esplicita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La query riformula quasi letteralmente la definizione di avaro; non richiede un confronto. Inoltre il vizio richiesto è l'avarizia.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda riprende la condizione e la conseguenza già espresse nella norma, senza un caso che richieda un'ulteriore applicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'estratto non chiarisce a quale procedimento si riferiscano le condizioni derogate: la sperimentazione è indicata come già effettuata, non come l'azione che può senz'altro procedere senza urgenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo rinvia alle norme nazionali sulla sostituzione, ma non ne riporta il contenuto e non dimostra che la sostituzione sia consentita nel caso. Riguarda inoltre prescrizioni di Stati membri UE, non di qualsiasi paese europeo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La norma riguarda l'imputato che viola gli obblighi imposti, non genericamente un indagato. La query va riferita a quel soggetto e a quegli obblighi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Il testo attribuisce importanza linguistica alle Glosse, ma non confronta Suso con altri monasteri né ne dimostra l'unicità; la caratterizzazione delle Glosse è già esplicita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La risposta confronta il 1911 con il 1891, vent'anni prima; il passaggio non dà il numero del decennio precedente. La query dovrebbe indicare il 1891.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il confronto è già esplicito: Roma è descritta come non tesa rispetto alle pressioni di Los Angeles.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "Manca il mese di inizio nel 2006, quindi tre anni e mezzo non sono determinabili. Neppure l'anno di nascita 1988 è deducibile con certezza; il testo non la qualifica come modella nel 2009.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La maggiore esposizione alla contraffazione è già esplicita e non è quantificata. Il testo indica come intento fare pressione sul governo, non ridurre i costi di stampa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Nove anni è l'intervallo tra le due date, non il periodo massimo di gestione: gli affidamenti considerati iniziano nel 2000.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La norma limita il conteggio delle emissioni ai fini indicati, non vieta in generale di menzionarle in una relazione. La query dovrebbe chiedere se possano essere conteggiate a quei fini.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo non esclude biglietti già posseduti o altre modalità di acquisto o ottenimento: partecipare produce biglietti, ma non è dimostrato che sia l'unico modo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:39.437653+00:00"
+  }
+ }
+}

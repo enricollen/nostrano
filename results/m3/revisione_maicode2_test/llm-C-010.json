@@ -1,0 +1,227 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T19:14:06.084396+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "La risposta al turno 1 aggiunge un ente estraneo alla domanda; al turno 3 «tutto questo» viene ristretto al solo trasferimento del personale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 parla di falsificazione, mentre il passaggio e la riscrittura riguardano la sostituzione non conforme del passaporto: non è lo stesso illecito.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Quella sfilata storica» non ha alcun antecedente nei turni precedenti; la riscrittura introduce per la prima volta la Battle of Versailles.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 usa «unico erede», mentre il passaggio parla di unico superstite e comprende anche fratelli e sorelle.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Al turno 2 non sono mai state introdotte una superficie esterna e una interna; la riscrittura ne crea il riferimento senza antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "I turni passano senza raccordo da IVA cinematografica a frodi sulla benzina e poi a regole di notifica; le riscritture forniscono contesti mai stabiliti nella conversazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "«Subito dopo» si riferirebbe al matrimonio del 1936, ma la riscrittura sostituisce un diverso antecedente, la laurea, e la risposta riguarda l'impiego iniziato nel 1938.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce improvvisamente la festa patronale, senza rapporto con i rimborsi di missione discussi nel turno 1.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Lì dentro» al turno 2 non si riferisce a nessuna chiesa menzionata prima; la riscrittura introduce autonomamente la chiesa parrocchiale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 presume che il genitore adottivo e il salvataggio siano già stati menzionati; la riscrittura colma questo antecedente mancante.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Dopo una domanda sui canali italiani, «quel problema» è senza referente. Inoltre Chris Noth non prese semplicemente il posto di D'Onofrio, e Jeff Goldblum arrivò in una fase successiva.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 parla di «l'auto» senza che alcuna auto sia stata introdotta nel turno precedente; la riscrittura aggiunge il contesto narrativo mancante.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 cambia senza raccordo dagli indennizzi alla segnaletica; la riscrittura limita le modifiche all'articolo 83, ma la risposta include anche la modifica «obbligo/prescrizione» dell'articolo 84.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:06.084396+00:00"
+  }
+ }
+}

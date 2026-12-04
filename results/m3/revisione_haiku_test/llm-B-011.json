@@ -1,0 +1,229 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T17:40:49.785073+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio non dice che il presente della serie sia il 2018: quell'anno compare solo nei flashback (apertura del Mandalay). Il 2040 è quindi una deduzione non supportata dal testo; la domanda andrebbe riformulata senza assumere un anno presente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "1936 meno 17 dà un limite massimo (nato entro il 1919 circa), non una stima probabile: la spiegazione presuppone che l'incontro con il cinema sia avvenuto subito prima del 1936. Inoltre Colangeli lavorava già in EIA prima del 1936, quindi 'iniziò a lavorare nel 1936' non è esatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è letterale nel testo (niente paniers, più gonne per dare volume). Il quesito richiede però di collegare 'paniers' a 'fianchi rigidi', termine che non compare nel passaggio: domanda poco ragionata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il comma 5 esonera dalla restituzione solo se il beneficiario dimostra che la differenza non è imputabile né a dolo né a colpa. La query dice solo 'senza dolo' ed 'erroneamente': la risposta 'non deve restituire nulla' è affermata in modo assoluto. Correzione: 'Non deve restituire nulla solo se dimostra l'assenza di dolo e di colpa; altrimenti deve restituire le somme, e per le annualità successive il premio copre solo le unità accertate.'",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta 'Sì' è corretta (Juan van der Hamen è del Seicento, quindi prima del 1786). Però il passaggio dice che l'ispirazione è solo probabile ('potrebbe riferirsi', 'probabilmente noto al Goya'): la premessa della domanda è presentata come certa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è dichiarata quasi alla lettera ('ebbe alto prestigio... creò un tipo di edificio ancor più prestigioso della basilica'); la domanda richiede poco più di una ricerca. Il testo dice 'cupola', non 'grande cupola'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda è ambigua: se 'mantenendo l'identità' significa dati identificabili, 'No' è corretto; se significa anonimato, la risposta è fuorviante, perché il testo consente la diffusione in forma anonima per finalità statistiche, di studio, di informazione e di ricerca. Va esplicitata l'ambiguità e la condizione sulle finalità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il risultato 10 è corretto (7 pirofregate ad elica + 2 a ruote + 1 pirocorvetta, tutte in legno), ma è un calcolo (somma), non un'implicazione. La flottiglia cannoniere che partecipò al bombardamento non è descritta come lignea, quindi il quesito andrebbe precisato sulla II Squadra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 25 febbraio 2004 all'inizio di novembre 2012 passano circa 8 anni e 8 mesi, non 8 anni e 9 mesi. Errore di approssimazione minore; la risposta resta utilizzabile con la correzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi direttamente che i genitori morirono nel 1822 e che poi iniziò a lavorare come istitutrice; la domanda richiede solo di combinare due frasi. Il tipo 'implicazione' è improprio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che la risposta non ha parlato delle violazioni e non ha chiesto scuse: è una ricerca letterale. 'Ha evitato' attribuisce un'intenzione non presente nel testo, e il 'rifiuto' citato nella spiegazione non compare nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:49.785073+00:00"
+  }
+ }
+}

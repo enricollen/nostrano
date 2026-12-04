@@ -1,0 +1,213 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T20:40:14.787620+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta identifica correttamente il 'bucket' con massimale maggiore (15.000-90.000 €) ma cita 'mancata compilazione della relazione di sicurezza' invece dell'omessa valutazione di cui alla query; la formula andrebbe allineata (l'omessa valutazione/relazione insieme al massimale 90.000).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'il film è perduto e non esiste' eccede il testo: il passaggio dice solo che il film 'non risulta presente' nei cataloghi dell'E.N.I.C. ed è 'da considerarsi perduto', senza provare l'impossibilità di trovare una copia; il core (No) è giusto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "La condizione di esclusione è 'non aver riportato condanne per reati non colposi sanzionati con reclusione non inferiore a due anni'; la query non fornisce la durata della condanna per furto aggravato, e un eventuale condanna sotto i due anni non escluderebbe la concessione. La risposta 'non può ottenere la concessione' è eccessiva senza quel dato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:40:14.787620+00:00"
+  }
+ }
+}

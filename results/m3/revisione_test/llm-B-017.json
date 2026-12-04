@@ -1,0 +1,231 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T16:15:34.830300+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il comma 2 riguarda il datore 'non assoggettabile' alle procedure concorsuali, non semplicemente 'non fallito'. La spiegazione equipara le due cose e parla di datore 'solvibile', che nel testo non c'è. La risposta resta corretta, ma la query andrebbe riformulata (es. 'datore non assoggettabile a fallimento').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è praticamente scritta nel passaggio ('sterzavano... distoglievano lo sguardo'), senza vero ragionamento. La query non nomina l'evento (Balloonfest), quindi è poco autonoma. La spiegazione aggiunge un'affermazione sulla 'causa principale' che il testo non fa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'effetto del silenzio ('quanto dichiarato si considera conforme') è enunciato quasi alla lettera. La spiegazione aggiunge che la registrazione 'diventa definitiva', cosa che il testo non dice.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice solo che il film non risulta nei cataloghi dell'E.N.I.C. e quindi è 'da considerarsi perduto'. La risposta 'non esiste' e la spiegazione 'non esiste più una copia' sono più forti del testo, e la query parla genericamente di 'archivi pubblici'. Meglio: 'No, è considerato perduto'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che le indicazioni 'possono figurare solo sull'imballaggio globale', cioè lo consente. La risposta 'Solo sull'imballaggio esterno' lo presenta come divieto di apporle altrove. Il caso inoltre presuppone che i sacchettini non siano venduti singolarmente al dettaglio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice espressamente che le istanze sui tributi provinciali vanno alle Province, quindi la risposta è una ricerca diretta. La query parla di 'richiesta di parere' invece di interpello, e la spiegazione ha un refuso ('contributo').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query non nomina Thälmann ('questo leader comunista'), quindi da sola non è autonoma né identificabile. La motivazione è enunciata quasi alla lettera nel testo, senza ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il requisito esclude chi ha condanne per reati non colposi con reclusione non inferiore a due anni. Il passaggio non dice che il furto aggravato rientri in questa soglia (la pena minima non è indicata). La conclusione richiede una conoscenza esterna. La query dovrebbe indicare la pena.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo parla di concepimento, non di nascita, mentre la query chiede 'quando deve nascere'. Generalizzare a regola ('deve') è contraddetto da Paz, concepita prima del ritorno dal portale ma dotata di poteri. La query non cita la serie Teen Angels.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il comma 3 dà direttamente la regola (L = metà della lunghezza del percorso non controllabile). Non c'è un caso concreto da applicare, quindi 'applicazione_a_un_caso' non è appropriato: è una ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Sono due fatti dichiarati letteralmente nell'ultima frase del passaggio; l'unico passo è riconoscere che l'exclave di Bajkonur è in Kazakistan. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La possibilità di sostituire la quota capitale con buoni in euro è scritta alla lettera nell'art. 178-bis. La spiegazione speculativa sui 'vecchi titoli non in euro' non è nel testo. Manca la condizione che serva un decreto del Ministro e la richiesta del sottoscrittore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:34.830300+00:00"
+  }
+ }
+}

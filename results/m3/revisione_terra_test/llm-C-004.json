@@ -1,0 +1,244 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T18:11:23.452416+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il ballottaggio non è introdotto prima del turno 2; nel turno 3 Gbagbo non è mai stato nominato e «sua» rimanda piuttosto a Ouattara.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 non identifica il contributo alle unità minerarie, rendendo la ricerca troppo generica.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La relazione al Congresso e la proposta di amnistia non sono state introdotte; al turno 3 non è chiaro se «morta» si riferisca a Victoria o a Liliʻuokalani.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La battaglia del 1943 non è mai stata menzionata: «quella battaglia» non ha un antecedente identificabile.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Al turno 2 «quegli impegni» non ha un antecedente: gli impegni dell'articolo 17 non sono stati menzionati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 generalizza ai titoli senza identificare quelli soggetti alla specifica disciplina transitoria; anche il turno 3 non identifica il decreto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "La lettera era scritta da Cyrano come Cristiano, non da Cristiano. Al turno 3 si chiede cosa accada dopo la rivelazione: Cyrano muore, mentre l'imboscata è precedente; non è attestato che lui si renda conto di essere amato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "L'attestazione può essere richiesta in qualunque momento; i 15 giorni riguardano il rilascio. Al turno 2 mancano il coinvolgimento di un veicolo e il limite della responsabilità civile dei conducenti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "L'accumulo di liquido non è stato introdotto al turno 2. Al turno 3 «quel termine tecnico» non identifica sinoviale, mai nominato nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce senza antecedenti la documentazione per il riconoscimento degli stabilimenti, non collegata alla precedente domanda sugli imballaggi.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La riscrittura del turno 2 non identifica il decreto; al turno 3 la bolletta di legittimazione non è mai stata introdotta e «il documento» non la individua.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il passaggio non fornisce una temperatura minima registrata, ma una soglia alla mesopausa. Al turno 3 la riscrittura restringe ai meteore dei «corpi» non altrimenti specificati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Il passaggio parla di problemi pecuniari, non di povertà estrema o debiti da pagare. Al turno 2 non è chiaro che «lo ha fatto» significhi celebrare il matrimonio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il concorso per ispettore superiore, indispensabile per individuare i punteggi richiesti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture non identificano Yoghi o il film. Nel turno 3 il nome corretto è «Volpi di palude», non «Volpi di paluzione».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non nominano i Kingdom Come; la terza omette anche Oslo e restringe arbitrariamente la domanda a un ex membro dei Lacrimosa.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Al turno 2 «ne» rimanda alle statue, non alle campane mai nominate. Al turno 3 la riscrittura introduce anche il superlativo «più grande», non stabilito dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "L'ISIN assegna i 30 giorni ove necessario, non automaticamente. Al turno 3 la relazione non è stata introdotta e non è identificabile dal contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il procuratore generale può richiedere la convocazione e partecipare, ma il passaggio non gli attribuisce la presidenza. Il termine di cinque giorni riguarda le deliberazioni relative ai compiti dell'articolo 4.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:23.452416+00:00"
+  }
+ }
+}

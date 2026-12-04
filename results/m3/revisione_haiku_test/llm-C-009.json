@@ -1,0 +1,221 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T17:49:19.049115+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 3: la riscrittura è grammaticalmente errata («se il titolare viene contestata la detenzione»). Più corretta: «se nei confronti del titolare viene contestata la detenzione o la cessione abusiva di tabacchi?». La risposta è parziale: la sospensione va da 5 giorni a 1 mese e si applica in aggiunta alle sanzioni pecuniarie.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: l'elenco delle materie è parziale (mancano, tra le altre, biodiversità, risorse ittiche marine, biotecnologie, specie cacciabili, reti irrigue). Turno 2: «istituto ministeriale» è un'imprecisione rispetto a «Ministero per le politiche agricole»; il passaggio da enti locali al nuovo Ministero è poco fluido.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la domanda chiede cosa accade se manca l'alimentazione elettrica, mentre la riscrittura parla di perdita del segnale elettrico. Il passaggio parla di «assenza di segnale elettrico». Formulazione più fedele: «Cosa succede se viene a mancare il segnale elettrico durante il funzionamento?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta omette le conseguenze indicate dall'art. 2 (sanzioni penali e disciplinari, obbligo di risarcimento del danno) e il termine di 48 ore per la rettifica. Integrare, ad esempio: «Oltre alle eventuali sanzioni penali e disciplinari e al risarcimento del danno, l'interessato può chiedere la rettifica, che va effettuata entro 48 ore; se non accolta, può rivolgersi al tribunale ex art. 700 c.p.c.».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: «rarissima» esagera. Il passaggio dice «estremamente rara sull'Etna»: va specificato il contesto locale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 1: refuso «Dovono». Turno 2: la domanda chiede chi controlla il rispetto delle norme su orario e riorganizzazione sanitaria, ma la riscrittura la trasforma in una domanda sulla vigilanza IVASS sulle assicurazioni. Cambia il senso e il discorso passa da sanità ad assicurazioni senza collegamento. Correggere il turno 2 mantenendo un unico tema, ad esempio una domanda autonoma sull'IVASS nel passaggio P2.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Turno 3: «furgone rubato» non compare nel passaggio, che parla solo del furgone usato nella rapina. È un'inferenza. Più fedele: «il furgone usato per la rapina».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Turno 2: il passaggio non dice che la spirale è sconsigliata a chi ha partorito con taglio cesareo. Dice che è consigliata a chi ha partorito per via vaginale e che, dopo cesareo, la cervice non si è aperta. Il passaggio dice inoltre che molti ginecologi preferiscono non prescriverla alle nullipare. Correzione della risposta: «È consigliata a chi ha già partorito per via vaginale; molti ginecologi preferiscono non prescriverla alle nullipare.» Nota: il passaggio P2 contiene una frase corrotta (parti vuote dopo «alle nullipare»).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: l'elenco degli articoli è corretto, ma omette le esclusioni previste dal passaggio: art. 33 senza il riferimento all'art. 40, comma 3-quater; art. 57, comma 1, lett. a), con la stessa esclusione; art. 62 senza le parole «almeno tre».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la serie è «Yu degli spettri» (Yu Yu Hakusho), non «Yu-Gi-Oh!», che non compare nel passaggio: risposta inventata. La riscrittura è grammaticalmente errata («In quale anime»). Correzione: «In quale serie animata compare il figlio di Enma che smista le anime?»; risposta: «Compare in Yu degli spettri, dove si chiama Koenma.» Minore: nel turno 2 «bruciata» non è nel passaggio.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 2: la domanda parla di «piano integrativo» e di «aggiornamento», termini assenti nel passaggio, che parla di un Piano nazionale predisposto ogni due anni. La riscrittura corregge il termine ma sostituisce «aggiornato» con «elaborazione», cambiando leggermente il senso. Turno 3: la risposta è parziale, perché omette l'Ufficio del Ministro per l'integrazione e il rappresentante del Ministro per le pari opportunità.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: la Coppa delle Coppe e la finale di Skellefteå sono nel passaggio P1, non in P2: il riferimento va corretto in P1. Inoltre «quella finale europea» non ha un antecedente nei turni precedenti, perché il turno 2 riguarda i play-out.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: «i comuni di Vicenza e Brescia» è una lettura errata. Il passaggio parla di comuni situati nelle province di Vicenza e di Brescia, e le funzioni sono esercitate dalle province autonome di Trento e Bolzano, non dai comuni. Correzione: «Le province autonome di Trento e di Bolzano; per i comuni delle province di Vicenza e Brescia che ne facciano richiesta, le funzioni sono esercitate dalle province autonome.»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il turno 2 cambia argomento senza transizione, passando dalle sanzioni per gli stranieri all'orario di lavoro sanitario, e la «E» iniziale non è giustificata. Risposte e riscritture sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:19.049115+00:00"
+  }
+ }
+}

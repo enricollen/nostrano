@@ -1,0 +1,212 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T20:07:45.508180+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta aggiunge 'muore volontariamente' pur non essendo esplicitamente affermato nel passaggio, che dice solo che il protagonista 'decide di avvelenarsi'; il resto (progressione interesse donna → narcisismo → avvelenamento) è corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La spiegazione afferma che la traduzione latina garantì la larga diffusione in epoca cristiana medievale, ma il passaggio collega la fama del libro solo alla conoscenza in Italia grazie al traduttore e qualifica l'Almagesto come 'il libro scientifico più noto'; l'inferenza sulla diffusione è plausibile ma non esplicitata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta (Pokémon Smeraldo), ma la spiegazione aggiunge 'remake' e 'più contenuti e flessibilità rispetto agli originali', non esplicitamente supportati: Drake elogia solo il 'netto allontanamento' da Rubino/Zaffiro; Lucas M. Thomas lamenta solo le limitazioni del Parco Lotta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:07:45.508180+00:00"
+  }
+ }
+}

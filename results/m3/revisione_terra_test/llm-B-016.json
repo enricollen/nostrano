@@ -1,0 +1,243 @@
+{
+ "batch": "llm-B-016",
+ "esportato": "2026-11-27T18:08:35.181168+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0443:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "Il brano non identifica la parte bianca con l'endocarpo né autorizza esplicitamente l'uso delle scorze nelle marmellate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:071U0687:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta dovrebbe essere: sì, di norma dopo il quinto anniversario dell'acquisto e a giudizio discrezionale del Ministero.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:000G0356:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il testo impone la conservazione da parte del pubblico ufficiale, ma non prescrive che avvenga presso la sua sede. Va inoltre precisato il tipo di atti disciplinati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:14G00028:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il divieto di gettoni per la partecipazione alle sedute è espresso direttamente nel passaggio; il caso non richiede un ulteriore ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:7233110:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il foro è l'unica comunicazione indicata tra le camere, ma il testo non dimostra che fosse praticabile da una persona.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:17G00151:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "non_risponde"
+   ],
+   "nota": "La norma risponde direttamente per gli ispettori ISIN e le attività soggette alla vigilanza indicata, non per qualsiasi impianto e ispettore nazionale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:9804824:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio attribuisce esplicitamente al 2-AG la prevenzione della secrezione eccessiva; la domanda non richiede un confronto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:2950225:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice già che un buco nero da collasso può non essere assisimmetrico: la domanda ne riformula direttamente il contenuto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:6459678:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta richiede il calcolo 3 × 4: il tipo appropriato è calcolo, non implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:24G00156:p7:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La norma riguarda la vendita senza autorizzazione, non necessariamente la vendita di tabacchi provenienti da fonti non autorizzate. Le soglie riguardano la riduzione della sanzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:9481431:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [],
+   "nota": "Il calcolo è corretto, ma la query non identifica né lo scultore né il museo; occorre specificare Pappas e il Museo Benaki.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:2022909:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:8628418:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda chiede quali persone: la risposta deve nominare Wagner e Leidolf. «Le prime due» è ambiguo e non corrisponde alle prime due nominate nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:001G0517:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "non_risponde"
+   ],
+   "nota": "La sostituzione informatica è prevista direttamente dal testo per i registri degli istituti vendite giudiziarie; la query non identifica tale ambito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:7896495:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il risparmio sui costi del trasporto fluviale è dichiarato esplicitamente. Il confronto con alternative terrestri nella spiegazione non è specificato dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:9673388:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'assenza di comunicazioni satellitari è indicata direttamente come causa nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La spiegazione introduce il caso dello scorrimento dell'acqua anziché quello industriale. Va precisato che la verifica citata riguarda il rinnovo delle concessioni irrigue.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:normattiva:009G0143:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query dovrebbe precisare l'ambito delle sostanze chimiche e parlare di sanzione amministrativa pecuniaria, non di multa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  },
+  "B:wiki:2036777:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:35.181168+00:00"
+  }
+ }
+}

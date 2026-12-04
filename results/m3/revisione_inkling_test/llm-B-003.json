@@ -1,0 +1,222 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T20:11:07.323643+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta (l'assistente sociale disse che era il genere di donna più adatto all'adozione), ma il ragionamento resta vicino a una citazione parafrastica; inoltre l'inferenza 'non ha ritirato il bambino' non è esplicitamente supportata dal passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La spiegazione riordina male i riferimenti del testo (nel passage la 'Dichiarazione' è citata prima del documento del 1997); la conclusione (Dichiarazione posteriore al 1997) resta corretta grazie a 'già la Commissione... aveva pubblicato nel 1997'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta (lettera a-bis abrogata), ma il ragionamento è minimale: lettura diretta della nota di abrogazione più un passo di inferenza molto breve.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query chiama il testo 'dramma shakespeariano' mentre il passaggio parla di 'commedia shakespeariana'; la risposta (già esisteva una prima trasposizione cinematografica) è corretta ed è un'inferenza valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il ragionamento è di fatto di calcolo (differenza tra le date 2 settembre 2022 e febbraio 2023); il tipo 'implicazione' non è consono, calcolo sarebbe più coerente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "L'esito (65+4=69) deriva da un'addizione; 'implicazione' è dubbio, calcolo sarebbe più coerente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta (87ª stagione → 86 edizioni precedenti) richiede una sottrazione; 'implicazione' è non propriamente consono, calcolo sarebbe più coerente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta di base è corretta, ma la spiegazione estende oltre il testo ('non potrà ricevere i documenti tramite un corriere esterno o a domicilio'); il passaggio dice solo che gli abbonati effettuano in proprio la consegna presso il locale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:11:07.323643+00:00"
+  }
+ }
+}

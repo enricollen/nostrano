@@ -1,0 +1,89 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T16:18:38.869172+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «le prime due categorie di mezzi» non ha un antecedente nella conversazione, perché il turno 1 parla di concessione e non di categorie. La riscrittura introduce «lettere A e B», che il contesto non permette di ricavare. Sarebbe meglio che la domanda stessa citasse le categorie A e B. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: passaggio brusco dalle penali delle concessioni a distanza alla gara per le lotterie istantanee. «La futura procedura selettiva» non è risolvibile dal contesto, e la riscrittura aggiunge «lotterie nazionali» e «gara d'appalto». Turno 3: la riscrittura aggiunge «entro sette giorni», assente dalla domanda. Le risposte sono corrette rispetto ai passaggi.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda chiede genericamente della presenza militare, ma la riscrittura è più specifica e chiede «quale operazione militare dell'Unione Europea», con «900 soldati» già nella domanda. Il passaggio non dice esplicitamente che EUFOR Althea è dell'UE. Meglio: «Com'è la presenza militare italiana in Bosnia ed Erzegovina?». La risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 1: la domanda chiede «perché» sia vietata la pubblicità del tabacco, ma il passaggio non dà alcuna motivazione, descrive solo l'ambito del divieto (anche indiretto). La risposta presenta come ragione qualcosa che il testo non afferma. Meglio chiedere «cosa vieta il decreto». Turno 2: la domanda è generale («cosa è vietato mostrare?»), ma la riscrittura la restringe ai soli minorenni, cambiando il significato. Turno 3: «affettivo» nella domanda diventa «sessuale» nella riscrittura.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:38.869172+00:00"
+  }
+ }
+}

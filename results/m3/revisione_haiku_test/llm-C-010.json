@@ -1,0 +1,221 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T17:49:28.645782+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 ('gli edifici e le attrezzature') non ha antecedente nel turno 1, che riguarda i musicisti di Milano: il passaggio da P1 a P2 è brusco. Il turno 3 ('quanto costa tutto questo') è generico e la risposta non specifica la ripartizione (900 milioni dalla legge n. 749, 1.227 milioni dagli stanziamenti del Ministero).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: il Presidente dell'ARAN, non le parti, provvede alla riapertura delle trattative; le parti non possono sottoscrivere definitivamente l'ipotesi. Correggere in: 'Le parti non possono firmare definitivamente e il Presidente dell'ARAN riapre le trattative.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 ('quel documento di trasporto') fa riferimento a un documento che non compare né nel turno 1 né nei passaggi, che parlano di passaporto delle piante. Anche 'falsifica' non corrisponde a 'sostituisce' del passaggio. Correggere in: 'E se qualcuno sostituisce quel passaporto delle piante?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 ('quella sfilata storica') non ha antecedente nella conversazione: la sfilata è introdotta solo nel passaggio P2. Esplicitare, ad esempio: 'E quante modelle nere hanno sfilato alla Battle of Versailles?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 cita 'vedova, vedovo o ascendenti' e omette 'fratello o sorella', che invece sono nel passaggio e nella risposta.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La definizione del turno 1 omette le esclusioni 'salvagente anulare o cintura di salvataggio' e il requisito di conservare la forma. Aggiungerle.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: il 70 per cento è riferito all'indennità di seconda lingua, non all'indennità generica. Precisare nella risposta.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il turno 2 ('E quella interna?') non ha antecedente: la superficie interna non è introdotta nella conversazione. La risposta del turno 3 è sintatticamente confusa ('consentendo forme di viaggio nel tempo ritorni nello stesso luogo e tempo'). Correggere in: 'Permette curve spaziotemporali chiuse di tipo tempo, in cui i viaggiatori ritornano nello stesso luogo e tempo, come percepiti da un osservatore esterno.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 ('le frodi') non ha antecedente, e il passaggio dal cinema alla benzina è brusco. Il turno 3 ('quelle regole di notifica') non è introdotto nella conversazione. Introdurre nel turno 2 il doppio mercato della benzina.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 dice 'subito dopo la laurea nel 1938', che attribuisce la laurea al 1938. Il passaggio dice solo che il lavoro iniziò nel 1938, subito dopo la laurea. Correggere in: 'Dove ha iniziato a lavorare subito dopo la laurea?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "accettabile",
+   "motivi": [],
+   "nota": "Errore di battitura nel turno 2: 'il errore' va corretto in 'l'errore'. Nessun impatto sul senso.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la risposta omette la condizione 'nel comune sede di servizio'. Correggere in: 'Se ricade in giornata lavorativa feriale nel comune di servizio, è congedo ordinario oltre i limiti.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta omette che il minareto fu riedificato nel 1956, informazione presente nel passaggio P2. Aggiungerla.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 ('lì dentro') e il turno 3 ('nell'oratorio della Maddalena') si riferiscono a luoghi mai introdotti nella conversazione, che parla solo di Ferragamo. Introdurre la chiesa di San Biagio nel turno 2.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: il passaggio dice che la lettera 'potrebbe' cambiare le sorti del conflitto; la risposta presenta la consegna come mezzo per cambiarle. Riformulare in modo più fedele.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 2: Jeff Goldblum sostituisce Chris Noth dall'ottava stagione, non D'Onofrio. Dopo il collasso di D'Onofrio la seconda squadra era formata da Chris Noth e Annabella Sciorra. La riscrittura presuppone una sostituzione di D'Onofrio che il passaggio non descrive. Correggere in: 'Chi formò la seconda squadra investigativa con D'Onofrio impegnato in meno episodi?' con risposta 'Chris Noth e Annabella Sciorra (detective Carolyn Barek)'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la sostituzione di 'obbligo' con 'prescrizione' riguarda l'articolo 84, comma 7 (art. 63), non l'articolo 83. Per l'articolo 83 le modifiche sono 'saranno' con 'sono', il punto soppresso al comma 8 e 'modello 6' con 'modello II.6'. Inoltre 'segnaletica verticale' non compare nel passaggio.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:28.645782+00:00"
+  }
+ }
+}

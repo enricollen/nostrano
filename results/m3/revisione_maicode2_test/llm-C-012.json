@@ -1,0 +1,90 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T19:14:55.825787+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Le lettere A e B e l'aggiornamento delle tariffe vengono introdotti dalle riscritture senza essere identificabili nella conversazione; i turni 2 e 3 non restano intelligibili come follow-up coerenti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa senza raccordo dalle penali alla futura gara per le lotterie e introduce nelle riscritture dettagli assenti dalla conversazione; anche il successivo riferimento al pagamento delle penali è discontinuo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 la domanda sulla presenza militare è generale, mentre la riscrittura la restringe al nome dell'operazione e include già il numero dei militari.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 presenta una condizione della disciplina come causa del divieto. Nel turno 2 la riscrittura restringe impropriamente ai minorenni la domanda generale; nel turno 3 sostituisce inoltre «affettivo» con «sessuale».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:14:55.825787+00:00"
+  }
+ }
+}

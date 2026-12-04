@@ -1,0 +1,225 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T19:07:31.630689+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La spiegazione inverte impropriamente i ruoli parlando di una radio che «trasmette senza ricevere»: qui è l'ascoltatore/ricevitore che non invia dati. Risposta sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Il passaggio non specifica che il Campidoglio sia romano e l'incongruenza è già espressamente descritta. La risposta supportata sarebbe: «La menzione del Campidoglio in un'ambientazione greca».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda richiede soltanto di ripetere l'importanza linguistica già formulata nel passaggio; inoltre «unico» non è stabilito dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il confronto è tra 1891 e 1911, cioè a distanza di vent'anni, non con il «decennio precedente». Va riformulata la query indicando esplicitamente il 1891.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il solo anno 2006 non consente di calcolare tre anni e mezzo fino a giugno 2009: la frazione semestrale è inventata. Si può dedurre al più circa tre anni; inoltre il testo non fornisce una data di arresto completa al giorno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La conseguenza è già espressa direttamente nel passaggio: la riduzione delle misure di sicurezza rese le valute più esposte alla contraffazione. Non è richiesto un vero passo di implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il risultato di nove anni è corretto, ma la spiegazione definisce impropriamente tale intervallo come «periodo massimo di gestione»: è invece il periodo fra fine affidamento e termine ultimo di verifica/discarico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo dice che le partecipazioni assegnano biglietti utilizzabili per comprare oggetti, ma non afferma che quelli siano l'unico mezzo di pagamento né che sia impossibile disporre di biglietti già ricevuti. La conclusione assoluta non è supportata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:31.630689+00:00"
+  }
+ }
+}

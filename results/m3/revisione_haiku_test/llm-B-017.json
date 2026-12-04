@@ -1,0 +1,235 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T17:43:30.293643+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta, ma si ricava dal confronto diretto di due importi nello stesso comma (9000 contro 12000 lire). L'espressione 'dell'età stabilita' è vaga: il testo indica figli minori di diciotto anni o inabili al lavoro.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta (esecuzione forzata infruttuosa) è coerente con il comma 2, ma la spiegazione travisa il testo: la norma riguarda datori non assoggettabili a procedure concorsuali, non datori 'non falliti', e la condizione è l'insufficienza delle garanzie patrimoniali. Un datore solvibile non vi rientra. Correggere la spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Risposta corretta ma quasi letterale. La query dice 'numerosi scontri' mentre il testo dice 'diversi incidenti'; la spiegazione afferma una 'causa principale' che il testo non stabilisce. Correggere 'numerosi' in 'diversi' e togliere la frase sulla causa principale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta letterale al comma 1 dell'art. 18-bis. Il termine di quarantacinque giorni e la condizione (nessuna comunicazione ex art. 10-bis) sono omessi nella spiegazione. Il passo di ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La somma 9110 + 8112 = 17222 è corretta, ma assume che i due cataloghi non abbiano stelle in comune, cosa che il testo non dice. La domanda andrebbe formulata come somma dei due conteggi, oppure occorre precisare l'assunzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "'Non esiste' va oltre il testo, che dice solo che il film non risulta nei cataloghi E.N.I.C. ed è 'da considerarsi perduto'. Correggere in: non risulta nei cataloghi pubblici ed è considerato perduto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La regola vale solo se i sacchettini (sotto i 20 g per unità, in imballaggio globale) non sono commercializzati singolarmente al dettaglio: condizione omessa. Il testo non dice inoltre che il prodotto della query rientri nel decreto. Specificare la condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta: il testo dice che le istanze sui tributi provinciali vanno presentate alle Province. Il passaggio è quasi diretto; l'espressione 'competente territorialmente' non compare nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'non può ottenere la concessione' non è deducibile dal passaggio. Il requisito d) esclude chi ha condanne per reati non colposi puniti con reclusione non inferiore a due anni, ma il testo non indica la pena del furto aggravato. Correggere: la risposta dipende dalla pena prevista per il reato, che nel passaggio non è indicata; la domanda va riformulata o il passaggio cambiato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo parla di concepimento, non di nascita, mentre la query chiede quando il figlio 'deve nascere'. La regola si ricava da un solo esempio (Camilo e Thiago), quindi va formulata come descrizione del caso e non come condizione generale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta quasi letterale: il valore L è la metà della lunghezza del percorso non controllabile, non dell'intero percorso. Il qualificatore 'non controllabile' va aggiunto. Il ragionamento richiesto è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma l'informazione è quasi letterale in una frase. La spiegazione dovrebbe precisare che il cosmodromo di Bajkonur è un'exclave russa in Kazakistan.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice 'generalmente' e parla di compromesso (trade-off), non di inevitabilità. Un 'Sì' a 'inevitabilmente' è un'affermazione più forte del testo. Correzione: in genere sì, l'aumento del carico comporta più resistenza e minori velocità di punta, quindi si cerca un compromesso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La sostituzione è possibile solo se il Ministro la definisce con proprio decreto e per i sottoscrittori che ne fanno richiesta: condizioni omesse. La spiegazione fa ipotesi (vecchi titoli non in euro, adeguamento normativo) non presenti nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:30.293643+00:00"
+  }
+ }
+}

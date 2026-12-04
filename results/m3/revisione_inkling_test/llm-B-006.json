@@ -1,0 +1,216 @@
+{
+ "batch": "llm-B-006",
+ "esportato": "2026-11-27T20:14:25.549396+00:00",
+ "valutazioni": {
+  "B:normattiva:098G0466:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La risposta è corretta per le direzioni circoscrizionali (art. 16) e il voto (art. 8), ma il testo non dice che la competenza del capo del compartimento (art. 4, comma 1) sia passata ai consigli compartimentali: viene semplicemente sostituita da 'un componente eletto tra i membri stessi'. La spiegazione ignora l'art. 4 ed è quindi incompleta per la parte sul capo del compartimento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:011G0098:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:2163901:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:4169823:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:003G0098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:8030083:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:3207064:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:5459461:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:005G0232:p127:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:2004127:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta (circa un anno e dieci mesi, febb. 1948 → dic. 1949) è corretta, ma la spiegazione è imprecisa: 'sottraendo l'anno' dà solo 1 anno, non il periodo totale; manca il confronto dei mesi. La risposta resta valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:30857:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:15G00201:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La norma parla di 'assi' (almeno quattro assi a terra, tre per la tipologia b)), non di 'ruote'. Query e spiegazione traducono erroneamente 'assi' in 'ruote a terra'; la risposta ('tre assi') non risponde alla domanda posta. Da riformulare: chiedere quanti assi a terra servono.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:005G0025:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:8082144:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:002G0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:2918752:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:098G0451:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:097G0247:p3"
+   ],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:wiki:9659874:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  },
+  "B:normattiva:048U0380:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:14:25.549396+00:00"
+  }
+ }
+}

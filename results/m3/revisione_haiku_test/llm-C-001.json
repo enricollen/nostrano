@@ -1,0 +1,215 @@
+{
+ "batch": "llm-C-001",
+ "esportato": "2026-11-27T17:45:47.876206+00:00",
+ "valutazioni": {
+  "C:wiki:5872390:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 3 chiede «con chi finisce il sopravvissuto», ma la risposta indica solo il luogo e non nomina Barry. Meglio: «Barry si rifugia a casa del tossicodipendente, dove incontra Gomma, una gomma da masticare intelligente». La riscrittura non nomina Barry.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:098G0382:5-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:086U0008:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il turno 3 ha una formulazione poco naturale: «E quando si ignora l'urgenza nella prova dei nuovi modelli?». Meglio: «In quali casi si può prescindere dalla condizione di grave necessità e urgenza per la sperimentazione delle armi?». Nel turno 2 la risposta include anche la lunghezza minima della canna, mentre la domanda chiede i limiti massimi.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 1 è circolare: «Dalla data della loro entrata in vigore» non risponde alla domanda «quando entrano in vigore», e rinvia solo agli articoli 24 e 27. Il turno 2 riporta solo la voce di 4.734 euro per le spese di missione dell'estradizione, omettendo i 4.500 euro delle altre spese.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:011G0012:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 1 elenca le attrezzature in modo sintetico ma omette i programmi per fornire il profilo di velocità dei veicoli, previsti dall'Allegato II, punto 3.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:2405549:14-15": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:4216792:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:099G0567:49-90": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 («E chi decide le modalità di riscatto anticipate?») non ha alcun riferimento nel turno precedente, che parla di graduatorie di concorsi. Il turno 3 («E dove finiscono i risparmi ottenuti tagliando lo staff?») salta di nuovo argomento senza collegamento. Le singole risposte sono corrette, ma la conversazione non è coerente: va riscritta, ad esempio legando i turni a un unico tema della legge finanziaria.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:094G0516:8-11": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 chiede «quanto personale c'è in totale», ma la riscrittura chiede «come viene definita la dotazione organica provvisoria». Il significato cambia: la risposta è una definizione e il testo non fornisce un numero. Meglio: «Come è composta la dotazione organica provvisoria dell'INPDAP?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 chiede «quante furono le perdite umane» in generale, ma la riscrittura le limita alle «vittime polacche». La risposta riporta correttamente solo la stima per la parte polacca, quindi la domanda andrebbe riscritta in modo coerente con la risposta.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:575313:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:095G0011:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:1366617:3-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 chiede quale isola «porta oggi» il suo cognome, ma la riscrittura dice «ha assunto il nome nel 1972» e perde il riferimento a oggi, che il passaggio non conferma. Meglio: «Quale isola cubana è stata rinominata Isola Ernst Thälmann?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 1 la riscrittura aggiunge «nel 1929», che il passaggio non riporta: dice solo che la Norwegian Antarctic Expedition si è svolta nel 1928-1929. Meglio: «Chi dichiarò inesistente l'isola di Thompson durante la Norwegian Antarctic Expedition (1928-1929)?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:24G00060:6-14": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 3 risponde correttamente, ma il passaggio limita la penale dimezzata alle convenzioni per le concessioni affidate dopo l'entrata in vigore del decreto, cosa che la risposta non dice. Il turno 2 omette anche che la penale del 7% si aggiunge agli interessi legali, e non ne è un limite complessivo.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "La risposta del turno 2 indica solo il collegio S. Ignazio di Brescia e omette gli studi iniziali a Chiari e quelli teologici a Roma. La riscrittura aggiunge «il latino», che il passaggio non menziona.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:083U0230:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 1 presuppone che la scadenza del 1 gennaio 1983 riguardi le assunzioni, ma il passaggio non lo dice: il termine compare nel dodicesimo comma, di cui il testo è troncato. La domanda è inoltre ridondante. Meglio: «Quale termine sostituisce 'entro il 1 gennaio 1983' nell'art. 1 della legge n. 230/1983?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  },
+  "C:normattiva:007G0217:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 omette la condizione: la soglia di 500 euro per i danni alle cose vale solo in caso di danni gravi alla persona. La riscrittura aggiunge «per veicoli non assicurati», che il passaggio non dice esplicitamente. Correzione: «Oltre quale importo vengono risarciti i danni alle cose in caso di danni gravi alla persona?», con risposta «Oltre 500 euro, per la parte eccedente».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:47.876206+00:00"
+  }
+ }
+}

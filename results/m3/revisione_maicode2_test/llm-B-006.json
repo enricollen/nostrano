@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-006",
+ "esportato": "2026-11-27T19:04:35.805297+00:00",
+ "valutazioni": {
+  "B:normattiva:098G0466:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il testo sostituisce la sede delle operazioni presso le direzioni con quella dei consigli, ma non attribuisce esplicitamente a questi ultimi tutte le competenze dell'autorità precedente; inoltre il capo del compartimento è sostituito da un componente eletto, non necessariamente da un consiglio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:011G0098:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:2163901:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio dimostra la trasmissione delle variazioni di potenziale al reticolo e il rilascio di calcio, non afferma esplicitamente che le caveole medino la contrazione. La risposta dovrebbe fermarsi al loro ruolo di trasmissione del segnale e rilascio del calcio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:4169823:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:003G0098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:8030083:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:3207064:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La causa della riesumazione e della successiva realizzazione degli alloggi è esposta direttamente nel passaggio con «pertanto»: non è necessario alcun passo di ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:5459461:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:005G0232:p127:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La conclusione sul difetto è corretta, ma la frase «l'acquisto resta valido» non segue dal passaggio, che disciplina la definizione di prodotto difettoso e non la validità del contratto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:2004127:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'intervallo indicato è corretto, ma la spiegazione calcola solo la differenza fra gli anni e non mostra il calcolo approssimativo dei mesi che porta a circa un anno e dieci mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:30857:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il collegamento tra l'appartenenza della famiglia al rito greco e l'icona è dichiarato esplicitamente con «in tale fatto si giustifica»: la risposta consiste in una semplice estrazione del fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:15G00201:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "La norma prescrive un numero minimo di assi, non di ruote. Il passaggio non consente di determinare quante ruote siano effettivamente a terra; la query va corretta sostituendo «ruote» con «assi».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:005G0025:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:8082144:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio elenca il pesce fresco e salato, ma la mancata menzione dell'inscatolamento non prova che non esista. Da un'omissione descrittiva non è possibile concludere categoricamente che non vi sia conservazione industriale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:002G0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:2918752:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il distacco dai temi sentimentali adolescenziali e il passaggio a tematiche adulte sono dichiarati letteralmente nel passaggio, senza richiedere un'inferenza autonoma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:098G0451:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'obbligo di comunicazione al Presidente del Consiglio prima dell'emanazione è riportato direttamente nel passaggio, quindi la query richiede una semplice estrazione. Inoltre il negativo 1 contiene la stessa regola.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:097G0247:p3"
+   ],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:wiki:9659874:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  },
+  "B:normattiva:048U0380:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:35.805297+00:00"
+  }
+ }
+}

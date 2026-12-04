@@ -1,0 +1,243 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T17:41:17.448163+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice solo che la martellata è richiesta per i boschi a fustaia, non che non lo sia altrove. La risposta 'No' è una conclusione non supportata dal passaggio. Il passaggio non permette di stabilire se il marchio sia obbligatorio in altri regimi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta, ma la regola è enunciata quasi alla lettera (comma 7). Il passo di ragionamento è minimo: chi non supera le prove d'esame non viene valutato per i titoli.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta si trova quasi letteralmente nel comma 2 ('corrispondente al livello della nuova formazione'). La domanda richiede solo di riconoscere la condizione applicata al caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta quasi letterale. Il testo non dice esplicitamente che il tentativo di matrimonio sia l'evento scatenante distinto dalla menopausa, e 'forzato' non compare nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta sulla sede legale a Erbil è corretta. La spiegazione va oltre il testo: il passaggio dice che esiste una versione in Europa e corrispondenti in Europa, ma da ciò non si può concludere che non abbia alcuna sede fisica in Europa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dà l'inizio dei lavori 'tra il 1592-1593', quindi la durata è di 4 o 5 anni, non sicuramente 5. Il dato 1592-1597 riguarda la chiesetta. Il negativo wiki:9259954:p1 riporta invece la costruzione delle sei cappelle dal 1606 al 1615 (circa 9 anni), che è una risposta alternativa alla stessa domanda. La risposta va resa esplicita oppure corretta in 'circa 4-5 anni per la chiesetta'.",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:9259954:p1"
+   ],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Perché sono a carico dell'utilizzatore' non risponde alla forma della domanda (chi paga). Correzione: 'Paga l'utilizzatore: carburante e lubrificanti restano a suo carico.'",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda non specifica l'ordine dei due elaborati. La risposta 'Non' vale solo se l'elaborato insufficiente è il primo esaminato; se è il secondo, il primo viene valutato e la risposta sarebbe errata. Correzione: 'Se il primo elaborato è insufficiente, il secondo non viene esaminato.' Il testo contiene anche un errore di forma ('Non,').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta 'No' è corretta per il comma 5, ma è vaga: il testo dice che per le elementari si applica l'art. 156 d.lgs. 297/1994 per la fornitura di libri, senza chiarire cosa valga per il reddito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il calcolo 14,5 × 4 = 58 è corretto, ma la norma stabilisce una massa di prova per la prova di galleggiamento, non un peso massimo sopportabile. La domanda andrebbe riformulata come 'massa di prova'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Risposta vaga: la distanza tra gli anni '50 e il 2017 è circa 58-67 anni. Meglio rispondere 'circa 60 anni'. Il tipo dichiarato 'implicazione' non corrisponde a un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "'Entro il 1666' indica un limite massimo: la distanza dal 1683 è di almeno 17 anni, non esattamente 17. La spiegazione 'sottraendo i due anni' è poco chiara.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta 'No, se è sposato' è corretta ma ricalca la condizione letterale del testo ('a condizione che non siano sposati').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il 'Sì' è incompleto: i figli del coniuge sono equiparati ai figli minori solo se nella famiglia anagrafica ci sono almeno tre figli minori del richiedente (comma 2). Correzione: 'Sì, ma solo se, contando anche i figli del coniuge conviventi, nella famiglia anagrafica ci sono almeno tre figli minori.'",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda non indica che il riconoscimento deve essere avvenuto entro il 30 giugno 1979. Il decennio vale solo se questa condizione è soddisfatta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Risposta duplicata ('No... No'). Il testo non afferma un nesso causale esplicito tra la rettifica e la scomparsa: dice che la rettifica ha aumentato la velocità di flusso e che le ostriche si sono poi insabbiate e scomparse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:03.311179+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:17.448163+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query generalizza a qualsiasi agenzia ONU, mentre l'art. 3 riguarda solo gli emolumenti dell'UNIDO. Il testo non dice nulla su altre agenzie, quindi la risposta non è supportata per il caso generico. Correzione: riformulare la query su un dipendente italiano dell'UNIDO. Anche 'aumentano le tasse' è una deduzione dall'espressione 'presi in considerazione ai fini del calcolo', non un'affermazione esplicita del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:41:17.448163+00:00"
+  }
+ }
+}

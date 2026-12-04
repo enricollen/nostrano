@@ -1,0 +1,221 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T18:00:35.452949+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il turno 2 cambia argomento senza un legame con il precedente e omette che la cauzione non può comunque essere inferiore alla media indicata nel passaggio. Anche il turno 3 omette il limite massimo di un mese.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 3 elenca solo alcune delle materie attribuite al Ministero; andrebbe completata o introdotta come elenco parziale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio afferma che gli encoder assoluti codificano la posizione istantanea, ma non specifica che ciò avvenga senza contare impulsi precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 2 omette che la diffusione deve essere strettamente necessaria o giustificata da specifiche ragioni di interesse pubblico. Al turno 3 la rettifica non è necessariamente immediata: il termine massimo è 48 ore se la richiesta è fondata.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 passa senza collegamento dalle regole sull'orario di lavoro alla vigilanza assicurativa; la riscrittura introduce un argomento non presente nel contesto conversazionale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono rispettivamente il titolo 24/7 e la Battle Royal, senza che questi argomenti siano collegati ai turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce l'uccisione del musicista Edwards senza un collegamento con il turno precedente sull'informatore Cersani.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 2 omette che può essere presente anche un delegato del notaio o del responsabile competente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che molti ginecologi preferiscono non prescrivere l'IUD alle nullipare, non che sia generalmente sconsigliato a tutte; la risposta è troppo categorica.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 chiede dell'Ufficio Ricerca Fondi Musicali, argomento non introdotto nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "non_dipendente"
+   ],
+   "nota": "Il passaggio indica Yu degli spettri, non Yu-Gi-Oh!, come serie in cui compare Koenma. Inoltre il turno 2 introduce guardiani demoniaci non menzionati nel turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il turno 2 cambia argomento senza collegamento con le fattispecie di persecuzione del turno 1. La risposta al turno 3 elenca solo parte dei componenti del Tavolo.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono rispettivamente i play-out del 1992 e la Coppa delle Coppe, senza un collegamento con i turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le funzioni sono esercitate per delega dalle province autonome; i comuni di Vicenza e Brescia sono i territori interessati, non enti delegati. La risposta va corretta in tal senso.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dalla dichiarazione di presenza degli stranieri alla continuità dei servizi sanitari, senza un collegamento con il turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:35.452949+00:00"
+  }
+ }
+}

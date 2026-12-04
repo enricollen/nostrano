@@ -1,0 +1,233 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T17:40:41.441364+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio riporta solo gli anni 1993 e 1999, quindi la differenza è 6. Contando gli anni civili in modo inclusivo si otterrebbero 7, e il passaggio non fornisce i mesi. La risposta andrebbe formulata come circa sei anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il testo dice solo che il protagonista decide di avvelenarsi; non dice che muore. La risposta corretta è 'decide di avvelenarsi'. L'esito è scritto esplicitamente, quindi il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riformula quasi alla lettera il passaggio ('passò quasi inosservato'). Il 'no' è corretto, ma il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio impedisce all'Autorità di valutare ai fini delle sanzioni amministrative una clausola ritenuta non vessatoria a seguito di interpello. Resta però ferma la responsabilità dei professionisti verso i consumatori. La risposta dovrebbe precisare che la protezione riguarda le sanzioni amministrative.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente che il meccanismo d'azione è indipendente dall'antitrombina III. La domanda richiede solo un passo minimo di inferenza, quindi è poco più di una ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio collega la revoca al venir meno di una condizione e l'obbligo di restituzione e distruzione della targa. Il 'no' alla circolazione è implicito e non scritto. La risposta dovrebbe dire che la revoca è disposta dall'ufficio della motorizzazione e che, con la revoca, il veicolo non può più circolare con quella autorizzazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio non afferma che la traduzione latina abbia causato la fama dell'Almagesto; lega la notorietà al libro e menziona la traduzione dall'arabo senza chiarire il ruolo della versione latina. L'inferenza è plausibile ma non esplicita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La domanda presenta la regola come generale ('un anticipo per i lavori'), mentre il passaggio riguarda i contributi alle unità minerarie previsti dal decreto del 1990. Il calcolo 10.000 × 1,15 = 11.500 è corretto, ma andrebbe specificato il contesto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta si basa su una citazione diretta ('netto allontanamento') di un solo recensore. Il passaggio non parla di generazioni né di un consenso generale; la spiegazione aggiunge che il remake offre 'più contenuti', affermazione non presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio fornisce solo gli anni (nascita nel 1848, inizio della conversione nel 1862). Con la data di nascita del 5 ottobre, l'età esatta all'inizio della conversione poteva essere 13 o 14 anni. La risposta andrebbe formulata come circa quattordici anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La domanda e la risposta usano le etichette 'autorità di vigilanza' e 'gestore del traffico', che il passaggio non attribuisce ad ENAC ed ENAV. La risposta ENAV S.p.A. è giusta per il comma 2 dell'art. 3, ma il collegamento tra ENAV e 'gestore del traffico' non è nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio richiede modalità che escludano conflitto o sovrapposizione di interessi con la certificazione, non esplicitamente la separazione delle funzioni. La risposta 'non è possibile senza separare le funzioni' va riformulata più vicina al testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera l'ipotesi esplicita del passaggio ('anche se ogni conclusione fosse stata confutata... non perderebbero la loro importanza'). Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:41.441364+00:00"
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "batch": "llm-B-016",
+ "esportato": "2026-11-27T16:15:02.992995+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0443:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La definizione 'con o senza endocarpo' risponde quasi alla lettera; il ragionamento è minimo. Risposta corretta ma troppo generica ('è ammessa per legge').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:071U0687:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice 'di norma' e la sostituzione è a giudizio discrezionale del Ministero; 'Nel 2024' non risponde bene alla domanda sì/no e omette la discrezionalità. Inoltre l'auto 'di servizio' va distinta da quella di rappresentanza (3 anni). Meglio: 'Sì, di norma, dopo cinque anni, quindi dal 2024'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:000G0356:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La frase 'La documentazione in originale è conservata dal pubblico ufficiale' risponde alla lettera; l'unico passo è notaio = pubblico ufficiale. 'Presso la propria sede professionale' e 'archivio' non sono nel testo (il comma 6 parla di sede del pubblico ufficiale, quindi è ragionevole). Risposta con 'la' sbagliato accordo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:14G00028:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 3-bis esclude gettoni e rimborsi alla lettera; ANCI rappresenta i comuni, quindi un passo minimo di inferenza. Nella spiegazione 'funzionario comunale invitato' è un dettaglio non preciso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:7233110:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che la camera superiore è priva di accessi; la risposta ne ricalca la lettera. La spiegazione aggiunge una funzione rituale come conclusione, non implicata dal testo (è solo ipotesi di Salvi).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:17G00151:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice alla lettera che il segreto industriale non può essere opposto agli ispettori ISIN; la domanda parla di 'ispettori nazionali' e di impianto generico, ma il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:9804824:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "tipo",
+    "ricerca"
+   ],
+   "nota": "Il testo afferma già alla lettera che l'assuefazione dell'asse HPA tramite 2-AG previene l'eccessiva secrezione a stimoli non minacciosi: è una ricerca di fatto, non un confronto. Tipo 'confronto' non plausibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:2950225:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che un buco nero da collasso gravitazionale può non essere assisimmetrico; il passo inferenziale è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:6459678:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:24G00156:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:9481431:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:2022909:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 16 gennaio all'8 maggio 1857 passano 3 mesi e 22 giorni (16 gen→16 apr = 3 mesi, →8 mag = 22 giorni): in realtà corretto. Tuttavia la query chiama il brigante 'Lazzarino' e nella spiegazione si usa 'Afflitti' senza coerenza; la voce è comunque valida come calcolo. Va corretta solo la formulazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:8628418:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "È sostanzialmente una ricerca del fatto scritto ('Wagner e Leidolf all'ergastolo, Mayer e Gruber a quindici anni'); il confronto è banale. Risposta corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:001G0517:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 2 risponde alla lettera; la query parla di 'incarichi di vendita' senza menzionare l'Istituto vendite giudiziarie. Ragionamento minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:7896495:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice alla lettera che era favorevole per il risparmio sui costi del trasporto fluviale; la risposta è generica e omette l'esenzione da tasse e dazi, il vero risparmio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:9673388:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La causa è scritta alla lettera nel passaggio ('all'epoca non esistevano le comunicazioni satellitari'); nessun vero ragionamento. La query dice 'truppe isolate' e 'comandi costieri', accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la verifica del fabbisogno riguarda solo il rinnovo delle concessioni ad uso irriguo; non dice nulla sulla verifica per usi industriali al rinnovo. Ricavare 'no' è un'inferenza e la spiegazione parla di 'scorrimento dell'acqua senza scopo agricolo', concetto non presente. Inoltre la query non parla di rinnovo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:normattiva:009G0143:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'Art. 8 comma 1 prevede 10.000-60.000 euro, quindi il massimo uguale all'Art. 7; la confronto con l'Art. 8 c.2 (18.000) è corretto. Ma la spiegazione definisce l'Art. 7 'violazione degli obblighi di fabbricazione' e va bene; la risposta è valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  },
+  "B:wiki:2036777:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.992995+00:00"
+  }
+ }
+}

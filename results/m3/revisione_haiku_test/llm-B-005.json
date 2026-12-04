@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T17:31:11.072905+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma quasi letterale dal passaggio ('cambierà look sfoderando quello previsto per Abiti per l'aria aperta'), con pochissimo ragionamento. La risposta è anche vaga: non indica quale tipo di abito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Sì' è corretta nella sostanza, ma omette che le informazioni vengono fornite solo nei limiti previsti dagli articoli 6 e 7 del d.lgs. 74/2016, richiamati nel passaggio. Va precisata la condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il ragionamento (abbandono nel 1574, insediamento di successo nel XIX secolo) è plausibile, ma 'disabitata' è più forte di quanto dice il testo, che parla solo di insediamento di successo e non chiarisce se l'isola fosse vuota. Meglio: 'senza un insediamento stabile tra il 1574 e il XIX secolo'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La regola dell'art. 3, comma 3, vale nei casi di comorbilità con le patologie della sperimentazione (art. 1, comma 1, lett. b). La domanda la generalizza a qualunque doppia diagnosi. La risposta è corretta solo nel contesto del decreto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che il nonno paterno era amministratore Seagram e che il padre 'in seguito svolgerà' lo stesso ruolo. Non dice che il padre abbia ereditato l'incarico dal proprio padre. La risposta 'Sì' presuppone un passaggio di consegne non documentato. Va riformulata la domanda o tolta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è esplicita nel passaggio ('Alla giovane principessa vengono assegnati lo specchio e l'anello'). Il tipo 'implicazione' è forzato e la deduzione per esclusione della spiegazione è superflua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che il disco è ispirato al 'dreamtime' aborigeno, ma non dice che sia l'ispirazione principale del cambio di stile. Il cambio è descritto come approfondimento della musica etnica, con influenze new age e minimalismo. Il 'principale' non è supportato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta (XII, XIII e XIV legislatura), ma ricavabile direttamente dalla frase del passaggio. Il calcolo è banale e il ragionamento minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta: il 'quinto' posto implica quattro precedenti. Il ragionamento è minimo e poco più di una lettura dell'ordinale; la domanda potrebbe essere più articolata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice solo che nessuna opera della Cardona 'è stata o risulta pubblicata'. Non dice nulla sulle copie manoscritte né sulle biblioteche. La conclusione che la biblioteca non possa prestare una copia non segue: manoscritti non pubblicati possono esistere. Inferenza non supportata; va riformulata o tolta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La regola dell'art. 10 (che modifica l'art. 18 del TU imposte ipotecaria e catastale) riguarda gli importi di quell'articolo, espressi in euro. La domanda la generalizza a qualunque valore ai fini delle imposte immobiliari. La risposta 'per difetto' è corretta per il caso del passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Aritmeticamente corretto (1761 più 1762-1764 fanno quattro anni), ma banale: sono anni già elencati nel testo. Il premessa 'anni scolastici' non è verificata dal passaggio, che parla di anni generici.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta nella sostanza ma generica. Non dice in cosa consiste l'ampliamento: dalla sola cardiochirurgia a emodinamica, elettrofisiologia, ecocardiografia, dialisi e altri settori correlati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:11.072905+00:00"
+  }
+ }
+}

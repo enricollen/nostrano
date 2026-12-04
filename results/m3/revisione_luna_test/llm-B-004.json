@@ -1,0 +1,235 @@
+{
+ "batch": "llm-B-004",
+ "esportato": "2026-11-27T17:54:40.978271+00:00",
+ "valutazioni": {
+  "B:normattiva:091G0036:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il termine riguarda la richiesta di pubblicazione, non garantisce che la pubblicazione avvenga entro il 10 febbraio; la risposta dovrebbe precisarlo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:755488:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La spiegazione deduce erroneamente che la nipote fosse morta al momento dell’abdicazione: il passaggio dice che morì nel 1899, dopo l’abdicazione del 1893, e non descrive una complicazione successoria dovuta a quella morte.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:008G0046:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio riferisce l’estrazione di energia a un buco nero rotante; la query generalizza a un qualsiasi oggetto celeste. Andrebbe specificato il buco nero.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:3857547:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:5416451:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:012G0100:p7:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è riportata esplicitamente nel passaggio: il presidente non è tenuto a partecipare alle sottocommissioni. Non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:011G0205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:001G0490:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:052U4468:p0"
+   ],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:6350419:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che le Fiandre hanno un solo parlamento; la risposta è una semplice ricerca, non un’implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:2882721:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il Chelsea è indicato esplicitamente come pagatore della clausola: la risposta è una ricerca diretta. La spiegazione aggiunge inoltre un confronto non supportato, deducendo che fosse il trasferimento più costoso dall’assenza di altri costi menzionati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:096G0667:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:096G0265:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "L’esenzione dalla bollatura vale a condizione che siano rispettate le modalità e le condizioni indicate nel passaggio. Senza queste informazioni non si può concludere incondizionatamente che il timbro non sia necessario.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:1587127:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La spiegazione confonde i rapporti tra l’imperatrice e l’erede con quelli tra l’erede e il tutore; il passaggio non afferma che tra Paolo e Saltykov il rapporto rimase positivo e senza rotture.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:normattiva:092G0131:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La prestazione non è cumulabile con l’indennità di mobilità «fino a concorrenza degli importi»: non è quindi escluso in assoluto ogni pagamento del fondo. La risposta dovrebbe precisare il limite di importo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:3553456:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:804271:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che l’album fu realizzato senza la partecipazione di alcun musicista; la risposta non richiede un’implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:3222944:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La polizia giudiziaria può agire di propria iniziativa solo quando non sia possibile attendere neppure il decreto del PM, e l’atto è soggetto a convalida del GIP. La risposta non esplicita queste condizioni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  },
+  "B:wiki:9081254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:40.978271+00:00"
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "batch": "llm-B-004",
+ "esportato": "2026-11-27T19:03:07.261073+00:00",
+ "valutazioni": {
+  "B:normattiva:091G0036:p12:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il testo impone entro un mese la richiesta di pubblicazione, non necessariamente la pubblicazione effettiva. La query andrebbe formulata come termine per richiedere la pubblicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:755488:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La spiegazione afferma che all'abdicazione non vi fosse un successore in vita, ma il passaggio indica che Kaiulani morì nel 1899, dopo l'abdicazione del 1893.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:008G0046:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La possibilità di estrarre energia è esposta esplicitamente nel passaggio, senza richiedere un vero ragionamento. Inoltre il testo non stabilisce che la presenza nell'ergosfera sia una condizione necessaria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:3857547:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:5416451:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:012G0100:p7:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta correttamente esclude un obbligo di partecipazione, ma la spiegazione sostiene che il presidente non sarà presente, mentre il testo dice soltanto che non è tenuto a partecipare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:011G0205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:001G0490:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:6350419:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente e in modo esplicito che le Fiandre hanno un solo parlamento; la risposta non richiede un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:2882721:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il Chelsea è la risposta corretta, ma la spiegazione la definisce trasferimento più costoso senza che i costi degli altri trasferimenti siano indicati. La giustificazione dovrebbe limitarsi al pagamento esplicito della clausola da parte del Chelsea.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:096G0667:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:096G0265:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:1587127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:normattiva:092G0131:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il divieto è di cumulo fino a concorrenza degli importi, non di ricevere integralmente il pagamento del fondo. La risposta dovrebbe prevedere un eventuale pagamento ridotto o compensato, non un «no» assoluto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:3553456:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:804271:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'assenza di qualsiasi altro musicista è affermata esplicitamente nel passaggio; la query non richiede un passaggio inferenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:3222944:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  },
+  "B:wiki:9081254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:07.261073+00:00"
+  }
+ }
+}

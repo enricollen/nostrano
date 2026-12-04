@@ -1,0 +1,227 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T21:05:35.498990+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda «contro chi vinse quella finale l'anno successivo», dopo il Gosei 2020, implica il Gosei dell'anno dopo (dove Ryō perse), mentre riscrittura e risposta riguardano la finale dell'Honinbo 2023 contro Iyama; turno 3: «gara di squadra» non ha antecedente nella conversazione.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 3: domanda «gli allerta attuali» è grammaticalmente e semanticamente scorretta (meglio «i livelli di sicurezza vigenti»); riscrittura e risposta corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «completa la carta e mette il timbro finale» non è ancorata («la carta» non è citata prima); riscrittura e risposta corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda «con chi firmò l'anno dopo» (anno dopo il contratto febbraio 2009) non corrisponde alla riscrittura (3 settembre 2012, Raiders) e alla risposta; turno 3 poco ancorato.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «quel soprannome» non ha antecedente nella conversazione (il soprannome «camaleonte» compare solo nel riferimento); riscrittura e risposta corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: riferimenti impliciti «del '48» e «lui» senza antecedente esplicito; riscritture e risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: riscrittura parla di «aventi diritto non identificati», ma il passo parla degli aventi diritto che non hanno ancora rivendicato il compenso; risposta (semestrale) corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «osservazioni scritte» senza antecedente nella conversazione; riscrittura e risposta corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «andò a Roma» non ha antecedente nella conversazione; turni 1 e 2 ben ancorati, risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: nessun antecedente esplicito («patrimonio UNESCO», «turisti»); risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: «quella legge del '82» e «quel comma del DPR» senza antecedente nella conversazione; risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «quelli in mobilità» non ha antecedente; turni 1 e 2 ben ancorati, risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: riferimenti deboli al testo precedente; risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato",
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: la risposta aggiunge «metri» (unità assente nel passo, «1300» senza unità) e il riferimento è poco ancorato; turni 1 e 3 corretti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: «siede ora» e «quella commissione» senza antecedente esplicito; risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: la domanda «per chi non vale questa regola» (regola dei tre mesi per Trento) non corrisponde alla riscrittura (esclusione del ruolo locale a Bolzano: carriera prefettizia e Polizia di Stato) e alla risposta; risposta corretta ma non all'intento della domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «l'associazione» non ha antecedente nella conversazione; riscrittura e risposta corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3: nessun antecedente esplicito («certificazioni straniere», «giuramento»); risposte corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:35.498990+00:00"
+  }
+ }
+}

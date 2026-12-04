@@ -1,0 +1,250 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T18:06:04.215100+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il calo degli ascolti è collegato all'uscita di Goldblum, ma il passaggio non lo identifica come ragione principale della stagione conclusiva.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Lavorare in una ditta non legata al porto non basta a escludere che la persona abbia necessità di conoscere il livello di sicurezza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il motivo è espresso direttamente nel passaggio: non disturbare la popolazione locale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio non dà l'estensione del frassino: non si può stabilire quale delle tre specie sia più estesa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo non parla di imponibili stabiliti nel 2001 né di un'installazione in quell'anno. La scadenza riguarda la prosecuzione del regime indicato, non un eventuale decreto successivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La coincidenza delle due vigenze è dichiarata direttamente; la domanda richiede solo di riformularla in negativo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta dovrebbe precisare che le spese sono a carico del concessionario e che l'installazione avviene su prescrizione dell'ufficio competente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente che il dubbio più grande è collegato alla sparizione del padre.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "L'encoder assoluto codifica la posizione istantanea; il testo non dice che la memorizzi. Al riavvio la posizione può essere letta senza cercare il riferimento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "La regola riguarda l'ortottista, non genericamente qualsiasi operatore sanitario. La query dovrebbe specificare questa figura.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il nome Ada è scritto direttamente nel passaggio; inoltre la spiegazione lo definisce erroneamente il cognome dell'assassina.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'anno 1714 è già indicato esplicitamente accanto al titolo di duca, quindi il calcolo non è necessario.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "tipo"
+   ],
+   "nota": "Dai soli titoli non è certo quali opere trattino la storia di Albate, né che quelle successive non la riguardino. Inoltre la scelta dell'anno più recente sarebbe un confronto, non un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il ciclo annuale e la formazione di nuovi individui dai semi non escludono, da soli, che una pianta viva attraversi l'inverno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Andrebbero precisati l'anno 2018 e le somme indicate nella specifica voce di bilancio; la destinazione comprende anche l'educazione fisica e le infrastrutture sportive.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La segnalazione deve indicare che l'attrezzatura non è destinata al sollevamento di persone. La spiegazione parla di accessori, mentre la prescrizione riguarda l'attrezzatura.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'incremento delle dotazioni organiche dell'amministrazione di destinazione è espresso direttamente nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:04.215100+00:00"
+  }
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T20:22:06.648703+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Risposta corretta (ascolti crollati dopo l'uscita del cast storico, decisione finale), ma la spiegazione introduce 'nuovo formato' che il testo non menziona (nel 9° si ritorna alla formula originale) e sovrainterpreta il collegamento tra calo d'ascolti e ordine della decima finale. Il finale è dato dopo il rinnovo mancato, non diretto conseguenza esclusiva degli ascolti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta plausibile ma non completamente dedotta: il testo stabilisce che l'informazione va ai 'soggetti interessati secondo il criterio della necessità di conoscere' senza escludere esplicitamente chi non è legato al porto. L'affermazione 'No' si basa sull'inferenza che una ditta non legata al porto manchi di necessità di conoscere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta incompleta: confronta solo carpinello (23%) e castagno (8,5%), lasciando senza risposta il confronto con il frassino (non quantificato nemmeno nel testo); la domanda era tripartita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La query cita 'stabiliti dal Ministero nel 2001' sebbene il testo non indichi anno di adozione (decreto 1999, termine 31 dicembre 2000); per il resto risposta e spiegazione sono corrette.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La spiegazione è corretta ma il tipo 'implicazione' è generoso: il testo afferma esplicitamente che il dubbio più grande della protagonista è legato alla scomparsa del padre; la risposta è pressoché diretta, e la spiegazione è convoluta ('la connessione con la scomparsa paterna').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa",
+    "tipo"
+   ],
+   "nota": "La risposta è corretta (la bambina si chiama Ada), ma la spiegazione afferma che il nome della figlia corrisponde al 'cognome' dell'assassina, mentre Ada è il nome della sua assistente; inoltre il tipo 'implicazione' è debole poiché il testo afferma direttamente che Sara chiamerà la bambina Ada.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Risposta corretta per il criterio 'storia di Albate' (il 'Andar per ricordi in Albate', 2002, è l'ultimo lavoro su Albate), ma la spiegazione afferma che il libro citato sia 'il più recente menzionato' nell'elenco, il che è falso: nell'elenco compaiono pubblicazioni del 2005 (Romano, Albertario), prive però del legame con la storia di Albate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:22:06.648703+00:00"
+  }
+ }
+}

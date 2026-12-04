@@ -1,0 +1,101 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T18:14:03.681812+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 le «prime due categorie» non sono state introdotte; la riscrittura introduce le lettere A e B senza identificare il decreto o il servizio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la futura procedura selettiva non è identificabile dal contesto; la riscrittura introduce le lotterie. Anche la riscrittura del turno 3 non identifica la concessione o il decreto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 «loro» è un po' brusco: gli incaricati dei controlli non sono stati menzionati esplicitamente, ma si possono dedurre dal contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il contributo minerario né il decreto e non sono quindi autosufficienti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 la domanda generica sulla presenza militare diventa una richiesta sul nome di un'operazione, introducendo UE e 900 soldati. La risposta attribuisce la formazione all'Italia, mentre il brano la attribuisce a EUFOR.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "riscrittura"
+   ],
+   "nota": "Il brano non indica perché la pubblicità del tabacco sia vietata: la possibilità di pubblicità indiretta non è la ragione del divieto. Il turno 2 viene ristretto ai minorenni e nel turno 3 «affettivo» è sostituito con «sessuale».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "La prima risposta omette condizioni essenziali della pena, generalizzandone l'applicazione. Le riscritture successive conservano «tali atti» e «questi reati», senza identificarli.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «la rilevò» è ambiguo: il brano dice che BMW rilevò la casa Glas. La riscrittura del turno 3 non identifica la vettura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:03.681812+00:00"
+  }
+ }
+}

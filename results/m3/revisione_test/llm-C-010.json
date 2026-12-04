@@ -1,0 +1,222 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T16:18:33.783564+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 («E gli edifici e le attrezzature?») segue una domanda sulla casa di riposo dei musicisti. La riscrittura introduce l'ENS e gli immobili scolastici, che non si ricavano dalla conversazione. Anche nel turno 3 «tutto questo» non rimanda a nulla di detto prima, e la riscrittura passa al personale scolastico.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la riscrittura identifica la Corte dei conti, che non compare nella conversazione. Il «hanno» della domanda non ha un antecedente chiaro. Risposte corrette e turno 3 valido.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la domanda parla di «falsifica quel documento di trasporto», mentre la riscrittura chiede della sostituzione di un passaporto delle piante. Falsificare non equivale a sostituire, e il passaporto delle piante non è un documento di trasporto. Il comma 20 sanziona la sostituzione, non la falsificazione.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «quante ne sono state» non ha un antecedente chiaro, perché il turno precedente riguardava stilisti. La riscrittura aggiunge «modelle nere» e la Battle of Versailles. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «per quanto tempo durano questi corsi» è ambiguo: ogni corso dura dieci mesi, mentre il ciclo dei corsi dura sette anni. La riscrittura sceglie i sette anni senza che la domanda lo precisi.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «E quella interna?» non ha antecedente: il turno 1 non parla di superfici o orizzonti. La riscrittura introduce il buco nero rotante e la superficie interna, che non si ricavano dalla conversazione. La risposta del turno 3 è grammaticalmente guasta («consentendo forme di viaggio nel tempo ritorni nello stesso luogo e tempo»).",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 «quelle regole di notifica» non ha antecedente, perché la conversazione ha trattato solo IVA sui film e benzina. La riscrittura introduce la notifica degli atti dell'amministrazione finanziaria, e il salto di argomento è innaturale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la riscrittura dice «dopo la laurea nel 1938», ma il 1938 è l'anno di inizio del lavoro, non della laurea (1933 o poco dopo). «Subito dopo» nella domanda resta ambiguo rispetto al matrimonio del turno 1. La risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Refuso nella domanda del turno 2 («il errore»). La riscrittura del turno 1 restringe all'art. 9 una domanda generica; l'art. 11 prevede lo stesso importo. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 (festa del Santo Patrono e congedo) cambia argomento rispetto alla missione e non dipende dal contesto: la domanda sta in piedi da sola. Il «E» iniziale è forzato. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 la riscrittura aggiunge «e poi demolito nel 1940», che anticipa la risposta e non è nella domanda. Il «'62» è interpretabile come 1762 grazie a questa aggiunta. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «chi ha subito danni gravi» dopo la domanda sulla proroga delle cessioni diventa, nella riscrittura, la durata della rateizzazione dei contributi. Questo passaggio non si ricava dal contesto. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 «lì dentro» non ha antecedente, perché il turno 1 parlava della tenuta e non della chiesa. La riscrittura introduce la chiesa parrocchiale e anticipa la risposta («di Suor Plautilla Nelli»). Il turno 3 (oratorio della Maddalena) non dipende dal contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «suo» e «quel problema» non hanno antecedente nel turno 1, che parlava di canali italiani. La riscrittura introduce D'Onofrio e il collasso. La risposta è inesatta: D'Onofrio non è stato sostituito, i produttori hanno creato una seconda squadra (Noth) che si alterna alla sua, e Goldblum ha sostituito Noth.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «segnaletica verticale» non compare nel passaggio. La riscrittura limita la domanda all'art. 83, ma la risposta cita la sostituzione di «obbligo» con «prescrizione», che appartiene all'art. 84 (comma 7). La risposta è generica e mescola i due articoli.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:33.783564+00:00"
+  }
+ }
+}

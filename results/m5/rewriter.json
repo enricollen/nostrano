@@ -1,0 +1,346 @@
+{
+  "dev": {
+    "turni": 462,
+    "domanda": {
+      "recall@10": 0.171,
+      "recall@100": 0.5216,
+      "mrr@10": 0.0282,
+      "parole_nuove_mediana": 0.0
+    },
+    "cronologia + domanda": {
+      "recall@10": 0.8117,
+      "recall@100": 0.9567,
+      "mrr@10": 0.4617,
+      "parole_nuove_mediana": 0.0
+    },
+    "riferimento di C (oracolo)": {
+      "recall@10": 1.0,
+      "recall@100": 1.0,
+      "mrr@10": 0.8467,
+      "parole_nuove_mediana": 5.0
+    },
+    "qwen3-0.6b-lora": {
+      "recall@10": 0.5563,
+      "recall@100": 0.7879,
+      "mrr@10": 0.3755,
+      "parole_nuove_mediana": 3.0,
+      "secondi_mediana": 0.039
+    },
+    "qwen3-0.6b-zeroshot": {
+      "recall@10": 0.2446,
+      "recall@100": 0.5649,
+      "mrr@10": 0.08,
+      "parole_nuove_mediana": 0.0,
+      "secondi_mediana": 0.034
+    },
+    "qwen3-1.7b-lora": {
+      "recall@10": 0.6039,
+      "recall@100": 0.8442,
+      "mrr@10": 0.3854,
+      "parole_nuove_mediana": 4.0,
+      "secondi_mediana": 0.046
+    },
+    "qwen3-1.7b-zeroshot": {
+      "recall@10": 0.2035,
+      "recall@100": 0.5455,
+      "mrr@10": 0.0562,
+      "parole_nuove_mediana": 0.0,
+      "secondi_mediana": 0.043
+    },
+    "qwen3.8-27b-zeroshot": {
+      "recall@10": 0.8225,
+      "recall@100": 0.9545,
+      "mrr@10": 0.5139,
+      "parole_nuove_mediana": 2.0,
+      "secondi_mediana": 0.561
+    },
+    "cronologia + qwen3-0.6b-lora": {
+      "recall@10": 0.8203,
+      "recall@100": 0.9545,
+      "mrr@10": 0.4676,
+      "parole_nuove_mediana": 3.0
+    },
+    "cronologia + qwen3-1.7b-lora": {
+      "recall@10": 0.8139,
+      "recall@100": 0.9545,
+      "mrr@10": 0.4807,
+      "parole_nuove_mediana": 4.0
+    },
+    "cronologia + qwen3.8-27b-zeroshot": {
+      "recall@10": 0.8377,
+      "recall@100": 0.9567,
+      "mrr@10": 0.484,
+      "parole_nuove_mediana": 2.0
+    },
+    "bootstrap_mrr@10": {
+      "cronologia + domanda vs domanda": {
+        "guadagno": 0.4335,
+        "ic95": [
+          0.4008,
+          0.4656
+        ],
+        "p_unilaterale": 0.0
+      },
+      "riferimento di C (oracolo) vs domanda": {
+        "guadagno": 0.8185,
+        "ic95": [
+          0.7918,
+          0.8439
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-lora vs domanda": {
+        "guadagno": 0.3473,
+        "ic95": [
+          0.3091,
+          0.3867
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-zeroshot vs domanda": {
+        "guadagno": 0.0518,
+        "ic95": [
+          0.0353,
+          0.0699
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-1.7b-lora vs domanda": {
+        "guadagno": 0.3572,
+        "ic95": [
+          0.32,
+          0.3949
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-1.7b-zeroshot vs domanda": {
+        "guadagno": 0.028,
+        "ic95": [
+          0.0161,
+          0.0414
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3.8-27b-zeroshot vs domanda": {
+        "guadagno": 0.4857,
+        "ic95": [
+          0.4502,
+          0.5207
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3-0.6b-lora vs domanda": {
+        "guadagno": 0.4394,
+        "ic95": [
+          0.407,
+          0.4724
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3-1.7b-lora vs domanda": {
+        "guadagno": 0.4525,
+        "ic95": [
+          0.42,
+          0.4862
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3.8-27b-zeroshot vs domanda": {
+        "guadagno": 0.4558,
+        "ic95": [
+          0.4226,
+          0.4883
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-lora vs qwen3-0.6b-zeroshot": {
+        "guadagno": 0.2955,
+        "ic95": [
+          0.2552,
+          0.3365
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-1.7b-lora vs qwen3-1.7b-zeroshot": {
+        "guadagno": 0.3292,
+        "ic95": [
+          0.2907,
+          0.3674
+        ],
+        "p_unilaterale": 0.0
+      }
+    }
+  },
+  "test": {
+    "turni": 456,
+    "domanda": {
+      "recall@10": 0.3355,
+      "recall@100": 0.6316,
+      "mrr@10": 0.1742,
+      "parole_nuove_mediana": 0.0
+    },
+    "cronologia + domanda": {
+      "recall@10": 0.8509,
+      "recall@100": 0.9627,
+      "mrr@10": 0.5228,
+      "parole_nuove_mediana": 0.0
+    },
+    "riferimento di C (oracolo)": {
+      "recall@10": 0.9978,
+      "recall@100": 1.0,
+      "mrr@10": 0.8389,
+      "parole_nuove_mediana": 5.0
+    },
+    "qwen3-0.6b-lora": {
+      "recall@10": 0.6075,
+      "recall@100": 0.8246,
+      "mrr@10": 0.4195,
+      "parole_nuove_mediana": 3.0,
+      "secondi_mediana": 0.039
+    },
+    "qwen3-0.6b-zeroshot": {
+      "recall@10": 0.3662,
+      "recall@100": 0.6732,
+      "mrr@10": 0.1869,
+      "parole_nuove_mediana": 0.0,
+      "secondi_mediana": 0.04
+    },
+    "qwen3-1.7b-lora": {
+      "recall@10": 0.6645,
+      "recall@100": 0.886,
+      "mrr@10": 0.4623,
+      "parole_nuove_mediana": 4.0,
+      "secondi_mediana": 0.049
+    },
+    "qwen3-1.7b-zeroshot": {
+      "recall@10": 0.3794,
+      "recall@100": 0.6623,
+      "mrr@10": 0.2042,
+      "parole_nuove_mediana": 0.0,
+      "secondi_mediana": 0.043
+    },
+    "qwen3.8-27b-zeroshot": {
+      "recall@10": 0.8772,
+      "recall@100": 0.9825,
+      "mrr@10": 0.6274,
+      "parole_nuove_mediana": 1.0,
+      "secondi_mediana": 0.56
+    },
+    "cronologia + qwen3-0.6b-lora": {
+      "recall@10": 0.8246,
+      "recall@100": 0.9561,
+      "mrr@10": 0.4926,
+      "parole_nuove_mediana": 3.0
+    },
+    "cronologia + qwen3-1.7b-lora": {
+      "recall@10": 0.8531,
+      "recall@100": 0.9605,
+      "mrr@10": 0.5287,
+      "parole_nuove_mediana": 4.0
+    },
+    "cronologia + qwen3.8-27b-zeroshot": {
+      "recall@10": 0.864,
+      "recall@100": 0.9737,
+      "mrr@10": 0.5354,
+      "parole_nuove_mediana": 1.0
+    },
+    "bootstrap_mrr@10": {
+      "cronologia + domanda vs domanda": {
+        "guadagno": 0.3485,
+        "ic95": [
+          0.3079,
+          0.3891
+        ],
+        "p_unilaterale": 0.0
+      },
+      "riferimento di C (oracolo) vs domanda": {
+        "guadagno": 0.6647,
+        "ic95": [
+          0.6271,
+          0.7028
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-lora vs domanda": {
+        "guadagno": 0.2453,
+        "ic95": [
+          0.2045,
+          0.2863
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-zeroshot vs domanda": {
+        "guadagno": 0.0127,
+        "ic95": [
+          -0.0056,
+          0.0314
+        ],
+        "p_unilaterale": 0.0912
+      },
+      "qwen3-1.7b-lora vs domanda": {
+        "guadagno": 0.2881,
+        "ic95": [
+          0.2448,
+          0.3308
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-1.7b-zeroshot vs domanda": {
+        "guadagno": 0.03,
+        "ic95": [
+          0.0152,
+          0.0464
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3.8-27b-zeroshot vs domanda": {
+        "guadagno": 0.4531,
+        "ic95": [
+          0.4144,
+          0.4921
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3-0.6b-lora vs domanda": {
+        "guadagno": 0.3184,
+        "ic95": [
+          0.2756,
+          0.3618
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3-1.7b-lora vs domanda": {
+        "guadagno": 0.3545,
+        "ic95": [
+          0.3113,
+          0.3976
+        ],
+        "p_unilaterale": 0.0
+      },
+      "cronologia + qwen3.8-27b-zeroshot vs domanda": {
+        "guadagno": 0.3612,
+        "ic95": [
+          0.3197,
+          0.4029
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-0.6b-lora vs qwen3-0.6b-zeroshot": {
+        "guadagno": 0.2326,
+        "ic95": [
+          0.1902,
+          0.2742
+        ],
+        "p_unilaterale": 0.0
+      },
+      "qwen3-1.7b-lora vs qwen3-1.7b-zeroshot": {
+        "guadagno": 0.2581,
+        "ic95": [
+          0.215,
+          0.3002
+        ],
+        "p_unilaterale": 0.0
+      }
+    }
+  }
+}

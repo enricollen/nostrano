@@ -1,0 +1,256 @@
+{
+ "batch": "llm-B-004",
+ "esportato": "2026-11-27T18:02:51.779077+00:00",
+ "valutazioni": {
+  "B:normattiva:091G0036:p12:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il termine riguarda la richiesta di pubblicazione, non la pubblicazione stessa; inoltre vale solo se questa è prescritta e non è previsto un termine diverso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:755488:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il testo non afferma che la successione fu complicata dalla morte della nipote. Questa morì nel 1899, dopo l'abdicazione del 1893, non prima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:008G0046:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il versamento dopo la scadenza del termine è già esplicito; non viene presentato un caso concreto da applicare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "La possibilità di estrarre energia è esplicita. Il testo non afferma che l'ergosfera sia una condizione necessaria per ogni metodo di estrazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:3857547:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il passaggio indica la disponibilità per il download dal 14 marzo, ma non dice se il video fosse acquistabile o a pagamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:5416451:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La cessione avvenne tra il 1986 e il 1988, ma il testo non dice che iniziò e terminò in quegli anni né che durò due anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:012G0100:p7:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La regola è esplicita; inoltre la spiegazione confonde l'assenza di obbligo di partecipare con l'assenza certa del presidente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:011G0205:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La facoltà è esplicita e riguarda le visite addizionali indicate nel testo, non necessariamente qualsiasi ispezione della nave fermata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:001G0490:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "La norma impone di offrire biglietti interi; la domanda parla invece di una parte del loro valore. Va formulata esplicitamente come offerta di una frazione di biglietto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:6350419:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice già che le Fiandre hanno un solo parlamento competente per comunità e regione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:2882721:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Il pagamento della clausola da parte del Chelsea è esplicito; non serve un confronto. La spiegazione parla impropriamente di trasferimento più costoso, senza dati sugli altri costi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:096G0667:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:096G0265:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La domanda ripete direttamente la fattispecie normativa. Inoltre il testo dice che i prodotti non devono essere sottoposti a quella bollatura, non solo che essa non è necessaria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:1587127:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "I rapporti risultano successivamente buoni, ma è Saltykov a fare da mediatore fra madre e figlio, non il suo rapporto con l'erede.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:normattiva:092G0131:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La non cumulabilità vale fino a concorrenza degli importi: non esclude necessariamente qualsiasi pagamento residuo del Fondo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:3553456:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Gli anni differiscono di uno, ma senza date complete non si conosce la durata esatta; sarebbe preferibile dire «circa un anno».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:804271:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma già che Wolf compose interamente il disco senza la partecipazione di altri musicisti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:3222944:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "L'iniziativa della polizia giudiziaria richiede, tra l'altro, che non si possa attendere neppure il decreto del PM; è prevista la successiva convalida del GIP.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  },
+  "B:wiki:9081254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La differenza fra gli anni è tre, ma senza le date complete la durata esatta non è determinabile; meglio «circa tre anni».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:02:51.779077+00:00"
+  }
+ }
+}

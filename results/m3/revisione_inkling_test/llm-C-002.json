@@ -1,0 +1,195 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T20:53:14.950627+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il decreto è pubblicato sul Bollettino Ufficiale del personale del Ministero dell'interno e sul sito www.vigilfuoco.it; in Gazzetta Ufficiale compare solo l'avviso della pubblicazione, non il decreto. Risposta corretta sul contenuto principale, con dettaglio impreciso.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Turno 3: le tre copie sono due presentate dalla lavoratrice a datore di lavoro e istituto assicuratore (la terza non va al medico); la risposta 'una al medico' è inventata. Turno 2: la risposta tralascia sede di lavoro e istituto assicuratore.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: per gli atti del periodo 1 gennaio 1987-31 dicembre 1988 il moltiplicatore è 2 (il 3 si applica al periodo 1985-1986). Risposta sbagliata.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: gli ordini di servizio devono avere forma scritta solo quando non sono utilizzati strumenti informatici; la risposta dice 'ordini di servizio scritti' come condizione generale. Dettaglio minoritario, risposta essenzialmente corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:53:14.950627+00:00"
+  }
+ }
+}

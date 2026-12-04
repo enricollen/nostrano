@@ -1,0 +1,228 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T19:08:35.634655+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio riguarda il datore non assoggettabile alle procedure indicate, non il semplice fatto che non sia fallito. Occorre inoltre specificare che l'esecuzione forzata deve dimostrare l'insufficienza totale o parziale delle garanzie patrimoniali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La causa è già espressa direttamente: i conducenti sterzavano per evitare i palloncini oppure distoglievano lo sguardo. La risposta riduce tali comportamenti alla sola attenzione e non richiede un vero passaggio inferenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La domanda riproduce direttamente la regola espressa nel passaggio, senza un ragionamento ulteriore. Inoltre il testo parla di conformità alla situazione di fatto, non di una registrazione definitivamente valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il massimo più elevato è 90.000 euro per la violazione relativa sia alla valutazione sia alla relazione. La risposta dovrebbe identificare la prima condotta come «omessa valutazione della sicurezza chimica», non soltanto la mancata compilazione della relazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice soltanto che il film non risulta nei cataloghi ENIC ed è perciò considerato perduto. Non consente di concludere che nessuna copia esista in tutti gli archivi pubblici.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio esclude le condanne o i procedimenti per reati non colposi sanzionati con reclusione non inferiore a due anni. La sola indicazione «furto aggravato» non stabilisce nel testo fornito se tale soglia sia soddisfatta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La condizione riguarda il momento del concepimento, non della nascita. La formulazione corretta è: il figlio deve essere stato concepito dopo il ritorno del genitore dall'Altra Dimensione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio localizza esplicitamente il cosmodromo in Kazakistan, ma non indica esplicitamente la nazione in cui si trova Mosca. La risposta alla domanda sulle due nazioni richiede quindi un dato non ricavabile dal solo testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La possibilità dipende dalle forme definite con decreto ministeriale su proposta e dalla richiesta del sottoscrittore. È inoltre immotivata l'affermazione secondo cui i vecchi titoli non fossero necessariamente espressi in euro; va rimossa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:35.634655+00:00"
+  }
+ }
+}

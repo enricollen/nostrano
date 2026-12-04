@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-007",
+ "esportato": "2026-11-27T17:38:57.385588+00:00",
+ "valutazioni": {
+  "B:wiki:542092:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo non dice che i membri dei Melvins non abbiano collaborato. L'inferenza dai nomi fittizi dei due accreditati è un salto non giustificato: il testo non esclude che altri membri abbiano partecipato, e il commento di Buzz Osborne sul progetto suggerisce piuttosto un suo coinvolgimento. Domanda da riformulare o da eliminare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:2192995:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta, ma quasi letterale: il passaggio dice dove è ospitato il progetto. Il ragionamento si riduce all'identificazione dell'enciclopedia dalla descrizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:15G00002:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio regola l'accesso delle PA e degli organismi ai servizi ANPR. La spiegazione estende la regola a 'cittadino o ente locale che chiede l'accesso tramite il comune', cosa non scritta nel testo. La risposta (sindaco) è corretta per il comma 4, ma la query andrebbe precisata (un'amministrazione o un ente, non un generico 'soggetto').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:1041896:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma letterale: il passaggio afferma che l'assonometria dà molto più dettaglio con poca potenza di calcolo rispetto alla vettoriale. Il ragionamento è solo di corrispondenza lessicale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:090G0184:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:26G00192:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma quasi letterale (indicazioni per l'omogeneità dei comportamenti). La domanda disgiuntiva riceve un 'Sì' ambiguo: sarebbe meglio 'devono essere omogenei su tutto il territorio'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:088G0228:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta e quasi letterale: il passaggio dice che il segreto industriale non può essere opposto per ostacolare le verifiche. Il passo di ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:1837713:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda non specifica se il peccato originale ci sia stato. La risposta 'No' vale solo nell'ipotesi che non ci fosse colpa, come dice il passaggio ('se Adamo non avesse peccato'). Correzione: esplicitare la premessa, ad esempio 'Se Adamo non avesse peccato e lo scopo fosse solo cancellare la colpa...'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:048U0466:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:3643999:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:6917424:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:1979331:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:099G0479:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La scadenza di nove anni decorre dalla data di carica della bombola (marcata sull'apparecchio, art. 5 lett. f), non dall'anno del gonfiaggio. Assumere che la carica sia avvenuta nel 2024 non è supportato dal testo. Correzione: 'Nove anni dalla data di carica indicata sulla bombola'. Inoltre 'zatterone' non è un termine del testo, che parla di apparecchi galleggianti gonfiabili.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:3224730:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta attribuisce ai maschi l'impollinazione, che il testo riferisce agli Euglossini in generale. Il testo dice inoltre che il significato della raccolta di sostanze aromatiche non è definito (ipotesi: attrazione sessuale). Correzione: 'Sì: gli Euglossini contribuiscono a impollinare alcune orchidee; la funzione della raccolta di profumi dei maschi non è chiarita'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:011G0098:p16:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è sostanzialmente corretta, ma omette la condizione che il valore standard sia fissato dall'allegato V-bis per quel biocarburante. Il passaggio dice inoltre 'uguale o inferiore a zero', non solo 'negativo'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:048U0530:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta, perché l'aumento vale dalla prima rata successiva al 1 aprile 1948 e quindi dalle rate successive. Ma è presentata con un'alternativa 'oppure: Sì' da eliminare. La domanda non dice che il beneficiario è vedova o orfano di guerra, condizione del decreto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:048U0018:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta e quasi letterale: 'restano salve' le disposizioni con maggiorazioni superiori. 'Senza modifiche' è una parafrasi leggermente più forte del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:wiki:9284525:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma direttamente il nesso ('con queste misure l'alluvione del 2013 provocò solo danni limitati'). La domanda è quasi letterale. La query parla di 'opere di manutenzione', mentre il testo di ristrutturazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  },
+  "B:normattiva:007G0217:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta vale solo se il veicolo rientra nei casi d-bis (spedito in Italia da uno Stato UE privo di assicurazione) o d-ter (targa estera non corrispondente). Queste condizioni sono omesse, e la spiegazione generalizza a 'veicoli esteri non assicurati'. Correzione: 'Sì, ma solo se il veicolo estero non assicurato rientra nei casi d-bis o d-ter; in tal caso sono coperti anche i danni alle cose'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.385588+00:00"
+  }
+ }
+}

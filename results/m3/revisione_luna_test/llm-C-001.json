@@ -1,0 +1,218 @@
+{
+ "batch": "llm-C-001",
+ "esportato": "2026-11-27T17:59:14.628542+00:00",
+ "valutazioni": {
+  "C:wiki:5872390:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce Frank senza antecedenti nel turno 1, che parla dei registi; il turno 3 passa poi a un altro personaggio e a un altro episodio senza un legame conversazionale chiaro.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:098G0382:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 passano rispettivamente dalla votazione alle proposte delle associazioni e poi all'invio del verbale, senza dipendere dai turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:086U0008:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Dopo la domanda sulla pistola a impulsi elettrici, il turno 2 passa all'armamento dei reparti speciali; il turno 3 introduce poi un tema distinto, la sperimentazione delle armi.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio non fornisce la data effettiva di entrata in vigore: dice soltanto che l'esecuzione decorre dalla data di entrata in vigore dei trattati, come stabilito nei rispettivi articoli.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:011G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dalle attrezzature delle unità di controllo alla scadenza per definire i criteri di rischio, senza un legame con il turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:2405549:14-15": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 cambiano tema rispetto alle domande precedenti (dal film del 2000 al teatro e poi a un film del 2013), senza riferimenti che rendano la sequenza dipendente dal contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:4216792:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:099G0567:49-90": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 introducono temi distinti rispetto alle graduatorie e non si collegano tra loro: rimborso dei buoni postali e destinazione delle economie sul personale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:094G0516:8-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "I turni cambiano argomento senza un chiaro legame con le domande precedenti. Inoltre il passaggio dice che entro 30 giorni si conferiscono le funzioni, non che avviene una nomina.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:575313:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:095G0011:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:1366617:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:24G00060:6-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce il tema delle penali, che non è richiamato nel turno 1; il turno 3, invece, è collegato al pagamento della penale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:083U0230:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il testo indica che la scadenza «entro il 1 gennaio 1983» è stata sostituita, ma non specifica che riguardasse le assunzioni nei porti; questo collegamento non è supportato dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:007G0217:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "La soglia di 500 euro riguarda i danni alle cose nel caso di danni gravi alla persona; la riscrittura la presenta come regola generale per i veicoli non assicurati e la risposta omette questa condizione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:00.829094+00:00"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La domanda chiede la classificazione «per la patente», mentre la riscrittura la riformula come categoria del veicolo ai fini della guida e della circolazione. N3 è comunque la categoria indicata nel passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:14.628542+00:00"
+  }
+ }
+}

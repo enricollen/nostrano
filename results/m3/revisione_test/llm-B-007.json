@@ -1,0 +1,245 @@
+{
+ "batch": "llm-B-007",
+ "esportato": "2026-11-27T16:14:04.530760+00:00",
+ "valutazioni": {
+  "B:wiki:542092:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che Preston è l'unico strumentista e che gli altri due accreditati sono nomi di fantasia; la risposta segue con un passo semplice. Però dice solo 'strumentista' e non esclude la composizione, che la risposta 'non hanno collaborato musicalmente' estende un po'. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:2192995:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "È una ricerca letterale ('ospitato presso il Digital Library Research Lab del Virginia Tech'). La query non nomina PlanetMath ('questa enciclopedia'), quindi è priva di contesto. La spiegazione inventa un'inferenza sulla piattaforma 'non necessariamente libera' che il testo non dice.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:15G00002:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta, ma il comma 4 dice alla lettera che la verifica è svolta dal sindaco; il ragionamento è quasi nullo. La query è un po' ambigua ('propria amministrazione comunale').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:1041896:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma quasi alla lettera che l'assonometria dà più dettaglio con poca potenza di calcolo. Il confronto è esplicito nel testo, quindi serve poco ragionamento. La risposta è corretta. La forma della query (quale tecnica) è accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:090G0184:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 2 dice alla lettera che l'importo è corrisposto in proporzione ai mesi di servizio. L'applicazione al caso è minima. La spiegazione cita 'luglio 1987', assente dalla query. La risposta è corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:26G00192:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda è disgiuntiva ('o... o') e la risposta 'Sì' non risponde bene alla forma; andrebbe 'devono seguire criteri uniformi'. Il testo dice che il Ministero elabora indicazioni operative per l'omogeneità: è una deduzione plausibile, ma resta una ricerca di fatto. Inoltre la spiegazione dice 'adotta', mentre il testo dice 'elabora'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:088G0228:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 2 dice alla lettera che il segreto industriale non può essere opposto per ostacolare le verifiche. La risposta è corretta e il passo di ragionamento è minimo. Il negativo 1 riguarda l'AGCM, in un contesto diverso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice alla lettera che c'è portanza solo se il tempo sul dorso è inferiore a quello sul ventre. La domanda è formulata come confronto, ma il testo smentisce la teoria dello stesso tempo di percorrenza. La risposta è corretta. Il ragionamento è scarso; la spiegazione è un po' circolare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:1837713:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma che, se l'incarnazione fosse finalizzata solo al rimedio del peccato, senza peccato non sarebbe avvenuta. La risposta è corretta, ma è quasi letterale. La spiegazione è imprecisa: parla di 'divinizzazione' come necessaria, mentre la query è un'ipotetica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:048U0466:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Tutti e quattro gli accordi' è corretta: l'art. 2 si riferisce a 'gli accordi suddetti'. Il ragionamento è minimo. La query ('patti firmati') è formulata in modo vago e 'Ministro del Tesoro' è un po' impreciso. La spiegazione è accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:3643999:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che Cherhill si trova sulla vecchia A4, che va da Londra a Bristol. La risposta 'Sì' è plausibile, ma il passaggio parla di 'strada vecchia A4' e la query non lo menziona. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:6917424:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta e deriva dal testo 'dopo i sacerdoti e i cittadini di Delfi'. Dire 'senza coda' è una deduzione banale. La query è priva di contesto ('questo diritto').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:1979331:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che la 13ª posizione resta il best ranking; dedurre che non è stata nella top ten è un passo breve. La risposta è corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:099G0479:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il calcolo è 2024+9=2033, ma il testo dice 'dalla data di carica' e non dall'anno di gonfiaggio; la query presuppone che carica e gonfiaggio coincidano. Per 'zatterone' il decreto n. 412 si riferisce ad apparecchi galleggianti gonfiabili. La risposta 'entro il 2033' è approssimata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:3224730:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda è disgiuntiva e 'Sì' non è una risposta ben formata. Il contenuto (contribuiscono all'impollinazione) è corretto e il testo dice che 'contribuiscono ad impollinare'. Il ragionamento è quasi nullo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:011G0098:p16:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:048U0530:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta contiene una parentesi 'oppure: Sì' residua. Il testo dice 'prima rata con scadenza successiva al 1 aprile 1948': un 30 giugno rientra, quindi la conclusione è corretta. Serve un piccolo ragionamento temporale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:048U0018:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'art. 2 dice che restano salve le disposizioni con maggiorazioni superiori. La risposta è corretta ma quasi letterale. La spiegazione scrive 'maggiorazione ... (20 volte)' in modo un po' confuso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:wiki:9284525:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice che con le misure l'alluvione del 2013 provocò solo danni limitati, quindi la risposta è supportata. La query dice 'piogge torrenziali', mentre il testo parla di 'alluvione'. Il nesso causale è esplicito nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  },
+  "B:normattiva:007G0217:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Per la lettera d-bis e d-ter (veicolo estero non assicurato o con targa non corrispondente) il risarcimento copre danni a persone e cose. La query dice 'macchina straniera senza assicurazione valido', e la risposta ignora la condizione d-bis (veicolo spedito da altro Stato). La risposta è semplificata, ma sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:04.530760+00:00"
+  }
+ }
+}

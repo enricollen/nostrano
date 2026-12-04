@@ -1,0 +1,228 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T19:05:11.780313+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La risposta è già esplicita nel passaggio, senza alcun vero ragionamento. Inoltre è invertito il riferimento al conteggio: è la posizione assoluta dell'encoder relativo che si ricava contando i segnali, non quella dell'encoder assoluto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il limite di quattro corsi riguarda l'assegno, non la frequenza. I corsi si svolgono per sette anni e ogni programma dura dieci mesi, quindi il totale massimo sarebbe settanta mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che l'opera divenne proprietà del Salaì alla morte di Leonardo, non esplicitamente che fosse già sua prima di essa; è preferibile eliminare «già».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il vantaggio richiesto è espressamente indicato nel passaggio: il carattere N richiede meno tempo di trasmissione del 9. Non è necessario alcun passaggio inferenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dice direttamente che il padre si trasferì quando aveva dieci anni. La risposta non richiede inferenze e, se si volesse considerare la differenza tra le date, il tipo sarebbe calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dichiara esplicitamente che la classificazione si basa anche sulla gravità delle infrazioni; la query ne chiede la semplice conferma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La società non è appoggiata dall'APPG: è la Gulf Keystone a fornire supporto di segreteria all'APPG. La formulazione corretta è che Zahawi, vicepresidente dell'APPG, ne era stato dirigente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'anno 1970 è indicato direttamente dalla frase «Si iscrive al PCI nel 1970»; il calcolo proposto è superfluo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Per i nuovi moduli è il sistema di gestione, non direttamente il produttore, a depositare il contributo nel proprio trust. Il testo non limita inoltre tale trust ai sistemi collettivi riconosciuti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:11.780313+00:00"
+  }
+ }
+}

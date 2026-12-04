@@ -1,0 +1,240 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T16:15:02.164981+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio contiene date contraddittorie: marzo 2002 capo del Ready to Wear, ma anche 2000 direttrice. La risposta 'otto anni' (2010-2002) è fondata solo su una delle due; la query è ambigua (anche 2000 darebbe dieci anni). Inoltre la query dice 'le redini della linea prêt-à-porter', mentre il 2000 la indica come direttrice della casa. Da correggere o scartare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che il broadcasting è simplex e che i ricevitori non inviano dati; il passo di applicazione alla radio è minimo. La radio non è citata esplicitamente (si cita la televisione), quindi serve un piccolo salto. Valida ma poco impegnativa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che nell'Atto II è nominato il Campidoglio pur essendo la scena in Grecia. Il solo passo è sapere che il Campidoglio è a Roma. Tipo 'implicazione' plausibile ma è quasi una ricerca di fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il passaggio dice esplicitamente 'l'avaro è colui che ha e non dà'. Il passo di ragionamento è minimo e il tipo 'confronto' è debole: si tratta più di un'applicazione a un caso. Risposta corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 9 afferma alla lettera che al cittadino è proposta una formula appropriata ed equivalente. Poco ragionamento; inoltre la query dice 'professionista straniero' mentre il testo dice 'cittadino' (ma il contesto è il riconoscimento delle qualifiche, quindi compatibile).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Sì' è troppo categorica: il passaggio dice che la sostituzione con generici è regolata dalle norme nazionali, quindi dipende da esse (e da esclusioni come l'art. 12 c.1 e c.7). Meglio: 'dipende dalle norme italiane sulla sostituzione'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo parla di fermo, non ancora arresto: il procuratore, se convalida, emette ordine di arresto. La risposta 'convalida del pubblico ministero' è sostanzialmente giusta, ma 'approvazione del magistrato' è reso impreciso; la spiegazione dice 'procuratore'. Dettaglio non essenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che le Glosse emilianensi sono le prime composizioni scritte in basco e considerate culla della lingua romanza ispanica e basca (formulazione confusa); la risposta 'origine delle lingue spagnola e basca' è una ripresa letterale e la query 'rispetto ad altri monasteri' non è fondata nel testo. Peggio, la spiegazione dà per scontato che sia 'origine di entrambe le lingue' mentre il basco non è romanzo: il testo stesso è ambiguo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La query chiede il confronto del 1911 con 'il decennio precedente', ma il passaggio dà 58 nel 1891 e 26 nel 1911 (vent'anni di distanza, non un decennio). Il dato del 1901 non c'è. La risposta 32 è corretta numericamente (58-26) rispetto al 1891, ma la query è formulata in modo errato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice esplicitamente che Roma è l'opposto di Los Angeles e non è affatto tesa; il confronto è quasi dichiarato. Risposta corretta, poco ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio dà solo l'anno 2006 per l'inizio carriera e giugno 2009 per l'arresto: la risposta 'circa tre anni e mezzo' richiede un mese di inizio non presente (sarebbe 3 anni). La spiegazione inventa la nascita nel 1988 e parla di 'attrice' mentre la query dice 'modella'. Anche la formulazione 'modella' e 'comportamenti indecenti' è imprecisa (attrice pornografica, atti osceni).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che la riduzione delle misure di sicurezza ha reso i patacones più esposti alla contraffazione. Si tratta di una lieve riformulazione, più che di un ragionamento. La query 'tagliare i costi di stampa' è una parafrasi accettabile; la risposta 'significativamente' è un'aggiunta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La query parla di 'fine del periodo di affidamento' (31/12/2024) e 'scadenza per la verifica' (31/12/2033): la differenza è 9 anni, quindi corretta. Tuttavia la spiegazione dice 'quote affidate fino al 31 dicembre 2024' e 'periodo massimo di gestione', ma il periodo calcolato non è un periodo di gestione dell'affidamento; è solo un confronto tra due date. Il calcolo è comunque corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che i biglietti premio si ottengono partecipando alle attività e servono per comprare oggetti dalle bancarelle, ma non dice che siano l'unico modo per acquistare. La risposta 'No, non puoi' è una deduzione non garantita dal testo; inoltre la query non specifica che si tratta di The Sims 3.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:02.164981+00:00"
+  }
+ }
+}

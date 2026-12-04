@@ -1,0 +1,200 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T21:05:37.403913+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura riduce l'onere solo al trasferimento del personale, mentre la legge riguarda l'attuazione dell'articolo (immobili e personale); risposta parifica genericamente il contributo di legge 749/1975 (900 mln) a \"contributi statali\", imprecisato, mentre restano 1.227 mln da stanziamenti del Ministero della pubblica istruzione. Contenuto essenziale corretto (2.127 milioni l'anno).",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta del turno 3 è a tratti confusa nella forma («forme di viaggio nel tempo ritorni nello stesso luogo e tempo»); la sostanza corrisponde al testo (curve spaziotemporali chiuse di tipo tempo). Turn 2 («quella interna») è un riferimento implicito efficace ma non spiegato nella conversazione.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2 salta da IVA cinematografiche (art. 5) a sanzioni per frodi nel mercato della benzina (art. 6) senza riferimenti; turno 3 salta a notifica degli atti (art. 4, P1), con «quelle regole di notifica» riferito a un passaggio mai introdotto. L'ordine è anche sfasato (il turno 1 riporta P2). Conversazione innaturale, non usabile.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «lì dentro» si riferisce a un altare di cui non si parla e a una chiesa non citata né in P1 né nei turni precedenti; l'antecedente (chiesa parrocchiale) va dedotto dalla riscrittura. La risposta e la data sono corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Turno 2: «quel problema» e «il suo posto» non hanno antesto nella conversazione (nessun cast né incidente citato). Risposta solo parzialmente giusta: Chris Noth ha creato il team alternato dopo il collasso, mentre Jeff Goldblum ha preso il posto del protagonista dopo la 7ª stagione, non D'Onofrio stesso (che rientra nella 10ª). Turno 3: «l'ultima» è anch'esso un riferimento non antesto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta turno 2: il dettaglio esemplificato ('obbligo' → 'prescrizione') appartiene a art. 84, non a art. 83 evidenziato nella riscrittura; art. 83 sostituisce invece 'saranno'→'sono', <ECCETTO>→<eccetto>, modello 6→modello II.6. Contenuto generale corretto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:05:37.403913+00:00"
+  }
+ }
+}

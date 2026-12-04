@@ -1,0 +1,230 @@
+{
+ "batch": "llm-B-007",
+ "esportato": "2026-11-27T17:55:25.276338+00:00",
+ "valutazioni": {
+  "B:wiki:542092:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo indica che Joe Preston fu l'unico strumentista, ma non dice se gli altri membri abbiano composto brani. Non consente quindi di escludere entrambe le forme di collaborazione chieste.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:2192995:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La sede del progetto è dichiarata direttamente: è una ricerca di un fatto, non un'implicazione. La risposta è corretta, ma la voce non valuta ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:15G00002:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:1041896:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che l'assonometria consente più dettaglio con poca potenza di calcolo rispetto alla grafica vettoriale; la risposta non richiede un vero ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:090G0184:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:26G00192:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo prevede indicazioni operative per favorire l'omogeneità dei comportamenti sul territorio nazionale; dire che le procedure devono essere strettamente uniformi è leggermente più categorico di quanto affermato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:088G0228:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dichiara esplicitamente che il tempo sul dorso è inferiore a quello sul ventre. È una ricerca diretta, non un'implicazione da valutare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:1837713:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La conclusione negativa vale nello scenario in cui Adamo non avesse peccato, ma la query non specifica tale condizione. Occorre formularla esplicitamente per rendere determinata la risposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:048U0466:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:3643999:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:6917424:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:1979331:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:099G0479:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:3224730:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'impollinazione è indicata direttamente nel passaggio; la risposta si ricava con una semplice ricerca, senza un passaggio di ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:011G0098:p16:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "L'uso del valore standard vale solo se l'allegato fissa un valore standard per quella filiera. La risposta generalizza la regola omettendo questa condizione essenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:048U0530:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:048U0018:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:wiki:9284525:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  },
+  "B:normattiva:007G0217:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il risarcimento dei danni alle cose è previsto per specifiche ipotesi, tra cui quella del veicolo spedito in Italia senza assicurazione nel periodo indicato. La query generalizza a qualsiasi auto straniera non assicurata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:25.276338+00:00"
+  }
+ }
+}

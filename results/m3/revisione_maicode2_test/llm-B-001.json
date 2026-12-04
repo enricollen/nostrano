@@ -1,0 +1,222 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T19:02:56.293336+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice soltanto che il protagonista decide di avvelenarsi, non che muoia. Inoltre, la conclusione è esposta esplicitamente, senza un vero ragionamento da compiere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è sostanzialmente corretta, ma la spiegazione introduce senza base nel passaggio il consenso del pubblico. Va limitata alla ricezione critica, in particolare conservatrice.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "travisa"
+   ],
+   "nota": "Il testo menziona la traduzione latina dell'Almagesto e ne attesta la notorietà, ma non stabilisce che quella versione abbia causato tale notorietà nel Medioevo cristiano. Il nesso causale della domanda è inventato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La conclusione che Smeraldo sia il titolo richiesto è sostenuta, ma la spiegazione attribuisce al testo un aumento di contenuti e flessibilità non menzionato. Può essere riformulata facendo riferimento alle correzioni e al giudizio sul confronto con gli originali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Sono indicati solo l'anno di nascita e quello di inizio della conversione: senza il mese o la data dell'evento, non si può stabilire con certezza se avesse 13 o 14 anni. Inoltre, il quesito richiede un calcolo, non un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il testo non vieta in assoluto che lo stesso organismo svolga entrambe le attività né impone espressamente una separazione operativa. Richiede modalità che escludano conflitti o sovrapposizioni di interessi; la risposta andrebbe formulata come previsione condizionata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:02:56.293336+00:00"
+  }
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T17:59:09.221514+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono rispettivamente il ballottaggio e l'assoluzione di Gbagbo, senza un antecedente nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il turno 2 introduce una commissione non menzionata prima. Inoltre è il Ministro, dopo aver sentito la regione, a sottoporre la domanda al CIPI: non è il CIPI a sentire il parere regionale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dalla nipote di Liliʻuokalani alla relazione di Cleveland, e il turno 3 non ha un antecedente chiaro per «è morta».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce una battaglia del 1943 che non era stata menzionata nel turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 1 parla delle finalità delle fondazioni, ma non degli impegni dell'articolo 17 cui si riferisce il turno 2.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Il passaggio dice che Cyrano recita a memoria l'ultima lettera scritta «come Cristiano», non che l'abbia scritta Cristiano. Dopo la rivelazione, Cyrano muore; l'imboscata era avvenuta prima.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La norma consente di richiedere l'attestazione in qualunque momento; i quindici giorni sono il termine entro cui ottenerla dopo la richiesta.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 introduce l'accumulo di sangue senza un antecedente nella conversazione. Nel turno 3 la domanda può riferirsi al termine appena menzionato, ma la riscrittura e la risposta passano invece all'origine di «sinoviale».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono scadenze e carenze nella procedura di riconoscimento, non collegate alla domanda sull'etichettatura del turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 passano alle etichette e alla bolletta di legittimazione, senza un legame contestuale con le domande precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il passaggio parla di problemi pecuniari e di entrate in diminuzione, ma non dice che Federico avesse debiti da pagare o che volesse sposare Eleonora per saldarli.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il nome è scritto erroneamente: «Volpi di paluzione» va corretto in «Volpi di palude».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "«Ne» riprende nel contesto le statue, non le campane; la riscrittura cambia il referente della domanda. La risposta vale solo per la domanda riscritta.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce la scadenza per una relazione alla Commissione europea, senza un legame contestuale con la domanda sugli accordi bilaterali.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce la delega per i contratti in materia di sicurezza, un tema non anticipato nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:09.221514+00:00"
+  }
+ }
+}

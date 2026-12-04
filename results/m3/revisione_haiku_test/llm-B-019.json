@@ -1,0 +1,120 @@
+{
+ "batch": "llm-B-019",
+ "esportato": "2026-11-27T17:43:14.417319+00:00",
+ "valutazioni": {
+  "B:normattiva:005G0232:p130:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:normattiva:18G00074:p23:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query riprende quasi alla lettera la frase del passaggio ('documento che riassume ed accentra l'intera contabilizzazione dell'opera'). La risposta si ottiene per lettura diretta, senza un vero passo di ragionamento. Migliorabile chiedendo cosa non sarebbe possibile calcolare senza quel documento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:3744717:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che l'attore ha recitato 'a teatro e al cinema' dal 1933 al 1942, quindi il periodo non è solo cinematografico. La sottrazione 1942-1933 = 9 è corretta, ma la query dovrebbe chiedere la durata dell'attività teatrale e cinematografica, oppure precisare che il dato è complessivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:9777566:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:2796892:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La finalità è dichiarata quasi esplicitamente nel testo ('per assicurarsi la Chiesa locale'), quindi la risposta è una parafrasi diretta con poca inferenza. Accettabile, ma migliorabile chiedendo di collegare la nomina alla dimissione di Suawe e al tentativo del vescovo cattolico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:normattiva:001G0490:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "La risposta 'Rivolgono l'attenzione agli articoli dal 1 al 14' è sbagliata nella forma. Il contenuto corretto è che i riferimenti alle disposizioni abrogate 'si intendono fatti agli articoli da 1 a 14' del regolamento. Va riformulata in questo senso. La domanda resta una ricerca diretta del comma 2.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:2548882:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:261464:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:wiki:4619668:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Il testo dice che i primi tre romanzi della serie sono tradotti e che il secondo volume del prequel non è tradotto. Non dice nulla sul primo volume del prequel, quindi la risposta 'non sono disponibili' generalizza oltre il testo. Correzione: i romanzi 4-8 della serie non sono pubblicati in italiano; del prequel il secondo volume non è tradotto, mentre per il primo il testo non dice nulla. Il tipo 'confronto' non è appropriato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  },
+  "B:normattiva:098G0261:p13:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio regola solo gli 'strumenti finanziari non ridenominati' (titoli), non ogni certificato con importo in lire come farebbe pensare la query. Correzione: precisare che la regola vale per i titoli/strumenti finanziari non ridenominati. Inoltre il testo dice 'numero illimitato di cifre decimali', non 'infinite cifre decimali'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:43:14.417319+00:00"
+  }
+ }
+}

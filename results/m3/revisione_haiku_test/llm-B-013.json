@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-013",
+ "esportato": "2026-11-27T17:42:13.063685+00:00",
+ "valutazioni": {
+  "B:normattiva:14G00174:p28:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:090G0016:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta (Islanda, art. 5) è corretta, ma la domanda richiede solo di confrontare due riferimenti articolo per paese. La query chiama 'nordici' anche Austria e Svizzera, che non lo sono. Formulazione migliore: 'Quale paese ha un articolo di entrata in vigore diverso dagli altri?'",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:071U0687:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "'Interamente' non compare nel testo, che dice solo 'a carico dello Stato'. Il passaggio riguarda le rappresentanze diplomatiche, mentre la domanda parla di un'auto ufficiale generica. Per le spese straordinarie il testo richiama una procedura. La risposta è una lettura diretta della frase.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:5229608:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La query inverte i ruoli: è Cinzia, la giovane, ad accogliere Leonora, non il contrario. La risposta 'figura sostitutiva della madre biologica' è ambigua. L'assenza di legame di sangue è dedotta da 'la tratta come se fosse la vera madre', non dichiarata. Correzione: riformulare la domanda su Cinzia e Leonora, con risposta esplicita sul legame di sangue.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:1617099:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera il testo ('come tutte le divinità dall'aspetto troppo feroce'). Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:17G00212:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta (art. 9, comma 3), ma è una lettura diretta della frase. La spiegazione richiama il caso del commercialista senza un vero passo di ragionamento. La locuzione 'violazioni al volo' è generica rispetto al decreto sui flussi del traffico aereo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:7597731:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Basta individuare la percentuale più alta (97,6% di nativi americani). Non c'è un vero passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:095G0238:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:9293258:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:010G0108:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:493465:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende la frase del testo ('per paura di nuove tassazioni'). Il testo non dice che sia la 'principale' preoccupazione, ma lo ammette come unica ragione indicata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:9305421:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta rispetto al testo, dove read/write sono nell'esempio Unix. Però la domanda applica il concetto di piano dei dati di rete a un'operazione su file, come analogia forzata. Formulazione migliore: 'Quale piano gestisce read e write in Unix?'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:005G0085:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:17G00130:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è letterale: due esercizi precedenti più quello in corso. La domanda chiede 'anni di passato', mentre la risposta include anche l'anno corrente. Il passaggio riguarda gli aiuti de minimis, non genericamente gli aiuti statali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:5281304:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che la cinta muraria è incompiuta e che il campanile è una delle sue torri. 'Era una torre incompiuta' attribuisce l'incompiutezza alla torre, che è un'inferenza non dichiarata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:9820136:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è letterale ('incorpora trasversalmente l'analisi della disuguaglianza di genere'). La spiegazione aggiunge dettagli irrilevanti come il cum laude.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:074U0393:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:1911106:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta dà solo il nome del costrutto, non la condizione richiesta dalla domanda ('quando'). La condizione è la coincidenza dei soggetti di subordinata e reggente, o un legame tra la subordinata e altre proposizioni. Correzione: 'Quando soggetti di subordinata e reggente coincidono o c'è un legame tra la subordinata e altre proposizioni: si usa il participio congiunto'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:normattiva:001G0230:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  },
+  "B:wiki:1580686:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Sophie ha una sola figlia, non 'una delle sue figlie'. Il testo dice solo che la figlia è stata selezionata per il forno crematorio: 'uccisa' è un'inferenza forte ma plausibile. Il destino del figlio Jan non è detto, e la risposta lo lascia implicito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.063685+00:00"
+  }
+ }
+}

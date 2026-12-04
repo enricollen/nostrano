@@ -1,0 +1,255 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T18:04:49.083613+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda ripropone quasi alla lettera la condizione e la conseguenza riportate nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo ammette le richieste di persone con cittadinanza ignota, ma rinvia a condizioni e modalità non riportate e non chiarisce l'effetto della perdita dei documenti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio nomina le donne imitate, ma non le identifica come first lady. La domanda dovrebbe usare un riferimento presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "L'abbandono dei coloni e un successivo insediamento di successo non dimostrano che l'isola fosse disabitata nell'intervallo. Inoltre il testo non precisa l'inizio del XIX secolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La regola non riguarda genericamente due diagnosi: vale nei casi indicati di comorbilità con almeno una patologia oggetto della sperimentazione e livelli di sostegno riconosciuti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il padre svolse in seguito lo stesso ruolo del nonno, ma non è detto che abbia ereditato l'incarico da lui.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La somma delle penalità elencate è sei, ma il testo non garantisce che l'elenco sia esaustivo per l'intero torneo. Meglio limitare la domanda alle squadre menzionate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "risposta"
+   ],
+   "nota": "L'assegnazione è esplicita, non dedotta come sostiene la spiegazione. Inoltre l'anello permette a chi lo indossa di parlare con gli esseri viventi: non è detto che parli esso stesso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "Il testo indica il dreamtime aborigeno come fonte d'ispirazione dell'album, ma non come causa principale del cambio di stile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo attesta l'utilizzo del collegio in tre legislature, non che la sua esistenza abbia coperto esclusivamente quelle. La domanda dovrebbe riguardare l'utilizzo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il quinto posto implica quattro posizioni precedenti, ma il testo non stabilisce una gerarchia di autorità tra i re: meglio parlare di ordine nella lista.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il totale di dieci medaglie mondiali è già dichiarato esplicitamente nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La mancata pubblicazione non esclude l'esistenza di manoscritti o copie in una biblioteca, né il testo ne chiarisce la disponibilità al prestito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta per la regola citata, ma la domanda dovrebbe specificare le imposte ipotecaria e catastale anziché parlare genericamente di imposte immobiliari.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il decreto riconosce l'efficacia del sistema per un intervallo di tensioni; non afferma che sia vietato applicarlo a 500 V. Andrebbe chiesto se il riconoscimento copre tale tensione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo indica quattro anni di calendario coinvolti, ma senza date precise non dimostra quattro anni effettivi di insegnamento. La domanda dovrebbe chiedere gli anni di calendario menzionati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Un nome scandaloso non è necessariamente lesivo della presunzione di innocenza: il divieto dipende da quest'ultima caratteristica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che la laurea amplia le mansioni e indica i nuovi ambiti operativi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:49.083613+00:00"
+  }
+ }
+}

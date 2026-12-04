@@ -1,0 +1,249 @@
+{
+ "batch": "llm-C-003",
+ "esportato": "2026-11-27T18:11:16.666439+00:00",
+ "valutazioni": {
+  "C:normattiva:17G00222:110-472": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 introducono argomenti autonomi, senza un collegamento contestuale sufficiente con quanto precede.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:000G0356:2-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «lì» non identifica la tariffa dell'imposta di bollo, mai menzionata prima; la riscrittura introduce un riferimento non ricavabile dalla conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:8798701:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Patricia Cleveland non è nominata prima di «le» nel turno 2. Il passaggio non dice inoltre che il cancro sia stato scoperto durante un controllo medico.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:095G0011:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il Comitato. Nel turno 3 la norma attribuisce il compito alla segreteria, sotto la responsabilità del segretario.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:7581062:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 non sono stati introdotti né il gruppo né il pianista e la riscrittura non nomina Parlow. Nel turno 3 il passaggio non dice che l'incarico del 1959 fosse permanente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il passaggio non collega la proroga all'utilizzo dei fondi CIPE. Nel turno 2 non sono stati introdotti gli alloggi né la normativa sulla locazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:2796892:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 «la coppia» non ha un antecedente nella conversazione: Maria di Sassonia non è stata nominata.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:2125674:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La città non è identificata nella conversazione iniziale; le riscritture successive parlano dell'assedio e della città senza nominare Alessandria.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «questi beni» indica i laghi demaniali, ma la riscrittura e la risposta riguardano immobili del patrimonio disponibile. Nel turno 3 occorre specificare che le spese di investimento riguardano la quota spettante all'ente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:076U0249:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La relazione annuale del turno 2 non è stata introdotta e non è collegata all'IVA sulle sale cinematografiche. Anche la prima relazione trimestrale del turno 3 compare senza antecedente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 1 le informazioni integrative provengono da ufficiali che hanno o hanno avuto il valutato alle dipendenze, non dai suoi sottoposti. Le riscritture successive non specificano la Guardia di finanza.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:005G0232:127-130": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 il danneggiato non è stato introdotto e la risposta omette la consapevolezza del pericolo. Nel turno 3 ha diritto di regresso chi ha risarcito, non il risarcito.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:8949931:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato",
+    "riscrittura"
+   ],
+   "nota": "Il passaggio colloca l'acquisizione nel 1991, non necessariamente alla fine dell'anno; la riscrittura omette questo dettaglio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:098G0451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "I requisiti del turno 1 riguardano la concessione del servizio, non il rilascio della licenza di rimessa. Nel turno 3 gli identificativi vanno indicati nella concessione, non allegati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:4561593:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «lei» non ha un antecedente: la donna incontrata da Takao non è stata menzionata. La riscrittura del turno 3 non identifica il film o Yukari.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:24G00128:5-13": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa senza chiarimento ai carichi di una categoria specifica e il discarico non implica la perdita definitiva. Nel turno 3 la riscrittura chiede le circostanze, ma la risposta indica solo fino a quando continuano gli adempimenti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:2548882:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano la Biblioteca nazionale tedesca. Inoltre il turno 2 amplia i libri stampati alle pubblicazioni edite in Germania.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:071U0687:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «questi mezzi» rinvia alle auto di rappresentanza, ma la risposta riguarda quelle di servizio. Nel turno 3 si parla di mezzi assegnati a rappresentanze situate in altri Paesi, non a missioni straniere.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:wiki:4136501:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La creatura del turno 2 non è stata introdotta e potrebbe essere confusa con Vij; la riscrittura presume che sia la strega. Anche quella del turno 3 non identifica il personaggio o il racconto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  },
+  "C:normattiva:17G00071:3-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 il decreto relativo ai voucher non è stato introdotto e non è identificabile dal tema del trasporto. Nel turno 3 anche la Carta dello studente compare senza antecedente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:16.666439+00:00"
+  }
+ }
+}

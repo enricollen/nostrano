@@ -1,0 +1,221 @@
+{
+ "batch": "llm-B-016",
+ "esportato": "2026-11-27T19:08:02.544194+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0443:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:071U0687:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il 2024 è compatibile con i cinque anni previsti di norma, ma la sostituzione resta discrezionale. Correggere in «Sì, dal 2024, purché ne ricorrano le condizioni» ed evitare di presentare il termine come scaduto automaticamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:000G0356:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:14G00028:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:7233110:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio afferma che la camera era priva di accessi diretti e collegata attraverso l'oculus, ma non stabilisce che fosse accessibile alle persone attraverso tale foro. Meglio: «No, non risultava dotata di un ingresso diretto».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:17G00151:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:9804824:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:2950225:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:6459678:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La determinazione di 3 × 4 è un calcolo esplicito; il tipo più appropriato è «calcolo», non «implicazione».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:24G00156:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:9481431:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:2022909:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:8628418:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta non identifica chiaramente le persone, essendo «prime due» ambiguo rispetto all'elenco del quartetto. Va resa esplicita: «Waltraud Wagner e Irene Leidolf».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:001G0517:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:7896495:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio afferma direttamente che l'attività diventava favorevole grazie al risparmio sui costi del trasporto fluviale. La risposta è quindi un semplice estratto del testo, non un'inferenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:9673388:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La causa è espressa esplicitamente nel passaggio con «Poiché all'epoca non esistevano le comunicazioni satellitari». Non è necessario alcun ragionamento implicativo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:normattiva:009G0143:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  },
+  "B:wiki:2036777:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:08:02.544194+00:00"
+  }
+ }
+}

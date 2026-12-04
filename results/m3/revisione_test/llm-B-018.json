@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-018",
+ "esportato": "2026-11-27T16:15:18.388497+00:00",
+ "valutazioni": {
+  "B:wiki:3088224:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query è vaga ('gruppo di cittadini che voleva un parco') ma risolvibile; la risposta è un ordinamento temporale scritto nel testo. La spiegazione aggiunge un'inferenza non supportata (decisione 'non ancora definitiva o attuata').",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:099G0374:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:037U2358:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il divieto riguarda l'esercizio in altra sede con non più di due posti dove il titolare ha dimora permanente; la query lo restringe in modo impreciso ('sede con pochi posti'). La risposta resta plausibile: il divieto non si applica agli atti di ultima volontà.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:098G0302:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Si legge direttamente il coefficiente per il 1982, quindi quasi una ricerca. La query non specifica la categoria del bene, ma l'art. 6 è generico. Il negativo 1 ha lo stesso coefficiente ma per un altro tipo di canone (estrazione di materiali), quindi non risponde.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:90425:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:8030083:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:065U0028:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Query e risposta sono quasi la parafrasi dell'art. 20-bis; poco ragionamento. Inoltre 'dazi' vs 'prelievi' è una piccola imprecisione, e i benefici sono limitati ai contingenti annui indicati (la risposta 'sì' omette il limite).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:5323977:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che si abbassa il grado per equazioni di ordine n e per le lineari del secondo ordine si ottiene un'equazione del primo ordine; la risposta è corretta. La query è ambigua ('questo procedimento' senza contesto) e il passaggio è frammentario.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:012G0124:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il calcolo è corretto (12+3 = 15 mesi), ma la query omette che si tratta della Carta blu UE per lavoratori altamente qualificati; senza questo contesto è ambigua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:008G0012:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo parla di informazioni fornite da ufficiali in servizio che hanno o hanno avuto alle dipendenze l'ufficiale (cioè i superiori), a richiesta delle commissioni, non di 'testimonianza'; la query usa 'ex capi' e 'testimoniare', imprecisi. Il testo parla di ufficiali che hanno alle dipendenze l'ufficiale, non di ex superiori.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:1217379:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta dice 'tutte esplose'; il testo dice che le stelle particolarmente massicce mancano perché già esplose. L'estensione a 'giovani' è plausibile ma la formulazione è forzata. La query ha una premessa piuttosto vaga.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:090G0184:p10:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Sì, ha ancora diritto' è incoerente con la domanda 'perde le ferie?' (la risposta corretta è no, non le perde). La sostanza è corretta ma la forma è sbagliata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:30857:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:9157018:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il calcolo è banale (2009-100). Il passaggio non dice di per sé la data di fondazione, ma è deducibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che gli erbivori brucano le foglie con difficoltà e che dopo essiccazione le sostanze evaporano; la risposta 'sì, può avvelenarsi' è un'estrapolazione ragionevole ma il testo non parla di cavalli né di avvelenamento certo. Il testo dice 'in alcuni casi è morto'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:3248834:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:normattiva:076U1026:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:5675048:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice esplicitamente che l'iconografia corrisponde alle funzioni di residenza estiva e fattoria; poco ragionamento. La query parla di 'residenza bolognese' in modo vago e 'giustifica' è una lettura forzata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:273880:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  },
+  "B:wiki:2163901:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice solo che la rimozione del calcio richiede una pompa ATP-dipendente; l'inferenza che senza ATP la contrazione continui è plausibile ma non esplicita (senza ATP anche la miosina non lavora). Risposta ragionevole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:15:18.388497+00:00"
+  }
+ }
+}

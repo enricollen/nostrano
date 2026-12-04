@@ -1,0 +1,90 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T18:00:51.838940+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta omette che l’indice considerato è quello noto al 31 dicembre dell’anno precedente; il resto è corretto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 chiede autonomamente i criteri della procedura selettiva e non dipende dal turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 chiede autonomamente chi determina durata e limite del contributo, senza riferimenti che dipendano dal turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio attribuisce la formazione a EUFOR Althea, ma non specifica che sia l’Italia a occuparsene direttamente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio vieta la pubblicità televisiva del tabacco, anche in forme indirette idonee a promuoverlo, ma non afferma che il divieto sussista perché la pubblicità può essere indiretta.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La pena indicata è corretta, ma la risposta omette le condizioni previste dal comma, tra cui che il soggetto non sia cittadino né residente nello Stato estero e non faccia parte delle forze armate.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:51.838940+00:00"
+  }
+ }
+}

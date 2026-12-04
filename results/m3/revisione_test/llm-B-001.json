@@ -1,0 +1,225 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T16:06:47.308412+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice solo che il protagonista 'decide di avvelenarsi': che muoia non è scritto e la risposta 'Muore' va oltre il testo. La query non nomina il film ed è vaga. Meglio: 'Decide di avvelenarsi'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che le clausole non ritenute vessatorie dopo interpello non possono essere rivalutate dall'Autorità 'per gli effetti di cui al comma 2'. Il comma 2 (sanzioni) non è nel passaggio, quindi parlare di protezione da sanzioni amministrative è un'inferenza non verificabile. Resta ferma la responsabilità verso i consumatori.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma alla lettera che 'il suo meccanismo d'azione è indipendente dall'antitrombina III'. La domanda sì/no ne è una riformulazione diretta, con pochissimo ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice esplicitamente che non può qualificarsi come prima produzione perché girato prima della costituzione in società. La query è quasi una parafrasi, e 'la casa di produzione americana citata' è vaga.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio non dice che la traduzione latina abbia reso famoso l'Almagesto: afferma solo che fu il libro scientifico più noto nel Medioevo cristiano e che Platone Tiburtino lo tradusse dall'arabo. Il nesso causale è inventato. Inoltre la query non nomina il trattato, quindi non è identificabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query ('generazione avanzata', 'predecessori diretti') non identifica il gioco e la risposta è solo il titolo dell'articolo. Il confronto con Rubino/Zaffiro è esplicito nel testo. La spiegazione cita anche una critica di Thomas che non c'entra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "List nacque il 5 ottobre 1848 e la conversione iniziò nel 1862 senza data precisa, quindi aveva 13 o 14 anni: 14 non è certo. Il compito è una sottrazione, quindi il tipo dovrebbe essere 'calcolo'. Meglio: 'circa 13-14 anni'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda ipotetica riprende quasi alla lettera la frase del passaggio ('anche se ogni conclusione fosse stata confutata... non perderebbero la loro importanza'). Il soggetto 'sue' non è nominato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:06:47.308412+00:00"
+  }
+ }
+}

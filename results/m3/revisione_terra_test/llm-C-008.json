@@ -1,0 +1,245 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T18:12:35.719481+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "I 23.000 morti sono riferiti al bilancio della strage successiva, non alla sola battaglia. La riscrittura del turno 3 non identifica né Suvorov né la battaglia.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel 1605 fu concesso il beneficio, ma le cappelle furono costruite dal 1606. Le riscritture dei turni successivi non identificano il santuario e il turno 2 non precisa quale cupola intenda.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "La squadra americana non è stata menzionata nella conversazione; il passaggio non ne indica il comandante. La risposta non risponde alla domanda e confonde Stilwell con il nome dell'unità.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quell'episodio» non ha antecedenti: l'incidente con il giornalista compare solo nella riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il modello Gamesa G80-2MW e non sono autosufficienti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «questi numeri» non ha un antecedente relativo a dati statistici. Anche la domanda del turno 3 è formulata in modo poco comprensibile.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Al turno 2 la formula riguarda il 1990 e prevede esclusioni; non vale indistintamente dal 1990 in poi. Le riscritture ampliano inoltre il contesto dai terreni agricoli ai beni demaniali in generale.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La tutela del turno 2 riguarda i rapporti a tempo indeterminato in corso all'entrata in vigore del decreto. Il turno 3 restringe senza motivo la domanda al personale artistico e non identifica il decreto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 il documento irregolare da restituire non è stato introdotto; le riscritture dei turni 2 e 3 non identificano chiaramente la procedura delle targhe di prova.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 non è stato introdotto il personale della Presidenza né è chiaro dove dovrebbe restare. Nel turno 3 la riscrittura inverte la direzione del passaggio di personale.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la persona arrestata non è stata introdotta e la riscrittura attribuisce al giovane anche un processo, riferito invece al padre e al genero. Il censimento del 1921 non è indicato nel passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Pellicola recente» non specifica il 2018: la riscrittura del turno 2 introduce arbitrariamente quell'anno.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Le vaccinazioni escluse non sono definite obbligatorie e l'esclusione ha condizioni ed eccezioni. Il turno 3 omette che i prestatori devono essere stabiliti sul territorio nazionale e non appartenere al sistema di sicurezza sociale o al SSN.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la riscrittura non specifica che la valutazione riguarda i giocattoli. Al turno 3 manca la condizione che l'espositore sia stato inizialmente usato come imballaggio e l'impossibilità tecnica è descritta imprecisamente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il limite d'uso del turno 1 riguarda le richieste di autorità di Paesi terzi su cittadini italiani; la domanda lo generalizza. Il turno 2 parla erroneamente di una definizione unica di dati biometrici e il turno 3 omette che si tratta di persone condannate.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quell'evento» non ha antecedenti: il Super Bowl XXVI compare soltanto nella riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 dice soltanto «questa pianta» e non identifica il Ranunculus arvensis.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Lo scontro a cinque del turno 2 non è stato introdotto e il passaggio ne descrive due. La riscrittura sceglie arbitrariamente quello di febbraio e lo presenta come incontro per il titolo anziché per la candidatura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 l'accorpamento non è stato introdotto. Nel turno 3 si chiedono volumi, ma il passaggio riporta 28 milioni di esemplari complessivi, non necessariamente volumi.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:35.719481+00:00"
+  }
+ }
+}

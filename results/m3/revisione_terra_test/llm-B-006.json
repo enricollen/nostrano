@@ -1,0 +1,255 @@
+{
+ "batch": "llm-B-006",
+ "esportato": "2026-11-27T18:04:38.774463+00:00",
+ "valutazioni": {
+  "B:normattiva:098G0466:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il testo modifica sedi e formulazioni, ma non stabilisce un trasferimento generale di competenze ai consigli compartimentali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:011G0098:p12:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Occorre dimostrare la mancata interferenza con gli scopi di protezione sia della produzione sia delle normali attività di gestione; l'assenza di danni all'ecosistema non coincide necessariamente con tale condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:2163901:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "Il passaggio descrive direttamente la trasmissione al reticolo e la liberazione di calcio, ma non collega esplicitamente quest'ultima alla contrazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:4169823:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La risposta si ricava direttamente dal racconto; inoltre il Presidente decide di intervenire per mantenere aperto il parco, senza che sia esplicitata una garanzia di permanenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:003G0098:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta identifica gli anni indirettamente; sarebbe più aderente alla domanda indicare esplicitamente 2003 e 2005.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:8030083:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice già che Fuller parafrasò quasi letteralmente il diario di Norris: la fonte non richiede un'ulteriore deduzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:3207064:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il nesso fra vendita del canile, costruzione degli alloggi e ordine di riesumazione è già esplicitato nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:5459461:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta richiede una sottrazione; il tipo appropriato è calcolo, non implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:005G0232:p127:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'applicazione della regola è corretta, ma dalla norma citata non si deduce che l'acquisto resti valido: eliminare tale conclusione dalla spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:2004127:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il risultato è corretto, ma la spiegazione dovrebbe considerare anche i mesi: sottrarre i soli anni non produce un anno e dieci mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "L'indicazione 1975-1976 non determina una durata esatta di due anni; il passaggio non specifica neppure l'inizio della carriera televisiva.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:30857:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il rito greco è indicato come spiegazione della presenza dell'icona; il testo collega invece la festività al ritrovamento ritenuto miracoloso. Il legame con la presenza è peraltro esplicito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:15G00201:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La norma prescrive almeno tre assi a terra, non tre ruote; il numero minimo di ruote non è specificato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:005G0025:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il componente è indicato direttamente: un responsabile individuato dai servizi veterinari della regione o delle regioni interessate, non necessariamente il responsabile dei servizi stessi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:8082144:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La mancata menzione dell'inscatolatura non dimostra che tale pratica non sia utilizzata; il testo descrive soltanto pesce fresco e salato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:002G0254:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La fonte statale dell'assegnazione è esplicita; inoltre il testo non esclude che possano essere utilizzati anche fondi regionali propri.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:2918752:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il distacco dai temi sentimentali adolescenziali e la ricerca di tematiche più adulte sono già affermati nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:098G0451:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La comunicazione preventiva per i regolamenti ministeriali è indicata direttamente; la materia dei trasporti non aggiunge un ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:097G0247:p3"
+   ],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:wiki:9659874:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  },
+  "B:normattiva:048U0380:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:38.774463+00:00"
+  }
+ }
+}

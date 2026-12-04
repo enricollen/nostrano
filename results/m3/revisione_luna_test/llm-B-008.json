@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T17:55:47.051981+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è riportata quasi alla lettera nel passaggio: gli encoder relativi non rilevano la posizione istantanea. Non serve un vero ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il limite di quattro corsi riguarda l’assegno, non la frequenza: il testo consente di proseguire senza assegno e prevede corsi per sette anni. Non si può concludere che la frequenza massima sia 40 mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La regola richiede indicazioni motivate che comprovino il segreto industriale; la risposta omette quest’ultimo requisito e la possibilità che le indicazioni provengano anche da un altro titolare di interesse qualificato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta in generale, ma omette l’eccezione: se la certificazione negativa riguarda solo singole clausole, l’ipotesi può essere sottoscritta, lasciando inefficaci quelle clausole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dà solo l’anno del sinodo e la data del decesso: «circa un anno» è plausibile, ma l’intervallo non è determinabile con precisione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che la N richiede meno tempo di trasmissione del 9 e che per questo viene usata nei contest.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La disposizione da applicare è riportata esplicitamente: per determinare l’appartenenza a un gruppo sociale si tiene conto delle considerazioni di genere, compresa l’identità di genere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "L’influenza della gravità è dichiarata direttamente nel passaggio; inoltre, non è specificato che ogni violazione lieve e grave produca necessariamente una classificazione diversa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "La risposta inverte il rapporto: è Gulf Keystone Petroleum a fornire supporto di segreteria all’APPG. Il passaggio esplicita già il legame e le preoccupazioni per l’indipendenza dei parlamentari.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Per gli aspetti chiesti, posizione giuridica e trattamento economico, la conclusione è corretta; «non cambia nulla» è però più ampio di quanto garantisca il testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L’anno di iscrizione al PCI, 1970, è già indicato esplicitamente nel passaggio; non occorre ricavarlo con un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Per i nuovi moduli il testo attribuisce ai sistemi di gestione il deposito del contributo nel proprio trust. Il trust di un sistema collettivo riconosciuto è menzionato invece per specifiche garanzie relative a pannelli incentivati preesistenti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:47.051981+00:00"
+  }
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "batch": "llm-B-018",
+ "esportato": "2026-11-27T17:58:08.260479+00:00",
+ "valutazioni": {
+  "B:wiki:3088224:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La delibera precede il comitato, ma il passaggio non implica che la decisione politica non fosse definitiva o attuata: questa parte della spiegazione è aggiunta senza supporto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:099G0374:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:037U2358:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:098G0302:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il coefficiente 4 vale per il periodo indicato, ma l'articolo esclude i beni demaniali disciplinati negli articoli precedenti; senza sapere quale bene sia usato non si può generalizzare. Il negativo 1 riporta comunque il coefficiente 4 per una categoria specifica di canoni del 1982.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:098G0302:p1"
+   ],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:90425:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:8030083:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo segnala la discrepanza tra mappa e diario, ma non dice che essa abbia contribuito alla dichiarazione di inesistenza dell'isola; attribuirle un ruolo causale va oltre il passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:065U0028:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La norma estende i benefici ai «prelievi» stabiliti dagli organi CEE, non ai dazi. La risposta sarebbe sostenibile se la query parlasse di prelievi comunitari.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:5323977:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio riguarda equazioni differenziali di secondo ordine; la query dice «di secondo grado», espressione ambigua. Precisare «equazione differenziale del secondo ordine» renderebbe la voce corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:012G0124:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:008G0012:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo permette alle commissioni di richiedere informazioni agli ufficiali che hanno avuto alle dipendenze il valutando, ma non parla di una formale testimonianza. Meglio chiedere se possono essere interpellati per fornire informazioni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:1217379:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:090G0184:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta inizia con «Sì» alla domanda se l'agente perde le ferie, ma il contenuto dice il contrario. La risposta corretta è «No, conserva il diritto alle ferie».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:30857:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:9157018:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:3248834:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:normattiva:076U1026:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:5675048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:273880:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che la nullità non è una sanzione in senso proprio. La query ripropone questa informazione senza richiedere un ragionamento applicativo sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  },
+  "B:wiki:2163901:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il testo dice che la rimozione del calcio richiede ATP, ma non consente di concludere che la contrazione continuerebbe: afferma anche che l'ATP è necessario alla contrazione. Si può dedurre solo che la rimozione del calcio sarebbe compromessa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:58:08.260479+00:00"
+  }
+ }
+}

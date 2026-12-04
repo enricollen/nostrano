@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-013",
+ "esportato": "2026-11-27T17:57:05.925021+00:00",
+ "valutazioni": {
+  "B:normattiva:14G00174:p28:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:090G0016:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:5229608:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che Cinzia tratta Leonora come una vera madre, ma non stabilisce se siano o no consanguinee; la risposta è quindi troppo certa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:1617099:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La causa è dichiarata direttamente nel passaggio: non serve un vero passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:17G00212:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La decorrenza è riportata letteralmente nel passaggio; la query chiede una regola generale, non un'applicazione a un caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:7597731:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:095G0238:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:9293258:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:010G0108:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:493465:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio esplicita già il timore di nuove tassazioni; la query richiede una semplice ricerca, non un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:9305421:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio associa esplicitamente read e write al data plane; la query è una ricerca diretta, non un'applicazione a un caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:005G0085:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:17G00130:p17:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:5281304:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo dice che la cinta muraria è incompiuta, ma non specifica se quella torre fosse incompleta o avesse funzione difensiva; non consente di concludere che la torre non fu mai finita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:9820136:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il tema è dichiarato esplicitamente nel passaggio; non occorre dedurlo e la query non richiede un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:074U0393:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:1911106:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La regola sui soggetti coincidenti è formulata direttamente nel passaggio; la query non presenta un caso concreto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:001G0230:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:wiki:1580686:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:56.655536+00:00"
+  },
+  "B:normattiva:071U0687:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio attribuisce la spesa allo Stato solo per gli automezzi di servizio delle rappresentanze diplomatiche e degli uffici consolari indicati; la risposta generalizza senza esplicitare questa condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:05.925021+00:00"
+  }
+ }
+}

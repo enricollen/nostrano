@@ -1,0 +1,229 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T16:17:05.435333+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 parla di «quel secondo turno», ma il turno 1 riguarda il debito estero negli anni ottanta e nessun ballottaggio è stato nominato. La riscrittura introduce da sola le elezioni del 2010 e Ouattara, che la conversazione non contiene. Il salto di tema è innaturale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 1 la risposta attribuisce al CIPI il «sentito il parere della regione», ma nel passaggio è il Ministro a sentire la regione. Nel turno 2 «la commissione» non è mai comparsa nel turno 1 e «sul campo» non è nel testo, che parla di documenti e spese. Gli errori sono lievi e la voce resta utilizzabile.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «è morta» è ambiguo, perché potrebbe riferirsi a Kaiulani del turno 1. La riscrittura sceglie Liliʻuokalani con l'aggiunta goffa «vivendo come privata cittadina a Honolulu». Nel turno 2 «proposta di amnistia» è un po' forzato rispetto al testo. La risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 chiede «quella battaglia», ma il turno 1 riguarda il mercantile Charles L.D. e nessuna battaglia. La riscrittura inserisce da sola Kolombangara e il 13 luglio 1943, informazioni assenti dalla conversazione. Il riferimento non si risolve.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quegli impegni» non ha antecedente, perché il turno 1 riguarda le finalità e non gli impegni dell'art. 17, che compaiono solo nella riscrittura. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale",
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 «E a chi li consegno io?» ha «li» senza antecedente: il turno 1 tratta dei riferimenti alla lira, non di titoli da consegnare. La riscrittura aggiunge da sola esercizio dei diritti e dematerializzazione. Il passaggio P2 non ha legame con il turno 1, quindi la conversazione non è coerente.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 chiede cosa accade «subito dopo» la rivelazione, cioè la morte di Cyrano. La riscrittura chiede invece un evento «prima che Cyrano muoia», e attribuisce a Cyrano il rendersi conto di essere amato, che nel testo riguarda Rossana. La risposta (l'imboscata) è un evento precedente e non risponde alla domanda originale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 1 parla di «quella membrana» senza antecedente. Nel turno 2 la riscrittura chiede la differenza tra idrarto ed emartro, mentre la domanda chiede solo cosa succede con il sangue. Nel turno 3 «quel termine tecnico» si riferisce naturalmente a «emartro», ma la riscrittura lo associa a «sinoviale». La riscrittura non è fedele alla domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dall'imballaggio dei prodotti alla procedura di riconoscimento degli stabilimenti. «La documentazione completa» non ha antecedente e la riscrittura aggiunge regione, Ministero e riconoscimento. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "I turni 2 e 3 introducono argomenti nuovi (etichette, bolletta di legittimazione) senza vero legame con il contesto, e «il documento» non ha antecedente. Nel turno 3 la riscrittura restringe a «sanzione minima» mentre la domanda chiede «quanto si paga»; la risposta è comunque corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Nel turno 1 la risposta dice che Federico era «molto povero» e doveva pagare «debiti». Il testo parla solo di problemi pecuniari, entrate in calo e di prestigio imperiale, senza debiti. La risposta è semplificata ed esagerata. Gli altri turni sono corretti.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la risposta scrive «Le Volpi di paluzione» al posto di «Volpi di palude», un nome storpiato che non è nel testo. Il contenuto è corretto, la forma da sistemare.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 rivelano la risposta nella riscrittura («città svizzera», «ex membro dei Lacrimosa»). Nel turno 3 la riscrittura perde «Oslo» e parla genericamente di tour nel 2001. Il turno 3 è quasi autosufficiente e poco dipendente dal contesto. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 «quante ne furono requisite» segue una domanda sulle statue, ma la riscrittura passa alle campane, che il contesto non ha introdotto. La riscrittura inventa anche «tra il 1917 e il 1918»: il testo dice dal 29 marzo al 9 novembre 1917. La risposta «sette campane, ad eccezione di…» è formulata male.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 1 la risposta dice che il procuratore generale presiede la Conferenza nelle materie di sicurezza. Il passaggio dice invece che la presiede il presidente del tribunale, e che il procuratore generale può solo richiederne la convocazione e ne fa parte. Correzione: «Il presidente del tribunale».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:05.435333+00:00"
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "batch": "llm-B-002",
+ "esportato": "2026-11-27T18:03:05.010853+00:00",
+ "valutazioni": {
+  "B:wiki:729780:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:6501457:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:6501457:p0"
+   ],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:3971080:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La sovrapposizione delle date è indicata direttamente come causa del declino; non occorre un confronto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:5872390:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Il testo indica che gli umani drogati possono vedere e capire gli alimenti, non il contrario. Inoltre la condizione è riportata direttamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:18G00074:p13:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La norma riguarda il direttore dei lavori, non qualsiasi ingegnere, e limita l'eccezione alla responsabilità descritta. Il caso deve specificare il ruolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:22G00083:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "La disposizione riguarda l'estratto relativo a una persona condannata; non stabilisce il contenuto di qualsiasi certificato penale richiesto per un apolide.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:076U1026:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio equipara al parto l'interruzione spontanea o terapeutica, circostanza non precisata nella query, ma non elenca le tutele contrattuali richieste.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:6994387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il testo indica 82 membri e 44 candidati, ma non identifica questi ultimi come supplenti né come seggi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:7885412:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:097G0158:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'obbligo riguarda importi superiori a venti milioni di lire o equivalente; la query non specifica l'importo e la risposta è troppo generale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:1366617:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il 1944 è scritto nel passaggio e si ricava anche dai soli dati della query. Inoltre «sua esecuzione» è ambiguo: va specificato che si parla del leader.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:20G00001:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La norma limita l'equivalente sferico delle lenti, non dichiara direttamente non idoneo chiunque abbia una miopia di 7 diottrie. Va precisata la correzione necessaria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:2736577:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "L'educazione greco-latina è esplicita; la spiegazione esclude inoltre un'influenza araba senza che il testo lo affermi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:701053:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio confronta il numero degli uomini, senza distinguere i soldati dagli altri componenti delle forze. La query dovrebbe chiedere degli uomini complessivi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:001G0230:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il subentro riguarda specifici servizi di Trento e Bolzano indicati nell'accordo, non tutti i contratti ferroviari locali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:15799:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che la moltiplicazione per polloni produce piante con lo stesso patrimonio genetico; la query ne riformula i termini.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:wiki:296442:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il nesso tra la conferma dell'assoluzione e il possibile rientro è già esplicitato nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:097G0158:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "La query non specifica un trasferimento soggetto a dichiarazione. Inoltre il testo impone al dichiarante di portare l'esemplare al seguito, non di mostrarlo al confine.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:091G0423:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La disposizione riguarda prodotti a base di carne suina in zone escluse con decisione comunitaria. Autorizza quelli trattati, ma non vieta esplicitamente ogni spedizione di prodotti non trattati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  },
+  "B:normattiva:078U0641:p9:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "I contingenti devono essere determinati successivamente ai provvedimenti sulle funzioni, ma il testo parla di emanazione, non di pubblicazione degli atti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.010853+00:00"
+  }
+ }
+}

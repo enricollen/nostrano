@@ -1,0 +1,196 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T20:55:27.353697+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Risposta indica la revoca «definitivamente» dell'autorizzazione; il testo parla di revoca dopo reiterata inosservanza (preceduta dalla sospensione), non di una definizione definitiva esplicita. Risposta sostanziale corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura «Quale giovane cadetto si innamora della cugina del protagonista?» inverte la direzione (nel testo Rossana, la cugina, è innamorata di Cristiano). La risposta corretta dice comunque «di cui si è innamorata a prima vista». Correggere la riscrittura rovesciando l'amore o riscrivendola come «Di chi è innamorata la cugina del protagonista?». Turno 1 e 3 OK.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2 «E quando si può fare diversamente?» è ambiguo nel contesto (domanda sui mezzi per il sollevamento, con riferimento passaggio 2, mentre i turni precedenti riguardano circolazione): il referente implicito di «diversamente» non è chiaro. Riscrittura risolve correttamente.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: «sezioni distaccate in altre città» implica che anche Catania abbia una sezione distaccata, mentre il testo elenca sezioni distaccate solo per Modena (Genova), Conegliano Veneto (Milano), Perugia (Cagliari) e Salerno (Bari); Catania ne ha autonoma. Turno 3: «vecchio laboratorio» è un'inferenza (il testo parla di risorse strumentali del laboratorio di Roma secondo l'organizzazione generale 1986). Risposte sostanzialmente corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turni 2 e 3 usano «lui»/«lui appena prende il comando» senza che né la CSS né il coordinatore delle ricerche in superficie siano mai nominati nella conversazione: il referente è illegittimo rispetto ai passi precedenti (l'OSC, che però non è ciò di cui parla la risposta). Riscritture e risposte perfette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:55:27.353697+00:00"
+  }
+ }
+}

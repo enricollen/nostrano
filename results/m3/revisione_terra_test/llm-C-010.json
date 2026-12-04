@@ -1,0 +1,246 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T18:14:22.111784+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale",
+    "inventato"
+   ],
+   "nota": "Il turno 2 passa senza preavviso dalla casa di riposo agli immobili dell'ENS. Nel turno 3 la riscrittura restringe il costo al personale e la risposta definisce statale un contributo di cui il passo non precisa l'origine.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la Corte dei conti e la certificazione non sono state introdotte. Nel turno 3 manca l'eccezione per la certificazione negativa limitata a singole clausole.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il documento non è stato introdotto e falsificarlo non equivale a sostituire un passaporto violando le prescrizioni. La sanzione citata riguarda il secondo caso, non necessariamente il primo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La riscrittura del turno 2 non nomina Cleveland e restringe la domanda a un solo stilista. Nel turno 3 la sfilata non è mai stata menzionata, quindi non è identificabile come Battle of Versailles.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 confonde unico erede e unico superstite; inoltre non è stabilito che la riduzione prevista dall'articolo 2 riguardi lo stesso assegno del turno 1. La riscrittura omette fratelli e sorelle.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nei turni 2 e 3 «l'apparecchio» non identifica autonomamente quello galleggiante gonfiabile. La definizione del turno 1 omette anche la conservazione di forma e caratteristiche e altre esclusioni.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il decreto o la Valle d'Aosta. Il turno 3 è ambiguo: i singoli corsi si articolano in dieci mesi, mentre la disposizione prevede corsi per sette anni.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La superficie interna del buco nero non è stata introdotta prima del turno 2; la riscrittura la identifica arbitrariamente. La risposta finale è inoltre sgrammaticata.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 non è stato introdotto il mercato della benzina; nel turno 3 non sono state introdotte regole di notifica. Le riscritture attribuiscono arbitrariamente questi temi alle domande.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 «subito dopo» segue la domanda sul matrimonio, non sulla laurea. La riscrittura introduce la laurea e sembra datarla al 1938, mentre il passo data al 1938 l'inizio del lavoro.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 1 restringe arbitrariamente la domanda all'articolo 9. Nei turni 2 e 3 le riscritture richiamano un decreto senza identificarlo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 cambia argomento senza un effettivo riferimento al contesto; la riscrittura non identifica il personale interessato. La risposta omette che si tratta del patrono del comune sede di servizio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «questo comune siciliano» non è autosufficiente: la riscrittura deve nominare Cesarò.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «l'edificio» non identifica autonomamente la Piccola Santa Sofia. Nel turno 3 «'62» non ha un secolo ricavabile dalla conversazione e la riscrittura aggiunge arbitrariamente anche la demolizione del 1940.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dalla proroga relativa alle cessioni alla rateizzazione dei contributi, mai introdotta: il nuovo oggetto non è ricavabile dalla domanda in contesto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la chiesa non è stata introdotta e «lì dentro» non la identifica. La riscrittura aggiunge anche il nome dell'artista, non richiesto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 non sono stati menzionati né D'Onofrio né il suo collasso; inoltre Noth si alterna alla sua squadra e Goldblum sostituisce Noth. Nel turno 3 «chiamata così» non ha antecedente e la causa della definizione celebrativa non è esplicitata nel passo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 usa «la protagonista» senza identificare Pippi o il film, quindi non è autosufficiente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce senza contesto le modifiche alla segnaletica; la riscrittura le restringe all'articolo 83, ma la sostituzione citata nella risposta riguarda l'articolo 84. Il turno 3 non identifica l'indennizzo nella riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:22.111784+00:00"
+  }
+ }
+}

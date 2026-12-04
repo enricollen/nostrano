@@ -1,0 +1,200 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T20:58:41.594097+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la risposta dà la misura base (10%) ma non la misura minima reale (non inferiore alla media mensile dell'imposta); la riscrittura lascia intendere una misura minima che non coincide con la risposta. Turni 1 e 3 corretti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta elenca solo parzialmente le materie di disciplina generale (omette gestione risorse ittiche, biotecnologie, specie cacciabili, grandi reti irrigue, ecc.). Turni 1 e 2 corretti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la rettifica può essere richiesta e la rettifica non accolta si può far ordinare depositando la pubblicazione presso il tribunale; la risposta semplifica ('rettifica immediata' e 'obbligarla') ma non inventa fatti. Turno 2 accettabile nonostante l'omissione di chiarire la fase del procedimento.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la risposta elenca nullipare e chi ha partorito con taglio cesareo, ma omette le categorie di P1 (donne predisposte a infezioni genitali e con abbondanti perdite mestruali) e non è del tutto corretta come 'sconsigliata' per il taglio cesareo (il testo dice solo che la cervice non si è aperta e che è consigliato chi ha partorito per via vaginale). La risposta non inventa fatti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta cita 'Yu-Gi-Oh!', che non compare nel passaggio; il testo dice 'In Yu degli spettri' (dove compare Piccolo Enma/Koenma). Le altre due voci sono corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: il riferimento dichiarato è P2, ma la risposta (Skellefteå) proviene da P1; P2 menziona solo il 1992 e la vittoria della Coppa delle Coppe senza la sede della finale. Risposta di contenuto corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta semplifica (allontanamento verso lo Stato membro) ma omette che, in presenza dei presupposti di espulsione (art. 13 comma 1 o art. 3 comma 1 DL n. 144), l'allontanamento può essere diretto fuori dall'Unione europea. Non inventa fatti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:58:41.594097+00:00"
+  }
+ }
+}

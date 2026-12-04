@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T16:14:20.818782+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dice alla lettera che gli encoder relativi non danno la posizione istantanea, quindi è una ricerca e non un confronto. La spiegazione presenta in modo impreciso l'encoder assoluto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il comma 7 dice che l'assegno è corrisposto per un massimo di quattro corsi, non che i corsi durano al massimo 4 anni. Il comma 5 prevede corsi per sette anni. Il calcolo 4x10 e la risposta 'quaranta mesi' non sono supportati dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il testo dice che il dipinto 'divenne di proprietà del Salaì alla morte di Leonardo', e nel 1517 Leonardo lo mostrava ancora. Quindi alla morte era ancora suo e passò al Salaì solo allora. La risposta 'No, era già di proprietà del Salaì' è sbagliata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dà solo l'anno 1762 per l'ultimo sinodo e dice 'dopo poco'. 'Circa un anno' è un'approssimazione, perché l'intervallo reale va da pochi mesi a quasi due anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dichiara esplicitamente che 'N' richiede meno tempo di '9', quindi la risposta si trova quasi alla lettera. Il passo inferenziale è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta è letta quasi alla lettera dalla lettera d) ('si tiene debito conto... compresa l'identità di genere'). Non c'è un vero caso concreto da applicare.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice già che la classificazione del rischio si basa sulla gravità delle infrazioni. La risposta è una lettura diretta, con un'inferenza minima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Le preoccupazioni sul conflitto di interessi sono dette esplicitamente nel passaggio. L'inferenza richiesta è minima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "Il testo garantisce il rispetto della posizione giuridica e del trattamento economico. 'Non cambia nulla per loro' è esagerato, perché cambia l'ente datore di lavoro. La risposta è quasi una citazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il passaggio dice esplicitamente 'Si iscrive al PCI nel 1970', quindi il calcolo 2007-37 non serve. Inoltre nel 2007 Longhi era deputato (eletto nel 2006), non senatore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Nel comma 2 sono i sistemi di gestione che determinano il contributo e lo depositano nel proprio trust, non il produttore direttamente. L'espressione 'trust del sistema collettivo riconosciuto' deriva dal comma 1, che riguarda gli impianti già incentivati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.818782+00:00"
+  }
+ }
+}

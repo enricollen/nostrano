@@ -1,0 +1,234 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T16:14:30.154548+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio non dice che i protagonisti partano dal 2018: il 2018 è solo l'anno dei flashback (apertura del Mandalay). La somma 2018+22=2040 è un'ipotesi della query e coincide con la risposta solo perché la domanda la impone; la spiegazione presenta il 2018 come anno di partenza dei viaggiatori, ma il testo non lo afferma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio non dà l'anno in cui Colangeli iniziò a lavorare a 17 anni: dice solo che a 17 anni entrò in contatto col cinema, poi passò alla EIA e nel 1936 lavorò per il LUCE. Sottrarre 17 dal 1936 è un'inferenza infondata, perché il 1936 non coincide con i 17 anni. Anche la query ('iniziò a lavorare nel 1936') travisa il testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che i criteri si applicano ai procedimenti espletati in via esclusiva dall'INPS, quindi la conclusione è plausibile. Tuttavia 'la procedura spetta in via esclusiva all'INPS' è una formulazione un po' forzata e l'inferenza sulla presentazione all'ASL non è esplicitata dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è quasi letterale ('si utilizzavano ulteriori gonne per dare volume'). Inoltre la query parla di 'fianchi rigidi' mentre il testo dice 'paniers'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il comma 5 esclude la restituzione se non c'è dolo o colpa e il premio resta per le sole unità accertate. 'Perde le unità eccedenti' è plausibile, ma nei casi di decadenza (comma 6) non si paga, e la risposta non distingue le fasce di eccedenza; inoltre il testo non dice che nel caso 'senza dolo' il premio negli anni passati resti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Incidente il 31 dicembre 1984 e dimissione dopo meno di quattro settimane: il ricovero finì quindi a fine gennaio 1985. La deduzione è corretta come anno (1985), ma la spiegazione parla di 'sommare questo periodo all'anno dell'incidente', formula impropria, ed è un calcolo banale. Il passaggio permette di rispondere, ma la voce è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice 'pittore seicentesco' Juan van der Hamen e dipinto del 1786-87: l'inferenza che sia vissuto prima è ovvia. La spiegazione ('Goya ha potuto conoscere') è debole, ma la risposta è corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La diffusione è ammessa solo in forma anonima e per finalità statistiche, di studio, informazione e ricerca. La query 'mantenendo l'identità degli interessati' porta a 'no', corretto; la risposta omette però le finalità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La II Squadra era di 7+2+1 = 10 unità in legno, ma la query chiede la 'flotta che bombardò i forti', che include anche la flottiglia di cannoniere di Sandri (tre unità, più avviso, trasporto, nave ospedale). Il totale di 10 si riferisce alla sola II Squadra.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 25 febbraio 2004 a inizio novembre 2012 sono circa 8 anni e 8 mesi, non 'otto anni e nove mesi' come nella risposta; la spiegazione parla di sottrazione degli anni, mentre la risposta è più precisa. Dettaglio impreciso ma la voce resta usabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi letteralmente che iniziò a lavorare come istitutrice dopo la morte dei genitori nel 1822: la risposta è una parafrasi con poco ragionamento. Il 'cambiamento' di anno è inferito: l'inizio del lavoro non è datato al 1822.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:26.904288+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La query è vaga (\"l'ex ministro britannico\" senza nome) e la risposta \"ha evitato di chiedere scuse\" ripete quasi alla lettera la frase finale del passaggio (\"non ha chiesto scuse\"), quindi è una semplice ricerca. La spiegazione travisa il testo: il passaggio dice solo che la risposta non ha parlato delle violazioni né chiesto scuse, non che ci sia stato \"rifiuto\" o \"silenzio\". Inoltre non si parla di \"accuse\" a cui ha risposto pubblicamente. Tipo \"implicazione\" non plausibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:30.154548+00:00"
+  }
+ }
+}

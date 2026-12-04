@@ -1,0 +1,233 @@
+{
+ "batch": "llm-B-014",
+ "esportato": "2026-11-27T17:57:18.004070+00:00",
+ "valutazioni": {
+  "B:wiki:3471387:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo attribuisce al re la convinzione di essere stato in pericolo, non esplicitamente la convinzione che Persano fosse colpevole. Meglio dire che l'assoluzione non placò il rancore del sovrano.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:005G0218:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La definizione dice direttamente che la funzione è svolta in via esclusiva dalle autorità competenti: la risposta è una semplice ricerca, non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:1163749:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:4449387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma già che l'Ordine cessò «a nemmeno un anno» dall'istituzione; la risposta non richiede un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:048U0334:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio indica esplicitamente che l'importo è elevato a venti volte quello attualmente spettante: non serve un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:1732038:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il testo dice che Cyrano è ferito gravemente e poi muore, ma non stabilisce che la ferita sia la causa della morte. La spiegazione deduce una causalità non attestata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:16G00119:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta, ma la spiegazione aggiunge che tessera sindacale o contratto non sarebbero sufficienti: il passaggio non menziona questi documenti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:004G0007:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che durante la sospensione del collegamento l'impresa non espone l'insegna; la risposta è una semplice ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:2548882:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:7757324:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:24G00060:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta ripete direttamente la regola del passaggio, secondo cui una modifica o abrogazione deve essere riportata in modo esplicito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:004G0066:p82:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:1800446:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio associa la lettera T ai dispositivi per alte potenze, non a quelli per correnti elevate in quanto tali. Dal testo non si può dedurre il codice per il caso descritto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:052U0438:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La somministrazione di 6 miliardi è riportata direttamente nel passaggio; inoltre, non è specificato che si tratti di risorse «extra» rispetto a quelle già disponibili.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:8443465:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:011G0097:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:9804824:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:wiki:2684001:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio collega esplicitamente la malattia alle riprese prevalentemente in studio e non a Dublino; la risposta riprende un fatto dichiarato direttamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:093G0591:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  },
+  "B:normattiva:092G0136:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La regola richiede che siano trascorsi 60 giorni, non genericamente due mesi. Per essere sicura, la risposta dovrebbe condizionare il via libera all'effettivo decorso dei 60 giorni senza osservazioni motivate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:18.004070+00:00"
+  }
+ }
+}

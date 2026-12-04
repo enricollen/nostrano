@@ -1,0 +1,199 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T20:57:23.590095+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 3: il passaggio P1 non dice chi ha guidato la 'Merrill's Marauders' (cita Stilwell solo come chi ha richiesto il dispiegamento); la riscrittura chiede un nome non presente nel testo e la risposta confonde il ruolo di Stilwell (richiedente) con quello di comandante dell'unità.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura 'porta alla licenziamento automatico' è grammaticalmente scorretta ('al licenziamento'); contenuto corretto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: forma 'al ufficio provinciale' ('all'ufficio'); contenuto corretto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura 'quando il personale transita dall'Amministrazione civile dell'interno' inverte la direzione indicata nel testo (il personale transita DAI ruoli della Presidenza TOLL'Amministrazione civile); la risposta è comunque corretta per le dotazioni di destinazione.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 1: la riscrittura introduce 'censimento del 1921' (il testo dice solo 'Nel 1921'); turno 2: la riscrittura aggiunge 'e processato' a proposito del giovane turco (il testo attribuisce il processo a padre e genero, il giovane solo l'arresto).",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: la risposta dice 'vaccinazioni pubbliche obbligatorie' mentre il testo cita 'i programmi pubblici di vaccinazione contro le malattie contagiose' (non 'obbligatorie'); resta sostanzialmente corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:57:23.590095+00:00"
+  }
+ }
+}

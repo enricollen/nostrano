@@ -1,0 +1,240 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T17:39:02.845411+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è letterale: il passaggio dice che gli encoder relativi non danno la posizione istantanea. Il ragionamento è minimo. La spiegazione attribuisce all'encoder assoluto il conteggio dei segnali, che nel testo serve a ricavare la posizione dopo una ricerca di riferimento iniziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "40 mesi è un calcolo plausibile, ma presuppone corsi consecutivi di 10 mesi ciascuno. Il testo dice che ogni corso annuale si svolge in dieci mesi e che i corsi si svolgono nell'arco di sette anni (comma 5), quindi la durata complessiva dipende da una distribuzione non esplicitata. Precisare che sono 40 mesi di lezione, non la durata del programma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice esplicitamente che il dipinto divenne di proprietà del Salaì alla morte di Leonardo. La deduzione che fosse ancora suo è quasi letterale. Il riferimento all'ottobre 1517 è corretto ma non necessario.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera l'art. 4, comma 2: indicazioni motivate del beneficiario che comprovino il segreto. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'No' è corretta nel caso generale (comma 9), ma è troppo ampia. Se la certificazione negativa riguarda solo singole clausole, l'ipotesi può essere sottoscritta definitivamente, con inefficacia delle sole clausole non certificate. Va aggiunta questa eccezione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dà solo l'anno del sinodo (1762), non la data. L'intervallo fino alla morte del 14 luglio 1763 può andare da pochi mesi a quasi due anni, quindi 'circa un anno' non è deducibile dal testo. La domanda va riformulata o tolta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dà già la ragione in forma esplicita: il carattere 'N' richiede meno tempo di trasmissione del '9' in Morse. Rispondere 'più rapido da trasmettere' è una lettura quasi letterale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta e quasi letterale: il testo dice che si tiene debito conto delle considerazioni di genere, compresa l'identità di genere. La spiegazione però generalizza a 'discriminazione': la norma riguarda la determinazione dello status di rifugiato (d.lgs. 251/2007, art. 8, come modificato), non la discriminazione in generale. La query non specifica questo contesto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che il padre si trasferì nel bresciano verso il 1715, 'quando aveva soltanto 10 anni'. La risposta è quasi letterale; 'fino al compimento dei dieci anni' è un'approssimazione di 'circa dieci anni'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è letterale: il testo dice che la classificazione si basa sul numero e sulla gravità delle infrazioni. Il passo di ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta inverte il rapporto. Non è la petrolifera a essere appoggiata dall'APPG: è l'APPG sul Kurdistan a ricevere supporto di segreteria da Gulf Keystone Petroleum, di cui Zahawi era Chief Strategy Officer. Correzione: 'i legami di Zahawi, ex Chief Strategy Officer di Gulf Keystone Petroleum, con l'APPG di cui è vicepresidente, che riceve supporto dalla stessa società'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "'Non cambia nulla' è troppo assoluto. Il testo garantisce il rispetto della posizione giuridica e del trattamento economico in godimento, ma il personale passa dalla regione alle province, quindi cambia il datore di lavoro. Inoltre la norma riguarda solo le province autonome di Trento e Bolzano, che la query non specifica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta (art. 38, comma 2: nessun onere aggiuntivo oltre alle commissioni previste per gli strumenti già dematerializzati), ma è una lettura quasi letterale del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il periodo conta per l'anzianità ma esclude ferie e tredicesima. La query parla genericamente di 'documenti medici', mentre il testo riguarda la certificazione di gravidanza per la tutela delle lavoratrici madri, contesto omesso. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente che Longhi si iscrive al PCI nel 1970. La spiegazione (2007 − 37) è una verifica coerente, ma il risultato è letterale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Per i moduli nuovi (comma 2) è il sistema di gestione di cui agli artt. 9 e 10 a determinare il contributo e a depositarlo nel proprio trust, non il produttore. La formula 'sistema collettivo riconosciuto' appartiene al comma 1, che riguarda gli impianti incentivati preesistenti. Correzione: 'il produttore deve far coprire il contributo dal proprio sistema di gestione, che lo deposita nel trust di quel sistema'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il confronto è corretto: 150.000 euro (comma 4) contro 100.000 euro (comma 6). Però la query dice 'operare senza autorizzazione', mentre la risposta sceglie la licenza individuale senza chiarirlo. L'autorizzazione generale ha un massimo di 100.000 euro (comma 7), quindi il confronto cambierebbe. Va specificato il tipo di titolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:39:02.845411+00:00"
+  }
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "batch": "llm-A-035",
+ "esportato": "2026-11-27T16:12:26.378232+00:00",
+ "valutazioni": {
+  "A:normattiva:007G0217:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:099G0343:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2918752:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice che il titolo fu riportato erroneamente come Love You Too e la traccia era la terza, ma non dà il motivo del cambiamento; la query presuppone un cambio deliberato e chiede un perché che il testo non spiega (solo 'erroneamente').",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:676816:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:482223:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2918752:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio riguarda il testo e il significato della canzone, quindi è pertinente. Le parole chiave sono però piuttosto generiche e ci sono altri passaggi della stessa voce sul brano (es. composizione) che potrebbero rispondere.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:6917424:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:1707542:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio indica solo la responsabilità di proteggere la frontiera francese; la query chiede 'responsabilità specifiche' al plurale, ma la risposta è comunque presente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:7597731:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:15G00002:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:7896495:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:25G00008:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:1696420:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:088G0076:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2651378:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "generica",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio elenca vari compagni di coppia (Keisse, Van Mechelen, Aeschbach, De Neef, van Bon, Hester) senza distinguerne uno; la query chiede 'un ciclista belga' al singolare, quindi non ha una risposta unica.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:476598:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:093G0157:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:1041896:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:8755177:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:8082144:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Query generica, ma il passaggio sulla storia dell'insediamento di Coche è pertinente; il riferimento al Venezuela e all'isola è molto ampio.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:093G0329:p7:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:099G0343:p7:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:4153293:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:086U0008:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:096G0619:p57:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il passaggio contiene la modifica dell'art. 84 comma 7 ('obbligo' sostituito con 'prescrizione'), ma la query è un insieme di riferimenti normativi poco naturali; accettabile come ricerca per parole chiave.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:011G0097:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:090G0184:p6:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio è pertinente (indennità di missione per livelli), ma 'indennità missione polizia stato livelli retributivi' è piuttosto generica e il testo parla di 'livelli' senza definirli come retributivi.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:9232141:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2704510:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:076U0249:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:3857547:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:755488:p1:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio indica che morì nel 1917 a Washington Place, ma la query non nomina Liliʻuokalani e si limita a 'regina Hawaii'; la parte sulla morte è marginale nel passaggio.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:24G00060:p29:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:133332:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:001G0157:p21:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio è pertinente (minori in affidamento preadottivo equiparati ai figli per l'assegno), ma le parole chiave sono ampie e potrebbero corrispondere ad altri articoli dello stesso decreto.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2453048:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:4909001:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:098G0261:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:005G0232:p130:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio (art. 121 Codice del consumo) risponde, ma le parole chiave sono molto generiche e valgono per molte norme sulla responsabilità solidale (es. codice civile).",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:24G00060:p14:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:007G0217:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:5740413:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:1746556:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:2548882:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:9086147:p0:1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Query troppo generica: 'distribuzione home video USA film 1968' non identifica il film e molti passaggi potrebbero rispondere; manca il titolo (A Midsummer Night's Dream).",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:9452778:p5:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Il passaggio è pertinente (Zahawi licenziato il 29 gennaio 2023), ma la query non identifica la persona; altri ministri britannici licenziati nello stesso periodo potrebbero corrispondere.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:083U0230:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:wiki:72112:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:18G00074:p13:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  },
+  "A:normattiva:076U0249:p5:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:12:26.378232+00:00"
+  }
+ }
+}

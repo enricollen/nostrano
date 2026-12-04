@@ -1,0 +1,235 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T17:56:54.328147+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la martellata è richiesta per le fustaie, ma non stabilisce che non sia richiesta negli altri boschi; la conclusione non è supportata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Le opere consentono lo scomputo totale o parziale: se lo scomputo è solo parziale, resta da pagare la quota residua. Non è quindi sempre vero che non si paghi nulla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La decadenza è esclusa solo se la fondazione riconosce la fondatezza degli addebiti e rimuove la violazione o i suoi effetti entro 60 giorni (o il termine maggiore concesso). La query omette questa condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che gli emolumenti esenti sono considerati nel calcolo delle imposte sugli altri redditi, ma non quantifica l'aumento né specifica che cambi l'aliquota.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi letteralmente il livello indicato nel passaggio; non richiede un effettivo passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio riferisce il tentativo di sposare la figliastra, ma la spiegazione lo definisce «forzato», dettaglio non attestato dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che Rûdaw ha sede a Erbil, ma non specifica che si tratti della sede legale; la conclusione sulla sede legale europea non è dimostrabile dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'inizio è collocato tra il 1592 e il 1593 e il termine nel 1597: la durata stimabile è circa quattro o cinque anni, non necessariamente cinque.",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:9259954:p1"
+   ],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "La durata stimabile è circa 58–67 anni; «almeno diversi decenni» è troppo vago per rispondere a quanto tempo intercorse, e il ragionamento è un calcolo, non un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il 1666 è un termine entro cui l'opera era già nella collezione, non necessariamente l'anno esatto d'ingresso; dal testo si ricava un intervallo di almeno circa 17 anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il termine di dieci anni vale per le imprese riconosciute disastrate o gravemente danneggiate entro il 30 giugno 1979; la query non include questo requisito temporale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:54.328147+00:00"
+  }
+ }
+}

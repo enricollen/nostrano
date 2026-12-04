@@ -1,0 +1,229 @@
+{
+ "batch": "llm-B-018",
+ "esportato": "2026-11-27T19:09:02.793564+00:00",
+ "valutazioni": {
+  "B:wiki:3088224:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La cronologia supporta la risposta, ma la spiegazione aggiunge senza base che la decisione non fosse ancora definitiva o attuata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:099G0374:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:037U2358:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:098G0302:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:90425:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è già formulata direttamente nel passaggio: Seewis apparteneva a Unterlandquart. Non occorre un effettivo passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:8030083:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La discrepanza è semplicemente riportata nel testo. Il nesso causale fra tale discrepanza e la successiva classificazione come isola inesistente non è stabilito nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:065U0028:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il passaggio riguarda prelievi CEE, non indistintamente tutti i dazi, e mantiene restrizioni su quantitativi e territori. La risposta inverte inoltre un'affermazione esplicita del testo in una semplice riformulazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:5323977:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il metodo riguarda equazioni differenziali di secondo ordine, non genericamente equazioni di secondo grado algebriche. La query va precisata con «equazione differenziale di ordine due».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:012G0124:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:008G0012:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo prevede richieste di informazioni dagli ufficiali che hanno avuto il valutato alle dipendenze, non una testimonianza formale sulle sue capacità. Sarebbe preferibile «fornire informazioni».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:1217379:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:090G0184:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda chiede se perda le ferie, quindi la risposta è «No, non le perde e mantiene il diritto al congedo». L'«Sì» iniziale contraddice il resto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:30857:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:9157018:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:3248834:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'età di 21 anni nel 1949 non consente, senza una data più precisa, di distinguere in modo univoco fra il 1927 e il 1928 come anno di nascita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:normattiva:076U1026:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma letteralmente che la regolarizzazione è necessaria quando manca la data presunta del parto; la voce non richiede ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:5675048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:273880:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo esplicita già che nullità e annullabilità non sono sanzioni in senso proprio. La query si limita a riformulare questo fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  },
+  "B:wiki:2163901:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:09:02.793564+00:00"
+  }
+ }
+}

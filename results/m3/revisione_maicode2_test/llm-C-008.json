@@ -1,0 +1,226 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T19:13:45.704168+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio attribuisce il messaggio a Suvorov in forma dubitativa («si dice che»), mentre la risposta lo presenta come certo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Le pareti in alto» è ambiguo; la riscrittura introduce più precisamente la cupola del tempietto, non esplicitata dalla domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Nella conversazione non viene menzionata una squadra americana. Inoltre Stilwell richiese il dispiegamento, ma non risulta che guidasse o fosse denominato «Merrill's Marauders».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Quell'episodio» non ha alcun antecedente: l'incidente con il giornalista compare soltanto nella riscrittura, rendendo il secondo turno incomprensibile nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno precedente non compaiono numeri o dati statistici: «questi numeri» e il loro destinatario europeo vengono introdotti solo dalla riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 contiene l'errore grammaticale «alla licenziamento»; va corretto in «al licenziamento».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«L'elenco finale» non è stato introdotto nella conversazione. Sono inoltre estranei i conteggi di parole fra parentesi nelle risposte.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 inverte il transito: nel passaggio il personale transita nella dotazione dell'Amministrazione civile dell'interno, non dall'Amministrazione civile.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "«Lo» non ha un antecedente nel primo turno. Il giovane turco fu arrestato dopo l'aggressione e la confessione, non perché il giovane greco rifiutò il risarcimento.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Le vaccinazioni escluse non sono dette obbligatorie e l'eccezione del capo IV è omessa. Il turno 2 è indipendente dal precedente; inoltre la riscrittura restringe impropriamente i prestatori a «medici privati».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Le definizioni biometriche e la cittadinanza ignota o apolide non sono collegate ai limiti discussi nel turno precedente; il dialogo introduce argomenti nuovi con riferimenti privi di antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il primo turno non cita alcun evento sportivo: «quell'evento» è quindi privo di antecedente e solo la riscrittura introduce il Super Bowl XXVI.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Lo scontro a cinque non è stato menzionato nel primo turno, perciò «quello scontro» non è comprensibile; la riscrittura introduce arbitrariamente data e contesto del match.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:13:45.704168+00:00"
+  }
+ }
+}

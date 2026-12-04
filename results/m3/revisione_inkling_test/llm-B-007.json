@@ -1,0 +1,219 @@
+{
+ "batch": "llm-B-007",
+ "esportato": "2026-11-27T20:19:16.489106+00:00",
+ "valutazioni": {
+  "B:wiki:542092:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio attesta solo che Joe Preston è l'unico strumentista che ha registrato il disco e che gli altri due nomi in copertina sono di fantasia (e che Buzz Osborne era insoddisfatto); non dice nulla esplicitamente sulla composizione dei brani, quindi la parte 'composto' della risposta non è interamente supportata dal testo. La risposta su suonatori è corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:2192995:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta è scritta letteralmente nel passaggio ('Il progetto è ospitato presso il Digital Library Research Lab del Virginia Tech'); la query è una semplice ricerca di un fatto e non richiede ragionamento, per cui la tipologia implicazione non è giustificata. La spiegazione aggiunge poi una precisazione non collegata e non verificabile (licenze GFDL vs software/infrastruttura).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:15G00002:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:1041896:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta e la comparazione sono scritte letteralmente nel passaggio ('grafica vettoriale... appariva piuttosto vuota e incolore' vs 'assonometria... consumando poca potenza di calcolo e ottenendo molto più dettaglio'); la query non richiede alcun ragionamento vero. La tipologia confronto è coerente con l'oggetto, ma il ragionamento è assente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:090G0184:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:26G00192:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:088G0228:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo stabilisce pressoché letteralmente che il segreto industriale non può essere opposto per evitare od ostacolare le attività di verifica; la sintesi 'ispezione ambientale' (ANPA) è un adattamento plausibile, ma il passaggio è comunque quasi di mera ricerca. Risposta corretta e ragionamento minimo ma legittimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è scritta letteralmente nel passaggio ('Vi è portanza verso l'alto solo se il tempo di percorrenza sul dorso è inferiore a quello sul ventre'); la teoria errata dello stesso tempo di percorrenza viene smentita esplicitamente. Non c'è nessun ragionamento vero.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:1837713:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:048U0466:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:3643999:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:6917424:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:1979331:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:099G0479:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:3224730:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:011G0098:p16:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo applica il valore standard solo se (a) l'allegato V-bis fissa un valore standard per il risparmio delle emissioni e (b) il valore calcolato è uguale o inferiore a zero; risposta e spiegazione omettono la condizione (a) e dicono che lo standard si usa semplicemente quando il calcolo è <= 0. La risposta in sé è corretta ma incompleta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:048U0530:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:048U0018:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:wiki:9284525:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  },
+  "B:normattiva:007G0217:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:19:16.489106+00:00"
+  }
+ }
+}

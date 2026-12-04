@@ -1,0 +1,196 @@
+{
+ "batch": "llm-C-005",
+ "esportato": "2026-11-27T20:52:28.775957+00:00",
+ "valutazioni": {
+  "C:wiki:3890089:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:9293258:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:26G00192:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:2918752:4-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:20G00056:0-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:093G0329:6-7": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 chiede «per quanto tempo» la licenza può essere rinnovata, mentre la domanda originale e la risposta riguardano il numero massimo di rinnovi («per non più di cinque volte»); correggere in «per quante volte».",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:6501457:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:9157018:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:1442357:4-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 («E chi ha ideato quel monumento commemorativo?») introduce il memoriale senza che nulla del suo antecedente sia stato menzionato nei turni precedenti; corretto la riscrittura (autosufficiente), ma il rimando contestuale è debole.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:091G0036:3-12": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:7993204:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 («E cosa misero sopra la porta in quegli anni?») usa «quegli anni» senza un antecedente nell'antecedente conversazione (il turno 1 riguarda il 1183); meglio riscrivere la domanda come nella riscrittura («tra il 1863 e il 1865»). La risposta resta corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:088G0076:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta del turno 3 omette l'eccezione «salvo per il prodotto di cui alla lettera b)» che il testo prevede per i prodotti richiedenti diluizione/ricostituzione (l'indicazione del tenore di materia grassa è integrata nella istruzione di diluizione solo per i prodotti della lettera b)); correggere specificando l'eccezione.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:5459461:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:4709434:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:093G0157:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:5243003:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:099G0374:11-15": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:095G0520:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:wiki:2684001:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  },
+  "C:normattiva:011G0097:0-12": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 («E dove si mette il marchio se non si può sul prodotto?») fa riferimento a «il marchio» senza antecedente tracciabile nei turni precedenti (immissione sul mercato e lingue della dichiarazione); la riscrittura è autosufficiente e la risposta corretta, ma la domanda è poco dipendente dal contesto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:28.775957+00:00"
+  }
+ }
+}

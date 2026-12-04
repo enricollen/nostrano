@@ -1,0 +1,225 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T19:03:01.425722+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "La risposta ripete sostanzialmente la frase del passaggio, senza ragionamento necessario. Inoltre la spiegazione aggiunge che l'istituzione non avrebbe ritirato la bambina e avrebbe validato l'affidamento, fatti non esplicitati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "L'esclusività riguarda le funzioni dell'agente nel ruolo previsto dalla norma; «referente unico» e l'esclusione di qualsiasi altra mansione dell'amministrazione vanno oltre il testo. Meglio: «No, nel suo ruolo di agente svolge esclusivamente il punto di contatto per la sicurezza portuale».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La sostituzione è motivata esplicitamente dall'atteggiamento ritenuto troppo umano e poco violento. Presentarla come mirata anche a una strategia «meno visibile» è un'estensione non dimostrata dal collegamento tra i due eventi descritti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il calcolo della differenza temporale è corretto, ma il tipo di ragionamento è «calcolo», non «implicazione».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La somma 65 + 4 è corretta, ma il tipo di ragionamento indicato dovrebbe essere «calcolo».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa",
+    "tipo"
+   ],
+   "nota": "Il passaggio non dice che AX Armani Exchange fosse stato introdotto come sponsor in quella stagione, ma solo che la stagione era sponsorizzata AX. Il tipo dovrebbe essere «calcolo»: 87 - 1.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Lo scopo degli avvisi è indicato quasi letteralmente nel passaggio: divulgare l'intenzione di bandire la gara e raccogliere informazioni dal mercato. Non è necessario un ragionamento ulteriore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il testo impone agli abbonati di consegnare in proprio i documenti presso il locale, cioè riguarda il deposito da parte dell'utente, non il recapito delle buste al suo domicilio. La norma non dimostra se la consegna all'abbonato possa avvenire tramite corriere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:03:01.425722+00:00"
+  }
+ }
+}

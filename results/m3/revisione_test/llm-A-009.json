@@ -1,0 +1,473 @@
+{
+ "batch": "llm-A-009",
+ "esportato": "2026-11-27T16:08:43.560934+00:00",
+ "valutazioni": {
+  "A:normattiva:094G0688:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:008G0046:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "I 60 giorni sono il termine entro cui gli interessati possono segnalare errori o omissioni. La SIAE versa i compensi solo dopo la scadenza di quel termine e il testo non fissa una scadenza entro cui debba pagare. Correzione: «Dopo quanto tempo dalla comunicazione la SIAE versa i compensi all'avente diritto?»",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:6226294:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:1555199:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:9481431:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "Le parole chiave sono molto generiche (scultore greco, bronzi, musei) e la formulazione è poco naturale. Il passaggio è pertinente, ma lo sarebbero anche altri scultori. Meglio aggiungere un elemento distintivo, come il Museo Benaki.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:4766361:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:2022909:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:9420168:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "generica",
+    "innaturale"
+   ],
+   "nota": "La query dice «questa coupé sportiva» senza nominare il modello. Fuori contesto non è identificabile e il riferimento resta ambiguo. Correzione: citare Audi TT.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:076U1026:p6:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:098G0451:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:16G00215:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:1617099:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:476598:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio è confuso e attribuisce a questi encoder sia la capacità del sensore di prossimità sia l'effetto Hall. La risposta più netta è l'effetto Hall, ma la domanda ammette due letture.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:072U0880:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:20G00001:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "«uditori» è un errore per «uditivi»: i requisiti riguardano la capacità uditiva (soglia audiometrica). Con «uditori» la query cambia significato. Il passaggio resta pertinente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:076U0557:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:098G0382:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:001G0305:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:6159130:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:7547058:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:097G0458:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "«nella sede indicata» non ha un riferimento chiaro fuori contesto. Il passaggio risponde: in comuni diversi, purché dentro la circoscrizione territoriale. Meglio specificare il regolamento del Ministero delle finanze o l'articolo 41.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:5872390:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:7757324:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:070U0578:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:5587131:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:5471576:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:2279829:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:18G00074:p23:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:093G0329:p5:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:9507189:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:2238409:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:1334008:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:083U0230:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio non esclude «categorie di dipendenti»: esclude i lavoratori sotto i 55 anni con meno di 30 anni di anzianità contributiva. È un criterio anagrafico-contributivo, non una categoria. Risposta ricavabile ma domanda imprecisa.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:3054293:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio descrive il subgenere Ranunculus (fusti eretti, lamina fogliare ben sviluppata, petali gialli o bianchi) e dice solo che Batrachium è soprattutto acquatico. Il confronto morfologico completo non c'è.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:5459461:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:23G00077:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:112828:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:096G0667:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:2756743:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:3183032:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:3981658:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:1300496:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:542092:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:4890518:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:72112:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:8628418:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:9673388:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:wiki:5587131:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:099G0396:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  },
+  "A:normattiva:24G00226:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:08:43.560934+00:00"
+  }
+ }
+}

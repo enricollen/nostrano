@@ -1,0 +1,231 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T19:12:29.284225+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«L'anno successivo» al 2020 sarebbe il 2021, non l'Honinbo del 2023 usato nella riscrittura. Il terzo turno introduce inoltre i Giochi asiatici senza alcun antecedente conversazionale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "L'agente di sicurezza del porto non è presentato come «referente locale» del punto di contatto nazionale. Inoltre «allerta attuali» non identifica chiaramente i livelli di sicurezza della riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il terzo turno è ambiguo: «la carta» e il «timbro finale» non compaiono nel testo, che parla di completamento, visto della dichiarazione e annotazione del certificato.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«L'anno dopo» rispetto al febbraio 2009 richiederebbe il 2010, mentre la riscrittura chiede del contratto firmato nel 2012.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il secondo turno parla di «quel soprannome», ma nessun soprannome è stato introdotto nel primo turno. La riscrittura aggiunge quindi un riferimento assente dal contesto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Lui» nel terzo turno rinvia naturalmente ad Alfonso V o a Braganza, discussi al turno precedente, mentre la riscrittura e la risposta attribuiscono impropriamente la domanda a Federico III.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel secondo turno l'elemento pubblicato «su carta stampata» non è stato introdotto: la riscrittura aggiunge l'elenco degli aventi diritto, assente dal contesto conversazionale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al secondo turno omette che anche la soluzione prospettata dal contribuente deve essere esposta in modo chiaro e univoco.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il secondo turno introduce da zero le osservazioni e i piani proposti, senza collegamento con la precedente domanda sulla composizione del Comitato; la riscrittura aggiunge il contesto mancante.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il viaggio a Roma nel terzo turno non è stato menzionato né collegato ai turni precedenti. La riscrittura lo collega impropriamente al precedente discorso sulla prima Satira.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il terzo turno evoca «quel comma del DPR» senza antecedente. Inoltre la risposta non specifica quale formulazione viene sostituita né quale nuova definizione viene introdotta.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Non usarla» al secondo turno non ha antecedente, perché la facoltà di richiesta nominativa non è stata menzionata al primo turno. La riscrittura la introduce arbitrariamente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Proseguire» non ha un oggetto nel contesto e la riscrittura introduce la fabbricazione. Anche i test sugli animali del terzo turno sono un nuovo argomento indipendente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Processo in pubblico» non coincide esattamente con il «processo propagandistico» del passaggio; la correzione della riscrittura chiarisce il riferimento ma modifica lievemente la formulazione originale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel terzo turno «quella commissione» non è stata introdotta: il turno precedente parla del gruppo politico S&D, mentre riscrittura e risposta aggiungono la commissione ITRE.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Questa regola» al secondo turno non rinvia all'opzione di rimanere nei ruoli della Presidenza, ma la riscrittura introduce l'istituzione del ruolo locale di Bolzano. Il terzo turno cambia nuovamente oggetto e provincia in modo non coerente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "L'associazione non è mai stata menzionata prima dell'espressione «l'associazione di cui parliamo»; inoltre il secondo turno non chiarisce che il dato sui mammiferi si riferisce al 2007.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:29.284225+00:00"
+  }
+ }
+}

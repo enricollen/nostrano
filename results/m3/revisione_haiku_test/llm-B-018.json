@@ -1,0 +1,241 @@
+{
+ "batch": "llm-B-018",
+ "esportato": "2026-11-27T17:44:09.731958+00:00",
+ "valutazioni": {
+  "B:wiki:3088224:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il testo ordina gli eventi in modo esplicito ('pochi mesi dopo'), quindi è una ricerca e non un ragionamento. La spiegazione aggiunge che la decisione 'non era ancora definitiva', affermazione non presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:099G0374:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:037U2358:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'Sì' è corretta per il testamento, ma la spiegazione omette che il divieto riguarda il notaio che opera in altra sede dove il titolare ha dimora permanente. La query non specifica questa condizione e andrebbe precisata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:098G0302:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il coefficiente 4 è corretto, ma si ottiene da una corrispondenza diretta con un periodo elencato. La voce omette che la regola decorre dal 1 gennaio 1990. Il negativo 1 (estrazione dall'alveo) prevede lo stesso coefficiente per il 1982, quindi è un possibile falso negativo.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:098G0302:p1"
+   ],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:90425:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma direttamente che Seewis apparteneva al distretto di Unterlandquart. È una semplice ricerca, senza passaggi di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:8030083:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il testo segnala la discrepanza tra mappa e diario, ma non dice che abbia contribuito alla dichiarazione di inesistenza. Il testo attribuisce questa dichiarazione alla mancata individuazione dell'isola (Valdivia, poi Olstad e Larsen). La premessa causale della query e l'affermazione 'causa fondamentale' della spiegazione non sono supportate. Correggere la query chiedendo quale dato non coincidesse, oppure eliminare il nesso causale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:065U0028:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio estende i benefici ai 'prelievi' stabiliti dalla CEE, non ai 'dazi'. Il negativo 1 distingue esplicitamente prelievi agricoli e dazi doganali. La risposta 'Sì' per i dazi non è supportata dal testo. Correggere la query (prelievi) oppure la risposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:5323977:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La query confonde l'equazione algebrica di secondo grado con l'equazione differenziale del secondo ordine, unico caso a cui il metodo si applica. Il metodo non si applica a un'equazione di secondo grado algebrica. Andrebbe riformulata su un'equazione differenziale lineare del secondo ordine, e allora 'primo ordine' sarebbe corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:012G0124:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il calcolo 12 + 3 = 15 mesi è corretto, ma la regola riguarda solo il lavoratore altamente qualificato (Carta blu UE) con contratto diverso dal tempo indeterminato. La query non specifica questo contesto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:008G0012:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo parla di informazioni fornite, a richiesta delle commissioni, dagli ufficiali in servizio permanente che hanno avuto il valutato alle dipendenze (superiori), non di testimonianze. La spiegazione cita erroneamente i 'sottoposti', che il testo non prevede.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:1217379:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che 'mancano stelle particolarmente massicce, da tempo già esplose': 'tutte' è un'estensione non scritta. La risposta è corretta nella sostanza; andrebbe precisato 'le stelle più massicce sono già esplose'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:090G0184:p10:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il contenuto è corretto, ma il 'Sì' risponde alla domanda 'perde le ferie?' con l'opposto di ciò che si afferma. Va scritto 'No, non le perde'. Il testo precisa anche che la collocazione del periodo di congedo spetta all'amministrazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:30857:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:9157018:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:3248834:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo non riporta l'anno di nascita. Avere 21 anni nel 1949 dà come anno di nascita il 1927 o il 1928, a seconda della data di nascita. La risposta '1928' è un'approssimazione non verificabile; andrebbe indicato l'intervallo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:normattiva:076U1026:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice quasi alla lettera che la regolarizzazione è necessaria se manca la data presunta del parto. Inoltre il testo attribuisce la richiesta di regolarizzazione al datore di lavoro e all'istituto assicuratore ('possono chiederne la regolarizzazione'), non alla lavoratrice. La risposta andrebbe precisata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:5675048:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che l'iconografia 'corrisponde bene' alle funzioni dell'edificio (residenza estiva e fattoria), non che la natura agricola ne abbia causato la scelta. La risposta 'fattoria' è corretta, ma la spiegazione sovrainterpreta il testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:273880:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo afferma direttamente che la nullità non è una sanzione in senso proprio, secondo la prevalente dottrina. La risposta è una quasi citazione e non richiede ragionamento. Andrebbe riformulata come caso applicativo, attribuendo l'opinione alla dottrina.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  },
+  "B:wiki:2163901:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:44:09.731958+00:00"
+  }
+ }
+}

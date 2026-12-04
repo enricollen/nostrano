@@ -1,0 +1,216 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T16:17:15.801275+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura aggiunge una seconda richiesta non presente nella domanda («e cosa serve se l'attrezzatura non è per persone»). La risposta è corretta per P2, ma «se non sono per persone» è impreciso: nel testo si parla dell'attrezzatura, non degli accessori. Meglio limitare la riscrittura al solo contrassegno.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura perde «oltre ai comuni» e specifica «soggetti pubblici»; il significato resta vicino e la risposta è corretta (art. 5, comma 1). Difetto minore.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura anticipa dettagli assenti nella domanda (ottobre 2004, doppia frizione) e quindi suggerisce la risposta. Turno 3: «estetica» viene ristretta a «design esterno», mentre Romulus Rost curava gli interni. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Turno 2: «quelle dichiarazioni» non ha un antecedente nel turno 1, che riguardava la scheda individuale e non le dichiarazioni. Il passaggio da P2 a P1 è forzato. La riscrittura è autosufficiente e la risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura aggiunge «sentite le organizzazioni sindacali», non presente nella domanda, e restringe il significato. La risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Turno 3: la risposta dice che l'autorizzazione è revocata «definitivamente», ma l'art. 39, comma 4 dice solo «revoca». Va tolto «definitivamente».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura introduce «dopo essere tornato a Chiari», che non è nella domanda e fa da presupposto alla risposta. Riscrittura corretta: «Dove morì Stefano Antonio Morcelli?».",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: la domanda «E per chi nutre segretamente amore la sua cugina?» è sgrammaticata e ambigua. In P1 è Cyrano a nutrire un amore segreto per la cugina Rossana. La riscrittura («Quale giovane cadetto si innamora della cugina...») cambia la struttura e suggerisce la risposta. Va riformulata.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la risposta parla di attività economiche «nel settore vitivinicolo», mentre il testo dice produzione e commercio dei materiali di moltiplicazione della vite. Manca inoltre il requisito di non essere dipendenti di ditte del settore. Impreciso ma non essenziale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «quella successiva» non ha un antecedente nel turno 1, che parlava delle ore teoriche del corso, non di prove d'esame. La riscrittura inventa «seconda prova pratica», non derivabile dal contesto né sicuramente supportata da P2, che dice solo «lettera b)». Va riformulata con un riferimento esplicito alla prova d'esame.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «E quando si può fare diversamente?» segue una domanda sulle regole di circolazione, ma la riscrittura passa al sollevamento di persone con mezzi non previsti (P2). Il collegamento col contesto manca e la riscrittura non rende il senso della domanda posta in quel contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Turno 1: la risposta afferma che gli uffici sono sei. P1 elenca gli Uffici I-VI ma termina con «;», quindi l'elenco è troncato e il numero non è verificabile. «Gestione del personale e delle risorse umane» è una sintesi non fedele dell'Ufficio VI. Va eliminato il conteggio.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: «lui» indica il comandante sul posto (OSC) del turno 1, ma la riscrittura passa al coordinatore delle ricerche in superficie (CSS) di P2, una figura diversa. Il turno 3 riprende lo stesso errore. Riscrittura e risposte non corrispondono al riferimento della conversazione.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:15.801275+00:00"
+  }
+ }
+}

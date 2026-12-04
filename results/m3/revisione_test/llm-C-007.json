@@ -1,0 +1,222 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T16:17:45.449358+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: «quella finale l'anno successivo» dopo il Gosei 2020 indica il 2021, ma la riscrittura parla dell'Honinbo 2023, che nella conversazione non compare. Anche il turno 3 introduce da zero i Giochi asiatici. Le riscritture non corrispondono al contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale",
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «referente locale» è una forzatura per l'agente di sicurezza del porto. Turno 3: «allerta attuali» è un cambio di tema poco naturale, senza reale dipendenza dal contesto. Le risposte però sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Turno 3: «la carta e il timbro finale» è vago e non si lega ai turni precedenti. Riscrittura e risposta sono comunque corrette rispetto a P1.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: «l'anno dopo» il contratto del 2009 è il 2010, ma la riscrittura indica il 3 settembre 2012. Il turno 3 («si fermò poco dopo») è inoltre incoerente con la catena temporale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Turno 2: «quel soprannome» non ha alcun antecedente nella conversazione (il turno 1 parla di Xia Chang); la riscrittura introduce «camaleonte» dal nulla. Nella risposta c'è anche il refuso «Produca». Il turno 3 riscrive «maestro principale» come «fondatore della scuola», cambiando la domanda.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: «lui» non è risolvibile dal contesto. Il turno 2 menziona Alfonso V e Braganza, mentre la riscrittura sceglie Federico III, mai nominato prima. L'ambiguità rende la riscrittura infedele alla domanda.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: la riscrittura parla di «aventi diritto non identificati», ma il testo si riferisce a quelli che non hanno ancora rivendicato il compenso. La domanda «esce su carta stampata» non ha un antecedente chiaro. La risposta «semestrale» è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura aggiunge «perentorio», che nel testo non compare. Il termine è semplicemente di novanta giorni. Per il resto la voce è valida.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura dice «prima della fine del 1517», ma la Satira II fu scritta a fine 1517 e il viaggio a Roma è successivo. Il dettaglio è impreciso, la risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta è vaga («una nuova definizione più ampia») e non riporta la sostituzione effettiva: «Per i centri di ricerca scientifica e tecnologica, con particolare riguardo a quelli finalizzati ad attività produttive...». Resta non errata.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Turno 2: «usarla» rimanda alla richiesta nominativa, mai citata nel turno 1 (sul numero di dipendenti). La risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Turno 1: «socialdemocratici di Amburgo» è un'inferenza; il testo dice solo «socialdemocratici locali», e la domanda non è nemmeno formulata in modo naturale. Il resto è corretto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 3: «quella commissione» non ha antecedente: il turno 2 parla del gruppo S&D, non di una commissione. La riscrittura sceglie ITRE arbitrariamente tra le varie commissioni di cui è membro.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: «per chi non vale questa regola?» dopo il turno 1 (opzione per il personale di Trento) non implica il ruolo locale di Bolzano, come invece dice la riscrittura. La riscrittura non è fedele al contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Turno 3: «l'associazione di cui parliamo» non è mai stata menzionata nei turni precedenti (ponte, mammiferi). La riscrittura e la risposta sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: la risposta generalizza a tutte le valutazioni, mentre l'art. 16, c. 8 vale solo per i casi dell'art. 5, c. 2 (competenza regionale). Resta valida per la valutazione.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:17:45.449358+00:00"
+  }
+ }
+}

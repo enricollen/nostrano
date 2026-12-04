@@ -1,0 +1,238 @@
+{
+ "batch": "llm-B-016",
+ "esportato": "2026-11-27T17:42:48.745899+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0443:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la scorza è pulita 'con o senza l'endocarpo', ma non dice che la parte interna bianca coincida con l'endocarpo: questa equivalenza è inventata dal generatore. Inoltre il testo definisce soltanto il termine e non stabilisce che le scorze siano ammesse per le marmellate in ogni caso, quindi 'Sì, è ammessa per legge' è una conclusione non supportata. Va corretta la domanda oppure la voce va rimossa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:071U0687:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "'Nel 2024' è una risposta incompleta. Il testo dice che la sostituzione può avvenire di norma dopo cinque anni dalla data di acquisto, ma è disposta a giudizio discrezionale del Ministero, e il passaggio non fornisce una data precisa. Inoltre 'auto di servizio' è ambigua, perché per le autovetture di rappresentanza il termine è di tre anni. Risposta migliore: 'Sì, di norma dopo cinque anni dall'acquisto, quindi dal 2024, ma a discrezione del Ministero'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:000G0356:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "Il testo dice che la documentazione in originale è conservata dal 'pubblico ufficiale', senza specificare il luogo. La frase 'presso la propria sede professionale' non compare nel passaggio ed è inventata. La domanda è una ricerca letterale di una frase, senza ragionamento. Correggere la risposta in 'la conserva il pubblico ufficiale' oppure rimuovere la voce.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:14G00028:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il comma 3-bis esclude compensi, gettoni, indennità e rimborsi per la partecipazione alle sedute del Tavolo. È però una lettura quasi letterale. Il testo cita l'ANCI come componente del Tavolo, ma non dice esplicitamente che il rappresentante del Comune vi partecipi: il collegamento è un'inferenza debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:7233110:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta: la camera superiore è priva di accessi e comunica con quella inferiore solo tramite l'oculus. La spiegazione però presenta come dato una 'funzione specifica legata al rito', mentre il testo la presenta come ipotesi di Salvi ('qualcuno o qualcosa' in particolari riti). Va corretta la spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:17G00151:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il testo dice che il segreto industriale non può essere opposto agli ispettori ISIN. Il passaggio fornisce però la risposta con una frase letterale, senza un vero passo di ragionamento. Accettabile come item di ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:9804824:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è esatta: il testo attribuisce al 2-AG nell'amigdala l'effetto di prevenire l'eccessiva secrezione di glucocorticoidi a stimoli non minacciosi. La domanda però ricalca quasi alla lettera la frase del testo, e il confronto tra i due effetti è poco più di una lettura. Accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:2950225:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il testo dice che la metrica di Kerr è instabile rispetto alle perturbazioni interne e che un buco nero da collasso 'può non essere' assisimmetrico. Il passaggio risponde quasi letteralmente, con poco ragionamento. La spiegazione aggiunge che le proprietà del vuoto di Kerr 'potrebbero non esistere nella realtà', affermazione più forte di quanto dica il testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:6459678:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 12 segue dalla frase 'le prime tre squadre in ognuno dei quattro gironi si qualificano alla fase élite'. Il passaggio è però confuso: non è chiaro se le squadre dal 12º al 15º e dal 20º al 23º posto entrino anch'esse nella fase élite, né se le 16 squadre dei quattro gironi successivi ne facciano parte. Il ragionamento è un semplice 4×3. Va chiarito nella spiegazione quale fase si intende.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:24G00156:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:9481431:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:2022909:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:8628418:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "Il contenuto è corretto (Wagner e Leidolf condannate all'ergastolo, Mayer e Gruber a quindici anni), ma la risposta 'Le prime due condannate all'ergastolo' è vaga: non nomina le due donne e 'prime' non ha un riferimento chiaro. Il confronto è una lettura diretta di una frase del testo. Risposta migliore: 'Waltraud Wagner e Irene Leidolf, condannate all'ergastolo'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:001G0517:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il comma 2 dice che i registri possono essere sostituiti con documentazione informatica purché conforme ai modelli cartacei approvati. È però una lettura letterale. Sarebbe utile precisare che i modelli sono approvati con provvedimento dell'Agenzia delle entrate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:7896495:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La risposta è letterale e incompleta: il testo indica anche l'esenzione da tasse di trasporto e dazi per i barconi con la scritta UFA, che la risposta non cita. La spiegazione afferma che la via d'acqua era più economica di alternative terrestri, confronto non presente nel testo. Vanno corrette risposta e spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:9673388:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta, ma quasi identica alla frase del testo ('all'epoca non esistevano le comunicazioni satellitari'). La domanda chiede un motivo tecnologico che il passaggio indica direttamente. Accettabile come item di ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:normattiva:009G0143:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  },
+  "B:wiki:2036777:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il testo dice che quando fu costruito il Colosseo Nerone era già morto. La frase è però quasi letterale e il passaggio tratta l'episodio come un fatto più che come un ragionamento. Accettabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:48.745899+00:00"
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T16:14:20.755513+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo",
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente 'marzo dello stesso anno' dopo 'febbraio 2019': l'anno si ricava con un passo minimo, non è un vero calcolo. Meglio un tipo 'implicazione'. La query chiede la modella senza nominarla, ma il passaggio è unico e risponde.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice quasi alla lettera 'occupata quasi senza resistenza dopo il ritiro dell'ultimo contingente'. Il ragionamento è minimo e la risposta è una parafrasi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio riporta già 'dispone di 124 deputati' alla lettera. La somma 118+6 è solo una conferma. Inoltre la query dice 'Flandria' e 'assemblea legislativa' in modo vago.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La query non nomina il documento, quindi è ambigua. Inoltre Einstein è 'morto nell'aprile dello stesso anno', ma il passaggio non dice che per questo non partecipò alla presentazione: è un'inferenza plausibile, non esplicita. Query troppo generica per un retrieval univoco.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il calcolo 1888-1864 dà 24, quindi è corretto. Però il passaggio dice che il GC è servito da base 'assieme ad altri cataloghi'. La query presenta il GC come unico catalogo di base, e il nome Herschel non è chiarito come fonte.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice alla lettera 'più d'impaccio che di aiuto'. Il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 4 dice quasi alla lettera che le schede delle persone cancellate sono conservate in una sezione distinta. Il passo applicativo al caso è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma 4 vieta alla lettera una seconda irradiazione. Nessun ragionamento reale: è una ricerca di un fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il comma 3 stabilisce che per gli iscritti alle quinte l'esonero vale dall'a.s. 2019/2020. Per uno studente in quinta nel 2018/2019 la risposta 'No' è giusta. Tuttavia la spiegazione travisa il testo: parla di 'quinta nel 2019/2020 non rientra', contraddicendo la risposta. Inoltre l'esonero dipende dall'ISEE, non è automatico. Spiegazione da correggere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "30+28=58 è corretto, ma la query dice 'prima del 1927' e 'attaccante', mentre il testo dice che Cappa era mediano sinistro a Piacenza e tra le due squadre c'è anche un club non citato nel testo. Query vaga, il nome non è dato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice quasi alla lettera che il trascinamento avviene 'non a causa di forza o coppia ma per la curvatura dello spazio-tempo'. Nessun vero ragionamento. La query è comunque ragionevole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta '7 anni' non è corretta in senso stretto: 2006-1999 = 7, ma il testo dice 'da giugno 2006', quindi la pausa è circa 7 anni; il calcolo è accettabile. Tuttavia la query non nomina la band e non è identificabile, e risulta ambigua rispetto ad altri negativi come Sir Lord Baltimore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il calcolo 1929-2=1927 è corretto e coerente col passaggio. Il ragionamento è però minimo: il testo dà già il dato 'dopo due anni di costruzione'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:20.755513+00:00"
+  }
+ }
+}

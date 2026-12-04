@@ -1,0 +1,229 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T19:10:39.322680+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il «secondo turno» non ha antecedente nel turno 1; inoltre «sua innocenza» si riferirebbe al vincitore Ouattara, mentre la riscrittura e la risposta riguardano arbitrariamente Gbagbo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il CIPI approva la domanda, ma è il Ministro, dopo aver sentito la regione, a sottoporgliela; la risposta attribuisce impropriamente al CIPI il previo ascolto regionale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «la relazione» non è stata introdotta nella conversazione. Il turno è comprensibile solo con i fatti del passaggio, non con il contesto dialogico precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "La conversazione non menziona alcuna battaglia prima del turno 2; «quella battaglia» viene sostituita nella riscrittura con lo scontro di Kolombangara del 1943, privo di antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «quegli impegni» non rimanda alle finalità esposte al turno 1, e la riscrittura introduce specificamente l'articolo 17, mai menzionato nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "«Subito dopo» la rivelazione Cyrano muore, non viene ferito: l'imboscata precede l'appuntamento. La riscrittura altera quindi anche l'ordine cronologico.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "L'attestazione può essere richiesta in qualunque momento; i quindici giorni sono il termine per fornirla dopo la richiesta, non un tempo concesso per chiederla come suggeriscono domanda e riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 non erano stati introdotti acqua o accumulo articolare. Inoltre «quel termine tecnico» nel turno 3 rimanda naturalmente all'emartro, non a «sinoviale» come sostituito nella riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "La procedura di riconoscimento e la relativa documentazione entrano nel turno 2 senza antecedente rispetto all'etichettatura discussa nel turno 1; la conversazione è solo una sequenza di domande isolate.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Le etichette non sono collegate al contesto sulle pene del turno 1, e il «documento» del turno 3 viene identificato dalla riscrittura come bolletta senza essere mai stato introdotto nel dialogo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il testo dice che Federico aveva problemi pecuniari e che cercava l'unione con una dinastia ricca, non che volesse pagare specifiche spese o debiti con i soldi del Portogallo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La fuga e lo zoo non sono stati introdotti nella conversazione prima del turno 2. Inoltre «Volpi di paluzione» è un nome errato: il passaggio riporta «Volpi di palude».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il pronome «ne» nel turno 2 rimanderebbe alle statue del turno 1, mentre la riscrittura lo cambia arbitrariamente in «campane»; inoltre sostituisce «durante la guerra» con un intervallo 1917-1918 non presente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«La relazione» nel turno 3 non ha antecedente: il turno 2 parlava di accordi bilaterali, non della relazione alla Commissione; il riferimento è ricostruito soltanto nella riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "In via generale nelle sedi non capoluogo presiede il presidente del tribunale; il testo dice che il procuratore generale compone la Conferenza in certe riunioni sulla sicurezza, ma non che ne assuma la presidenza.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:39.322680+00:00"
+  }
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T18:12:41.429546+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 richiama la finale del 2021, non l'Honinbo 2023; inoltre i Giochi asiatici e la gara a squadre non sono introdotti prima del turno 3.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Il turno 2 presenta l'agente portuale come referente locale del punto di contatto nazionale, relazione non stabilita dai passaggi. Nel turno 3 gli «allerta» non coincidono necessariamente con i livelli di sicurezza.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 1 non precisa che la documentazione serve al riaccertamento della potenza; nel turno 3 non è chiaro a quale documento si riferisca. Nel turno 2 il testo esclude nuove prove, non necessariamente ogni verifica.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «l'anno dopo» indica il 2010, mentre riscrittura e risposta riguardano il 2012; la riscrittura omette anche il nome di Hanson.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quel soprannome» non ha un referente: nessun soprannome è stato menzionato. La riscrittura introduce arbitrariamente «camaleonte».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 Federico III e il legame matrimoniale non sono stati introdotti: «lui» non lo identifica. Anche la riscrittura del turno 2 lascia indeterminata «la principessa».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 non è stato introdotto l'elenco di cui si chiede la pubblicazione. Inoltre riguarda gli aventi diritto che non hanno rivendicato il compenso, non quelli non identificati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 manca la condizione che anche la soluzione prospettata sia esposta in modo chiaro e univoco. La riscrittura dovrebbe specificare che si tratta dell'interpello ordinario.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano i piani di gestione dello spazio marittimo né il relativo Comitato; «termine perentorio» aggiunge inoltre una qualificazione non esplicita nel testo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "I turni 2 e 3 non nominano Ariosto o le Satire nelle riscritture. Il turno 3 colloca inoltre il viaggio prima della fine del 1517, circostanza non stabilita dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 parla di violenza sui turisti, mentre il passaggio dice solo che essi sono coinvolti. La risposta omette inoltre l'alternativa «e/o» fra alcol e stupefacenti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La legge del 1982 e il comma del DPR non sono stati introdotti prima dei rispettivi riferimenti. Il turno 1 dovrebbe inoltre distinguere la deliberazione dell'affidamento dalla conclusione dell'appalto.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «usarla» non ha un referente identificabile: la facoltà di richiesta nominativa non è stata menzionata.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 1 omette la condizione relativa alla valutazione della sicurezza e il limite è di almeno 10 tonnellate annue. Nel turno 3 la riscrittura omette che gli animali sono vertebrati e che gli esperimenti non sono assolutamente necessari.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Nel turno 2 la risposta aggiunge «metri»: il passaggio riporta 1300 senza indicare l'unità di misura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 chiede perché non si sia tenuto un processo pubblico, ma il passaggio giustifica soltanto la mancata organizzazione di un processo propagandistico.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 «quella commissione» non ha un referente nella conversazione; la riscrittura sceglie arbitrariamente la commissione ITRE.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «questa regola» richiama la scelta di restare in Presidenza a Trento, non le esclusioni dal ruolo locale di Bolzano. Il turno 3 torna a Trento senza chiarirlo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "L'associazione del turno 3 non è stata menzionata e la riscrittura non identifica il parco. Nel turno 2 la domanda è al presente, mentre la riscrittura introduce il dato storico del 2007.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 trasforma l'assimilazione prevista dal decreto in equivalenza a titoli italiani. La risposta omette, tra l'altro, il caso dei titoli che preparano all'esercizio e quello delle qualifiche con diritti acquisiti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:41.429546+00:00"
+  }
+ }
+}

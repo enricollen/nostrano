@@ -13,7 +13,6 @@
 
 # library
 !/src/
-/src/nostrano/train/rewriter.py
 
 # tests
 !/tests/
@@ -56,6 +55,9 @@
 !/scripts/m5/bootstrap.py
 !/scripts/m5/benchmark.py
 !/scripts/m5/evaluate.py
+!/scripts/m5/rewriter_train.py
+!/scripts/m5/rewriter_generate.py
+!/scripts/m5/rewriter_eval.py
 !/scripts/review/
 /scripts/review/*
 !/scripts/review/llm_review.py
@@ -63,6 +65,7 @@
 !/scripts/review/passage_view.py
 !/scripts/review/collect_test_review.py
 !/scripts/review/template_test.html
+!/scripts/review/calibrate_reviewer.py
 
 # public Hugging Face demo
 !/demo/
@@ -77,6 +80,14 @@
 !/demo/setaccio/export_onnx.py
 !/demo/setaccio/README.md
 !/demo/setaccio/banner.jpg
+
+# preprint
+!/paper/
+/paper/*
+!/paper/.gitignore
+!/paper/README.md
+!/paper/Makefile
+!/paper/nostrano.tex
 
 # documents
 !/cards/
@@ -97,6 +108,13 @@
 !/results/m3/
 /results/m3/*
 !/results/m3/rapporto.md
+!/results/m3/revisione_test/
+!/results/m3/revisione_haiku_test/
+!/results/m3/revisione_luna_test/
+!/results/m3/revisione_terra_test/
+!/results/m3/revisione_maicode2_test/
+!/results/m3/revisione_inkling_test/
+!/results/m3/revisione_umana/
 !/results/m4/
 /results/m4/*
 !/results/m4/confronto_v2.json
@@ -106,6 +124,7 @@
 !/results/m5/bootstrap.json
 !/results/m5/confronto_dataset.json
 !/results/m5/confronto_dataset_completo.json
+!/results/m5/rewriter.json
 !/results/reranker/
 /results/reranker/*
 !/results/reranker/rapporto.md

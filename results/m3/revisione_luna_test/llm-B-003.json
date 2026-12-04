@@ -1,0 +1,231 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T17:54:38.238373+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio riferisce che l’assistente sociale la riteneva adatta all’adozione, ma non dice che le abbia confermato la possibilità di mantenere la bambina in affidamento né che l’istituzione avesse validato tale permanenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio data al 1997 il documento della Commissione, ma non indica quando sia stata pubblicata Dominus Iesus. L’ordine espositivo non prova che sia posteriore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La valutazione di Schol come «troppo umano» e «non sufficientemente violento» supporta l’inferenza di una gestione più dura. Il passaggio, però, non specifica che la sostituzione mirasse a una repressione «meno visibile».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice esplicitamente che il riconoscimento avviene a conclusione dell’esame e del giudizio di tutti gli elaborati: la risposta è una ricerca diretta, non un quesito di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che tra le categorie non vi è propriamente una gerarchia; la domanda richiede solo di recuperare questa informazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La conseguenza è riportata esplicitamente nel passaggio: l’Ufficio centrale indica lo Stato membro di provenienza. È una ricerca diretta, non un’applicazione a un caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio dice che la stagione 2019-2020 era sponsorizzata AX Armani Exchange, ma non afferma che lo sponsor sia stato introdotto in quella stagione. Il numero 86 riguarda le stagioni precedenti alla stagione 2019-2020, non necessariamente a quella d’introduzione dello sponsor.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La finalità di divulgare l’intenzione di bandire la gara e raccogliere informazioni dal mercato è dichiarata esplicitamente: la domanda richiede una ricerca diretta, non un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio disciplina la consegna dei documenti da parte degli abbonati presso il locale, non la consegna a domicilio delle buste. Non consente di concludere se sia possibile usare un corriere per riceverle a casa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:38.238373+00:00"
+  }
+ }
+}

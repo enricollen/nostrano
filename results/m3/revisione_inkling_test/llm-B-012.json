@@ -1,0 +1,217 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T20:31:02.805651+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La quota è scomputabile totale o parziale («a scomputo totale o parziale della quota dovuta»); la risposta e la spiegazione vanno oltre il testo, che non esenta del tutto dal pagamento: il titolare può ridurre la quota, non necessariamente azzerarla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo",
+    "ricerca"
+   ],
+   "nota": "La risposta è sostanzialmente letterale (il testo dice esplicitamente che il patrigno cercò di sposare la figliastra perché la moglie era in menopausa); tipo «implicazione» è sbilanciato verso una lettura diretta di un fatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "I lavori «iniziarono tra il 1592-1593» e si pensò terminati nel 1597: l'uso di 1592 come anno di inizio dà 5 anni, ma se si assume 1593 si otterrebbero 4 anni; la durata è quindi correttamente indicata come stimata ma non puntuale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il ragionamento è corretto (carburante/lubrificanti a carico dell'utilizzatore; manutenzione/assicurazione a carico dello Stato), ma la risposta è mal congegnata: «Perché sono a carico dell'utilizzatore» è una spiegazione, non una risposta diretta all'interrogativo sui due soggetti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La domanda chiede una durata («Quanto tempo intercorse»), per cui il tipo più coerente è calcolo, non implicazione; la risposta (almeno diversi decenni, ~60-70 anni) e la spiegazione sono corrette.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:31:02.805651+00:00"
+  }
+ }
+}

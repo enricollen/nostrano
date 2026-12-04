@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T17:56:09.954658+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il calo degli ascolti è collegato all’uscita del cast storico e alla decisione di Goldblum di lasciare la serie; il testo non lo indica come ragione dell’ordine della decima stagione, che viene ordinata per chiudere le vicende.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il criterio della necessità di conoscere non permette di concludere che qualsiasi ditta non legata al porto sia esclusa dall’avviso: il testo non specifica chi, in concreto, abbia tale necessità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dichiara esplicitamente che l’area doveva essere distante dalle zone abitate per non disturbare la popolazione: è una ricerca diretta, non un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio consente di confrontare carpinello e castagno, ma non dà la percentuale del frassino; quindi non dimostra quale dei tre abbia la presenza più estesa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice direttamente che il dubbio di Charlie riguarda la scomparsa del padre; non serve un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "È ragionevole dedurre che un encoder assoluto consenta di leggere la posizione senza ricercarla, ma dire che «mantiene» la posizione è impreciso: il testo parla di codificarla e visualizzarla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il diritto dei soci a ottenere gratuitamente copia è scritto esplicitamente nel passaggio: la voce verifica una ricerca diretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo richiede una prescrizione medica, ma non afferma che il paziente debba aver prima consultato personalmente un medico; la risposta confonde i due requisiti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il nome Ada è riportato direttamente. Inoltre, l’assistente si chiama Ada: non è il cognome dell’assassina.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il 1714 è indicato esplicitamente nel passaggio, quindi la risposta non richiede il calcolo descritto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L’incremento delle dotazioni organiche dell’amministrazione di destinazione è dichiarato esplicitamente nel passaggio; la voce non richiede un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:09.954658+00:00"
+  }
+ }
+}

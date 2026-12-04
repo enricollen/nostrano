@@ -1,0 +1,229 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T17:40:38.072177+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è sostanzialmente corretta, ma 'missione normale' è ambiguo e il passaggio esclude le operazioni militari dal decreto. La condizione andrebbe espressa come 'quando opera nel traffico aereo generale negli spazi soggetti alle misure ATFM'. La spiegazione parla di 'controllo', termine non presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta 2019 è corretta e il passaggio la supporta. Non c'è però alcun calcolo: la domanda richiede di collegare due fatti (sfilata con Zendaya e diagnosi pochi giorni dopo). Il tipo andrebbe indicato come implicazione o ricerca combinata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta, ma la query ricalca quasi alla lettera il testo ('occupata quasi senza resistenza'): basta trovare la frase. La spiegazione usa il verbo 'organizzò' in modo improprio per dire che la mancanza di opposizione favorì l'avanzata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il testo afferma esplicitamente che il Parlamento fiammingo ha 124 deputati (118 più 6). La risposta è quindi una ricerca diretta e non serve alcuna somma, mentre il tipo è indicato come calcolo. Correzione: riformulare la domanda in modo che richieda un passo di ragionamento (ad esempio quanti deputati in più ha la Regione fiamminga rispetto a Bruxelles), oppure scartare la voce.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta: il testo dice che Trappola e Fiuto sono 'più d'impaccio che di aiuto'. La query però si limita a riprendere quella frase, con poco passo di ragionamento. La risposta 'hanno creato problemi' è una parafrasi leggermente più forte del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta e il comma 4 la sostiene. Il ragionamento è minimo: serve collegare la cancellazione dai registri comunali alle schede ANPR delle persone cancellate, che il testo descrive direttamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta e coincide con il comma 4 dell'art. 1. Il passaggio richiede solo di riconoscere la norma e applicarla al caso, senza un vero passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'No' è corretta: il comma 3 fa partire l'esonero per le quinte dal 2019/2020. Il testo parla però di 'tasse scolastiche' e non di 'rette', e la spiegazione tratta il caso dello studente in quinta nel 2019/2020 invece di quello in quinta nel 2018/2019 descritto nella query.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La sicura 'manuale o automatica o d'impugnatura' richiede almeno una delle tre, quindi il solo requisito di sicura è soddisfatto. La risposta 'Sì' però dice che il dispositivo rispetta i nuovi standard, mentre il testo impone molti altri requisiti (tensione di picco, durata del ciclo, grilletto protetto, almeno due coppie di elettrodi, puntamento) che non sono verificabili per questo dispositivo. Correzione: 'Per la sola sicura basta una delle tre, ma il rispetto degli standard dipende anche dalle altre caratteristiche, non indicate.'",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 'richiamo' è corretta secondo le definizioni, ma queste valgono solo per i giocattoli (d.lgs. 54/2011). La query parla di un generico 'articolo'; la risposta estende la definizione senza dichiararlo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta e il passaggio la dice esplicitamente: l'effetto non dipende da forze o coppie ma dalla curvatura dello spazio-tempo. La query quasi ricalca la frase del testo, quindi il passo di ragionamento è limitato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:40:38.072177+00:00"
+  }
+ }
+}

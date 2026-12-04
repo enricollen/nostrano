@@ -1,0 +1,232 @@
+{
+ "batch": "llm-B-014",
+ "esportato": "2026-11-27T17:42:13.984886+00:00",
+ "valutazioni": {
+  "B:wiki:3471387:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:005G0218:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera la definizione («svolta in via esclusiva dalle autorità competenti») senza passi di ragionamento. Per renderla un test di ragionamento, la domanda potrebbe chiedere se un'impresa di consulenza può svolgere la raccolta di dati per conto dell'autorità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:1163749:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta si ricava quasi alla lettera dal passaggio («non prevedeva la possibilità di continuare dopo aver perso tutte le vite»). Il collegamento con la frustrazione è immediato, quindi il ragionamento è debole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:4449387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La risposta «meno di un anno» è scritta alla lettera («a nemmeno un anno dalla sua istituzione») e il tipo calcolo non è sostenuto da alcun calcolo. Correzione: chiedere la durata con una risposta precisa, ricavabile dalle date 29 gennaio 1771 e 17 gennaio 1772 (circa 353 giorni), oppure cambiare il tipo in ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:048U0334:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il moltiplicatore è scritto alla lettera («venti volte quello attualmente spettante») e non c'è alcun calcolo. Il testo non fornisce importi di partenza, quindi un vero calcolo non è possibile: correggere la domanda o cambiare il tipo in ricerca. Il negativo 3 riguarda pensioni generiche e non risponde.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:1732038:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che Cyrano è ferito gravemente in un'imboscata e poi muore, ma non afferma che la ferita ne sia la causa: il collegamento è dedotto. La formulazione «evento fisico» è ambigua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:16G00119:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:004G0007:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:2548882:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:7757324:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che l'Ortigia fu la prima società calcistica di Siracusa, quindi la risposta è quasi letterale. L'inferenza è immediata e il ragionamento è debole. La spiegazione va oltre il testo quando parla di «squadre registrate».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:24G00060:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda è una parafrasi del comma 2 dell'art. 5 e la risposta è corretta, ma non c'è un passo di applicazione al caso del gioco. È accettabile come test di ricerca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:004G0066:p82:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "«No» è corretto come regola generale, ma il testo dice solo che l'accesso «può essere gratuito o a pagamento» e che il Ministero determina i casi di ingresso gratuito (comma 3, lettera a). La risposta dovrebbe dire che l'ingresso gratuito è possibile nei casi stabiliti dal Ministero.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:1800446:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:052U0438:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende l'art. 1-bis («somministrazione di lire 6 miliardi» per il completamento del programma). «Finanziamento extra» è un'interpretazione non letterale, ma ragionevole. Il ragionamento è limitato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:8443465:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:011G0097:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:9804824:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta generica («mantenere i livelli entro limiti ottimali») è deducibile dal fatto che rischi alti e bassi aumentano l'aborto, ma non coglie il messaggio principale del passaggio: l'assunzione di cannabinoidi esogeni può ridurre o aumentare la probabilità di gravidanza a seconda dei livelli di anandamide.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:wiki:2684001:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo collega le riprese in studio a età (81 anni) e malattia insieme, quindi «fattore principale» non è stabilito dal passaggio. «Grave» e «fisica» non compaiono nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:093G0591:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La conclusione «no» è corretta, ma «requisiti obbligatori di base» è generico. Il passaggio indica i requisiti precisi: abbonamento al servizio pubblico di posta elettronica e terminale fax o casella postale elettronica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  },
+  "B:normattiva:092G0136:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:13.984886+00:00"
+  }
+ }
+}

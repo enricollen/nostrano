@@ -1,0 +1,246 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T18:11:17.241216+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "In Gazzetta è pubblicato solo l'avviso, non il decreto; è prevista anche la pubblicazione sul sito. La riscrittura del turno 3 non identifica il concorso.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 non è chiaro chi trovi il voto: la commissione non è stata introdotta e attribuisce il punteggio, non lo trova nella busta.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il certificato di gravidanza non è identificabile dal turno 2. Nel turno 3 la riscrittura aggiunge una domanda sui destinatari e la risposta inventa la consegna di una copia al medico. La risposta 2 omette sede di lavoro e istituto assicuratore.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "La struttura per anziani del turno 2 non è stata introdotta e non è identificabile dal dialogo. La riscrittura del turno 3 non identifica la casa di riposo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 gli alieni non sono mai stati menzionati: non si capisce chi dovrebbe arrivare. Occorre introdurli prima o nominarli nella domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 non limita la domanda alla presenza di mezzi della Marina o delle Capitanerie. Riscrittura e risposta omettono il caso alternativo previsto dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 1 il moltiplicatore è 2, non 3. Nel turno 3 pioppicoltura e prima classe non sono state introdotte; 924.000 lire è il canone per ettaro, mentre il minimo annuo è 60.000 lire.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «il patrono locale» non identifica autonomamente né Serravalle Pistoiese né San Lodovico.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Il servizio di scambio documenti e i suoi abbonati non sono stati introdotti: «quel servizio» nel turno 3 non permette di identificarli.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Schol non è stato introdotto, quindi «quel responsabile» è ambiguo. Nel turno 3 la riscrittura aggiunge un confronto con altri siti e cambia «nel 1942» in «dopo il 1942».",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 «questo regolamento» non identifica autonomamente il decreto. La risposta 2 omette l'ICF e le scale generiche.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 non è stata introdotta né l'unità soccorsa né la sua esplosione; non si può risalire alla Palestro dal dialogo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «quelle non ricaricabili» non ha un antecedente identificabile: le bombole non sono state menzionate nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura"
+   ],
+   "nota": "Né la sede della cascina Maséé né l'Albatese Atletica sono state introdotte: i riferimenti dei turni 2 e 3 sono irrisolvibili.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 passa dalla sostituzione generale dei certificati a un caso specifico dei tram urbani non introdotto. Patente B e certificato B valgono per tale caso, non per ogni sostituzione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la riscrittura parla di modifiche autorizzate dal direttore, mentre il testo riguarda modifiche ordinate o lasciate eseguire senza regolare autorizzazione, con eccezioni.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 rimandano rispettivamente a «nel testo» e «il decreto» senza identificare il decreto legislativo n. 196/2005.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 il certificato non è stato introdotto, quindi «lo» non è risolvibile. Nel turno 1 anche lo stadio equivalente di costruzione deve essere precedente al 5 dicembre 2024.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 le riparazioni a Boston non sono state introdotte; dopo l'ottobre 1941 il passaggio indica anche un rientro in servizio nel novembre 1941. Il turno 3 non identifica l'incidente né l'anno aggiunti nella riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:17.241216+00:00"
+  }
+ }
+}

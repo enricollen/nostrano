@@ -1,0 +1,245 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T16:14:09.674983+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio dice che Goldblum ha lasciato per il calo degli ascolti; la decima stagione è stata ordinata da USA Network come stagione conclusiva e celebrativa, senza dire che gli ascolti ne siano la causa. La risposta 'calo degli ascolti per il cambio di cast' come ragione della produzione della finale è un'inferenza non supportata e la query è ambigua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'art. 10 c.2 dice che l'informazione va inoltrata ai soggetti interessati secondo la necessità di conoscere. Il ragionamento è minimo e la risposta 'No' è una lieve estrapolazione, ma resta valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il calcolo 1330-1030=300 è corretto. Il prezzo del kit tuttavia non è necessariamente il costo dell'obiettivo (può includere sconti), e la formulazione della query è un po' impropria. Il tipo calcolo è plausibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice alla lettera che la locazione doveva essere distante dalle zone abitate per non disturbare la popolazione locale: è una ricerca di fatto, senza ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il confronto è possibile solo tra carpinello (23%) e castagno (8,5%); il frassino non ha percentuale indicata, quindi la domanda sulla presenza più estesa tra i tre non è risolvibile. La risposta confronta solo due specie e non risponde pienamente alla forma della domanda. Inoltre 'quasi un quarto' è un'approssimazione del 23%.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il termine 'fino al 31 dicembre 2000' implica che nel 2001 non si applichino più i forfetari in base a questa norma; il ragionamento è valido. La spiegazione però parla di 'installato nel 2001', dettaglio non necessario, e la norma dice 'continuano ad applicarsi', quindi la conclusione dipende da altre norme.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'art. 3 c.3 dice che la durata è stabilita in modo da far coincidere vigenza giuridica ed economica. La risposta è sostanzialmente una lettura del testo, con minima inferenza; la query è poco naturale ma valida.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice 'a cura e a spese del concessionario' e 'su prescrizione dell'ufficio compartimentale'; l'applicazione al caso è diretta. Resta una condizione (prescrizione) non menzionata nella risposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dichiara alla lettera che il dubbio più grande del giovane mago riguarda la sparizione del padre al termine del primo anno: ricerca diretta. La spiegazione inoltre descrive un ragionamento diverso (collegamento del caso ipnotismo) e il tipo implicazione non è giustificato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio non afferma esplicitamente che gli assoluti non richiedono homing; è un'inferenza dal fatto che codificano la posizione assoluta e che l'homing è descritto per gli incrementali. Il ragionamento è plausibile e la risposta corretta, ma la risposta 'mantiene la posizione' va oltre il testo (nulla sullo spegnimento).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice 'i soci hanno diritto di ottenerne gratuitamente copia': quasi ricerca letterale. Inoltre il testo successivo (negativi, D.Lgs. 123/2012) modifica la norma, ma il passaggio è coerente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dice che l'ortottista opera 'su prescrizione del medico'; l'inferenza che il paziente non possa accedere senza consulto medico è ragionevole ma un po' forzata (descrive il profilo professionale, non un divieto al paziente).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "La query dipende da 'quell'episodio' senza contesto. Il passaggio dice esplicitamente 'Sara chiamerà la sua bambina Ada': ricerca diretta, non ragionamento. La spiegazione è confusa ('corrisponde al cognome dell'assassina' è errato: Ada è il nome).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "L'elenco contiene libri del 2005 (Romano, Albertario) che sono posteriori al 2002, ma non sono sulla storia di Albate in senso stretto; la query è ambigua e la risposta 2002 è discutibile: l'elenco include pubblicazioni del 2005 su scultura lignea. Il 'più recente' è quindi 2005.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice 'pianta a ciclo biologico annuo' e che ogni stagione nasce un nuovo individuo dal seme; la conclusione è una breve inferenza. La domanda è valida ma il ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "I fondi del CONI sono destinati a educazione fisica, sport e infrastrutture sportive dei vigili del fuoco (anche costruzione e adattamento di infrastrutture): la risposta è corretta ma omette le infrastrutture. Il passaggio non esclude esplicitamente altri usi, inferenza ragionevole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice 'una segnalazione in tal senso dovrà esservi apposta in modo visibile': risposta quasi letterale; la query parla di 'verricello', che il passaggio non nomina (attrezzatura di lavoro per sollevamento carichi).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'art. 2 c.3 dice che gli inquadramenti comportano un incremento delle dotazioni organiche dell'Amministrazione civile dell'interno e una riduzione di quelle di provenienza; la risposta è corretta ma omette la riduzione nell'amministrazione di origine. La formulazione è quasi letterale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:14:09.674983+00:00"
+  }
+ }
+}

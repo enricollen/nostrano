@@ -1,0 +1,212 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T20:23:18.583320+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta (2019) è corretta e il ragionamento temporale è legittimo, ma non c'è davvero un calcolo: il passaggio indica esplicitamente la sfilata nel marzo 2019 e l'intervento pochi giorni dopo, quindi l'anno è quasi una lettura diretta; 'calcolo' è un tipo poco appropriato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il totale (124) è già espresso alla lettera nel passaggio ('dispone di 124 deputati: 118...e 6 membri'); la somma 118+6 è ridondante rispetto alla risposta effettivamente richiesta. Ridotta utilità del ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta (per uno studente iscritto alla quinta nel 2018/2019 l'esonero non spetta, decorre dal 2019/2020), ma la spiegazione sbaglia il riferimento temporale: afferma che uno studente in quinta nel 2019/2020 non rientra nella fascia prevista per quel livello, quando invece il 2019/2020 è proprio l'anno di decorrenza per le quinte.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:23:18.583320+00:00"
+  }
+ }
+}

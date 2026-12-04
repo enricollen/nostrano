@@ -1,0 +1,211 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T17:59:56.124605+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 sposta la domanda sulla finale Honinbo del 2023, non sulla finale dell’anno successivo richiamata dal turno 1. Il turno 3 introduce una gara a squadre non menzionata nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "«Allerta attuali» è impreciso rispetto ai livelli di sicurezza, che la riscrittura interpreta come oggetto della domanda; meglio chiedere direttamente dei livelli vigenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 chiede della firma «l’anno dopo» rispetto al contratto del febbraio 2009, mentre la riscrittura lo riferisce alla firma del 3 settembre 2012.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 3 «lui» viene riscritto come Federico III, ma l’imperatore e il suo progetto matrimoniale non sono stati introdotti nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 parla di aventi diritto «non identificati», mentre il testo riguarda quelli che non hanno ancora rivendicato il compenso.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il testo indica una risposta entro 90 giorni, ma non specifica che il termine decorra dalla presentazione dell’istanza.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 approssima il dato di 23.600 uomini; quella al turno 3 cita gli stranieri, mentre il testo include anche i turisti tra le persone coinvolte.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono rispettivamente la richiesta nominativa e i lavoratori in mobilità, temi non presenti nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 parla di una commissione che non è stata menzionata nei turni precedenti; il turno 2 nomina soltanto il gruppo politico.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 richiama la regola del turno 1, relativa alla facoltà di restare nei ruoli della Presidenza, ma la riscrittura chiede delle eccezioni all’istituzione del ruolo locale a Bolzano.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 3 l’associazione non è stata menzionata prima; la riscrittura la introduce autonomamente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta riassume una delle condizioni di assimilazione dei titoli, ma omette l’alternativa prevista dal testo: che il titolo prepari all’esercizio della professione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:56.124605+00:00"
+  }
+ }
+}

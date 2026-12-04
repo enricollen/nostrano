@@ -1,0 +1,225 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T19:10:31.996953+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il terzo turno introduce senza antecedente una commissione per visite mediche; occorre richiamare gli accertamenti psico-fisici nel turno precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il secondo turno introduce un documento sanitario mai menzionato. Inoltre il passaggio non assegna la terza copia al medico: stabilisce solo il rilascio in tre copie e la presentazione di due copie alle parti indicate.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La struttura per anziani non è collegata al carnevale trattato nel primo turno, quindi il secondo non dipende dal contesto precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Gli alieni non sono stati introdotti nella conversazione prima del turno 2; «in che fascia oraria arrivano?» manca di referente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "«Prima classe» non ha antecedente e la domanda parla di un minimo, mentre 924.000 lire è la tariffa annua per ettaro; il minimo generale stabilito è 60.000 lire.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La gara dei rioni viene introdotta senza alcun legame o referente nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il «servizio per gli iscritti» del terzo turno non è lo stesso fornitore del servizio universale discusso prima; la riscrittura introduce autonomamente lo scambio di documenti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Quel responsabile» non indica alcun soggetto già nominato. Il terzo turno cambia inoltre referente, dal comandante al campo, e la riscrittura occulta tale cambiamento.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "L'unità soccorsa Palestro e la sua esplosione non sono state introdotte; la riscrittura aggiunge questi elementi assenti dalla domanda contestuale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Quelle» nel terzo turno non può riferirsi alle bombole, mai menzionate nei turni precedenti; la riscrittura le aggiunge come nuovo soggetto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Né «quella sede» né «quella società» hanno antecedenti nella conversazione: il primo turno tratta il Giro d'Italia e non introduce tali soggetti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I vecchi documenti da sostituire non sono stati introdotti dal turno sull'idoneità degli agenti, rendendo il secondo turno privo di referente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La funzione di raccolta dati non è stata menzionata nel primo turno, che riguarda soltanto la stazza minima; «questa funzione» manca dunque di antecedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il pronome «lo» nel secondo turno non ha antecedente: il primo turno definisce la nave, non il certificato.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il ritorno in servizio e le riparazioni a Boston non risultano dal contesto del primo turno; la riscrittura introduce autonomamente tali elementi.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:31.996953+00:00"
+  }
+ }
+}

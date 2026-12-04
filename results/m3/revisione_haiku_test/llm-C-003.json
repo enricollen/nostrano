@@ -1,0 +1,223 @@
+{
+ "batch": "llm-C-003",
+ "esportato": "2026-11-27T17:46:38.472587+00:00",
+ "valutazioni": {
+  "C:normattiva:17G00222:110-472": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce il CONI («E a cosa vanno i soldi del CONI?») senza alcun antecedente nella conversazione, e il connettore «E» non è giustificato. Il turno va collegato al contesto o sostituito con una domanda che riprenda un elemento già presente.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:000G0356:2-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 «E quali parole si aggiungono lì?» il riferimento «lì» non ha antecedente nella conversazione. Correzione: «E nell'imposta di bollo quali parole si aggiungono?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:8798701:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Nel turno 2 la risposta dice che il cancro è stato «scoperto durante un controllo medico»: il passaggio non lo dice. Afferma che i medici francesi lo hanno scoperto dopo il ricovero d'urgenza all'American Hospital di Parigi. Correzione: «Un cancro al colon, scoperto dai medici francesi dopo il ricovero d'urgenza a Parigi».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:095G0011:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:7581062:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 è riscritto male: il passaggio dice che l'impiego permanente è del 1941 al Royal Conservatory, mentre nel 1959 Parlow viene nominata capo del College of Music della University of Western Ontario, che fornisce le entrate. La riscrittura («impiego permanente nel 1959») è errata. Correzione: «Quale istituzione le fornì entrate necessarie nel 1959, quando la sua situazione finanziaria era precaria?». Nel turno 2 anche «compose» per il trio è impreciso: il trio viene formato.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_dipendente"
+   ],
+   "nota": "Il turno 1 collega la proroga dal 31 luglio al 31 dicembre 1982 all'utilizzo dei fondi CIPE, collegamento non presente nel passaggio (il termine è quello del settimo comma dell'art. 7, di cui non è indicato l'oggetto). Il turno 2 «con quella normativa» non ha antecedente: la legge 392/1978 non è mai citata prima. Correzione turno 1: «Quale termine è stato prorogato al 31 dicembre 1982?». Correzione turno 2: «E quali alloggi vanno in locazione secondo la legge 392/1978?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:2796892:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:2125674:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Nel turno 3 la risposta dice «distruzione totale», ma il passaggio dice solo «distruzione». Inoltre il fallimento delle trattative è collegato all'arrivo dell'autunno, non a Montebello, che è solo il luogo dell'incontro degli eserciti. Correzione: «Esigeva la distruzione della città, che la Lega rifiutava perché la considerava un proprio membro importante».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «questi beni» si riferisce ai laghi chiusi del demanio idrico attribuiti alle Province (P1). La riscrittura lo trasforma in «immobili attribuiti» della vendita, che è un altro oggetto e riguarda Regioni ed enti locali (P2). Correzione: «E quanto incassa l'ente vendendo gli immobili del patrimonio disponibile?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:076U0249:5-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 («E quando va presentata la relazione annuale?») introduce la relazione al Parlamento senza alcun riferimento al turno 1, sull'IVA dei cinema. Il connettore «E» non è giustificato. Correzione: collegare esplicitamente la domanda al contesto o introdurre la relazione nel turno.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 1 la risposta indica tra le fonti informazioni dai «superiori o dai sottoposti». L'art. 2 parla invece di ufficiali che hanno avuto o hanno alle dipendenze il valutato, cioè i superiori, non i sottoposti. «Documentazione di legge» è vago: il testo rinvia alla documentazione di cui all'art. 19 del d.lgs. 69/2001. Correzione: «Sulla documentazione di cui all'art. 19 del d.lgs. 69/2001 e, se richieste, sulle informazioni dei superiori che hanno avuto l'ufficiale alle proprie dipendenze». Nel turno 2 la riscrittura contiene anche un errore di concordanza («fasi distinti», da correggere in «distinte»).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:005G0232:127-130": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 1 «sicurezza legittimamente attendibile» è una formulazione impropria: il testo dice «la sicurezza che ci si può legittimamente attendere». Nel turno 2 la riscrittura («consapevole del difetto») non riprende «del pericolo», che è parte della condizione prevista dal testo. Correzione turno 1: «Quando non offre la sicurezza che legittimamente ci si può attendere, tenuto conto di presentazione, uso ragionevole e tempo di immissione in commercio».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:8949931:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il turno 3 chiede chi ha comprato la Palace Software «alla fine del 1991», mentre il passaggio dice solo «nel 1991». Correzione: «E chi ha acquisito la Palace Software nel 1991?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:098G0451:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 1 (domanda e riscrittura identiche) attribuisce i requisiti di cittadinanza ed età alla licenza di rimessa. Nel testo sono requisiti per l'affidamento in concessione del servizio di rimozione (art. 354), in aggiunta alla licenza di rimessa. Correzione: «Quali requisiti di cittadinanza ed età sono richiesti per ottenere in concessione il servizio di rimozione dei veicoli?». Nel turno 3 la riscrittura aggiunge «identificativi» tra gli allegati, che il testo non prevede.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:4561593:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 «E lei quanti anni ha?» non ha antecedente: il turno 1 parla della canzone Rain, non della donna. La riscrittura risolve il riferimento, ma la domanda non dipende dal contesto. Correzione: «E la donna del giardino quanti anni ha?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:24G00128:5-13": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 «verificarle» rimanda ai carichi riaffidati del turno 1, ma la riscrittura parla di quote non riscosse di risorse proprie tradizionali (art. 9, P2), un oggetto diverso. Il collegamento tra i turni è quindi errato. Correzione: «E per le quote di risorse proprie tradizionali, entro quando vanno verificate?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:2548882:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:071U0687:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 la riscrittura parla di «veicoli assegnati a missioni straniere», ma l'art. 2 si riferisce ad automezzi assegnati alle rappresentanze italiane nel Paese in cui sono istituite le delegazioni speciali, o in quello limitrofo. Correzione: «Il Ministero può disporre che le delegazioni speciali si avvalgano di automezzi assegnati alle rappresentanze italiane nel Paese in cui sono istituite o in quello limitrofo?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:wiki:4136501:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le risposte contengono annotazioni spurie di conteggio parole: «(14 parole)», «(3 parole)», «(7 parole)». Il primo conteggio è errato, perché la risposta del turno 1 ha 12 parole. Rimuovere le annotazioni.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  },
+  "C:normattiva:17G00071:3-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 («i tempi previsti per l'adozione del relativo decreto ministeriale») presuppone un decreto non citato nel turno 1, che riguarda il trasporto scolastico. L'argomento cambia senza un ancoraggio. Correzione: «E il decreto sulla Carta dello Studente, entro quando va adottato?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:46:38.472587+00:00"
+  }
+ }
+}

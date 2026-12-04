@@ -1,0 +1,215 @@
+{
+ "batch": "llm-C-005",
+ "esportato": "2026-11-27T19:12:14.894466+00:00",
+ "valutazioni": {
+  "C:wiki:3890089:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:9293258:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:26G00192:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:2918752:4-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quel legame ideologico» non è mai stato introdotto prima; la riscrittura introduce un tema assente dalla domanda contestuale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:20G00056:0-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Li tiene» nel turno 2 sembra riferirsi alle persone del turno 1, mentre la riscrittura sostituisce l'oggetto con i dati personali senza un collegamento nella conversazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:093G0329:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 cambia «per quante volte» in «per quanto tempo», alterando il tipo di limite richiesto.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:6501457:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:9157018:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quello a sfera» non ha alcun antecedente nella conversazione; la riscrittura introduce arbitrariamente un prodotto non menzionato prima.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:1442357:4-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il «monumento» del turno 2 non è stato introdotto. Inoltre, al turno 3 la risposta riassume il testo biblico anziché riportare ciò che è inciso, come richiesto dalla riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:091G0036:3-12": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:7993204:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «quegli anni» dipenderebbe dal 1183 menzionato prima, mentre la riscrittura cambia il riferimento agli anni 1863-1865.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:088G0076:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 3 omette l'eccezione per il prodotto di cui all'allegato punto 2, lettera b); andrebbe aggiunto «salvo per il prodotto indicato alla lettera b)».",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:5459461:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 Witold Pilecki non è stato mai citato nella conversazione; «l'ufficiale citato» è un riferimento privo di antecedente, introdotto soltanto dalla riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:4709434:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:093G0157:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:5243003:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:099G0374:11-15": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce ex novo un «gruppo di valutazione» mai menzionato nei turni precedenti e non dipende dal contesto conversazionale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:095G0520:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:wiki:2684001:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 parla genericamente di riconoscimenti, ma la riscrittura lo trasforma in una domanda sui Premi Oscar e risponde a «ricevuti» con due candidature, non due vittorie.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  },
+  "C:normattiva:011G0097:0-12": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I turni 2 e 3 introducono indipendentemente la dichiarazione CE e la marcatura, senza riferimenti al contenuto del turno precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:12:14.894466+00:00"
+  }
+ }
+}

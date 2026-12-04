@@ -1,0 +1,222 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T19:04:06.411734+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La condizione e la risposta sono riportate quasi alla lettera nel passaggio: non è necessario alcun ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che padre e nonno ricoprivano la stessa carica, non che l'incarico fosse ereditato dal figlio. Inoltre il dato richiesto è ricavabile direttamente dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma espressamente che alla principessa vengono assegnati specchio e anello; la risposta non richiede un'inferenza né un ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il totale di dieci medaglie è già dichiarato esplicitamente nel passaggio, quindi la voce non richiede necessariamente il calcolo proposto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La mancata pubblicazione non implica che una biblioteca non possieda o presti copie manoscritte. Il passaggio non fornisce informazioni sul possesso di tali copie o sulle regole di prestito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il divieto riguarda le denominazioni lesive della presunzione di innocenza, non ogni denominazione genericamente scandalosa. La risposta dovrebbe essere condizionata a tale requisito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio collega esplicitamente la laurea all'ampliamento delle mansioni ed elenca direttamente i nuovi settori; la risposta è ricavabile senza un passaggio di ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:04:06.411734+00:00"
+  }
+ }
+}

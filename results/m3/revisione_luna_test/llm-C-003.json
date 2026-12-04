@@ -1,0 +1,228 @@
+{
+ "batch": "llm-C-003",
+ "esportato": "2026-11-27T17:59:10.053217+00:00",
+ "valutazioni": {
+  "C:normattiva:17G00222:110-472": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 introducono argomenti distinti senza un legame con le domande precedenti: il CONI e poi Invitalia.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:000G0356:2-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa alla norma sull'imposta di bollo senza un antecedente conversazionale; la sequenza risulta scollegata.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:8798701:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio dice che Patricia fu portata d'urgenza in ospedale, non che il tumore fu scoperto durante un controllo medico.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:095G0011:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il termine di sette giorni riguarda l'informazione curata dalla segreteria, non un invio attribuito direttamente al segretario.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:7581062:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "I turni 2 e 3 non riprendono il contesto precedente. Inoltre, l'impiego permanente al Conservatorio risale al 1941; nel 1959 Parlow fu nominata capo del College of Music.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "La proroga al 31 dicembre 1982 non è riferita nel passaggio all'utilizzo dei fondi CIPE. Il turno 2 è inoltre scollegato dal turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:2796892:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 introduce la coppia Filippo-Maria, mai menzionata nella conversazione precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:2125674:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 1 parla specificamente dei laghi; il turno 2 attribuisce ai proventi della vendita di quei beni una disciplina che il passaggio riferisce agli immobili del patrimonio disponibile.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:076U0249:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 introduce la relazione del Ministro senza un collegamento con la domanda sull'IVA; la conversazione cambia argomento bruscamente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il passaggio menziona ufficiali che hanno o hanno avuto l'ufficiale alle proprie dipendenze, non i suoi sottoposti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:005G0232:127-130": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta sul risarcimento omette che il danneggiato deve essere consapevole anche del pericolo derivante dal difetto.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:8949931:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dai fondatori alla campagna pubblicitaria senza riprendere un elemento introdotto nel turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:098G0451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "I requisiti elencati nel passaggio riguardano i soggetti cui può essere affidata la concessione, non i requisiti per ottenere la licenza di rimessa.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:4561593:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce la donna misteriosa senza che la conversazione precedente l'abbia menzionata.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:24G00128:5-13": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa alle quote non riscosse senza un riferimento ai carichi riaffidati del turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:2548882:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La domanda parla di libri stampati «lì», mentre il passaggio riguarda le pubblicazioni edite in Germania; la riscrittura cambia il riferimento in modo non equivalente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:071U0687:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:wiki:4136501:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce la natura della pànnočka senza un riferimento al motivo della modifica del finale discusso nel turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  },
+  "C:normattiva:17G00071:3-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce il sistema dei voucher senza un collegamento con la domanda sul trasporto scolastico.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:10.053217+00:00"
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T18:12:52.261499+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «evitarlo» non ha un referente chiaro e la riscrittura introduce la messa in moto non autorizzata. Nel turno 3 aggiunge una domanda non posta. La prima risposta confonde la registrazione dei mezzi con quella dei controlli e omette l'evacuazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la riunione e il piano non sono stati introdotti; la riscrittura presume senza contesto che si tratti della conferenza di servizi sul progetto definitivo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «soggetti pubblici» può escludere organismi privati che erogano servizi pubblici. La riscrittura del turno 3 non specifica che si tratta dei dati ANPR.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la riscrittura non identifica i fondi per i libri di testo; la risposta omette che la popolazione considerata è quella residente in età scolare.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la riscrittura aggiunge data e doppia frizione, dettagli non presenti nella domanda o nel contesto. Nel turno 3 restringe l'estetica al solo esterno, benché il passaggio distingua anche il design degli interni.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la domanda generica sulle frodi nei prodotti viene ristretta ai soli agroalimentari, mentre il passaggio comprende anche i prodotti a uso agrario.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "innaturale",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «quelle dichiarazioni» non ha un antecedente nella conversazione. Nel turno 3 la risposta omette vari dati richiesti, fra cui il nome del coniuge e gli estremi degli atti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano la normativa di riferimento. La risposta del turno 2 presenta il divieto come assoluto, omettendo le eccezioni previste.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non specificano che si tratta dei passaporti delle piante. Nel turno 3 «definitivamente» aggiunge una definitività non precisata dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 la riscrittura inverte chi si innamora di chi. Nel turno 3 non identifica opera e personaggi e presuppone un matrimonio: il passaggio parla soltanto della loro unione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la riscrittura non chiarisce che si tratta di trasferimenti da e verso l'estero. La risposta omette il nome del beneficiario e le condizioni relative agli intermediari o alle Poste italiane.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 il divieto di attività è esteso erroneamente a tutto il settore vitivinicolo e manca il requisito relativo ai dipendenti delle ditte produttrici. La riscrittura del turno 3 non identifica il decreto né i materiali della vite.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «quella successiva» segue la parte teorica del corso e non identifica una prova d'esame. La riscrittura presume inoltre che la seconda prova sia pratica, cosa non stabilita dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «fare diversamente» rinvia alle regole di circolazione appena discusse, non al sollevamento di persone introdotto arbitrariamente dalla riscrittura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la riscrittura sembra attribuire all'ufficiale la dichiarazione dei requisiti, anziché il loro accertamento. Quella del turno 3 non specifica che si tratta della procedura anagrafica.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il primo passaggio è tronco e non permette di affermare che gli uffici siano solo sei. La risposta del turno 2 omette il laboratorio di Roma; la riscrittura del turno 3 non identifica l'Ispettorato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "«Lui» nel turno 2 rinvia al comandante sul posto, ma la riscrittura lo sostituisce con il diverso coordinatore CSS, mai introdotto; lo stesso cambio ricorre nel turno 3. La prima risposta omette inoltre la soluzione prevista in assenza di unità della Marina e delle Capitanerie.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:12:52.261499+00:00"
+  }
+ }
+}

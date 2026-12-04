@@ -1,0 +1,82 @@
+{
+ "batch": "llm-C-012",
+ "esportato": "2026-11-27T21:00:39.898398+00:00",
+ "valutazioni": {
+  "C:normattiva:098G0451:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:normattiva:24G00060:14-29": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 dice «gara d'appalto», mentre il testo parla di «procedura selettiva» per l'affidamento della concessione alle lotterie nazionali; il significato è sostanzialmente preservato, ma la terminologia è imprecisa.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:normattiva:096G0667:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la risposta colloca i controlli «presso i luoghi di fabbricazione, immagazzinamento o vendita dei prodotti», mentre il testo dice che i controlli si effettuano presso gli operatori economici interessati e che le persone incaricate accedono a quei luoghi; risposta sostanzialmente corretta ma non esatta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:normattiva:090G0225:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:wiki:7370852:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:normattiva:092G0007:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:normattiva:095G0238:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T21:00:39.898398+00:00"
+  }
+ }
+}

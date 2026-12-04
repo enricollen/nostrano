@@ -1,0 +1,225 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T17:48:20.474938+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 aggiunge «per renderle più leggere ed economiche»? No: il riferimento è al turno 3 della voce 5, da correggere così: la riscrittura aggiunge «per renderle più leggere ed economiche», che non è nella domanda e presuppone una finalità. Basta «Di quale materiale sono fatte le pale?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 parla della «squadra americana menzionata prima», ma nei turni precedenti non compare nessuna squadra americana. La riscrittura presuppone che Stilwell guidasse la forza, e la risposta non indica chi la guidava: il testo dice che Stilwell la richiese e che Marshall la autorizzò. Correzione: «Chi autorizzò la forza di penetrazione a lungo raggio americana in Birmania?», con risposta: il generale George Marshall, e l'unità divenne celebre come Merrill's Marauders.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 chiede di «quell'episodio», ma il turno 1 parla del Draft 1977 e l'incidente del 1979 non è introdotto nella conversazione. Va esplicitato, per esempio: «E quanto costò la multa inflitta a Clayborn per il litigio con il giornalista del Boston Globe?». Il turno 3 è corretto.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 aggiunge «per renderle più leggere ed economiche», che non è nella domanda e presuppone una finalità. Basta «Di quale materiale sono fatte le pale?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 1: la domanda chiede quali moltiplicatori si applicano, ma la risposta dice solo che i criteri restano invariati, senza rispondere alla domanda. Turno 2: la riscrittura dice «a partire dal 1990», ma il moltiplicatore 1,5 vale solo per l'anno 1990; per gli anni successivi la norma fissa un importo non inferiore a quello del 1990. Correzione: «Come vengono calcolati gli indennizzi per l'utilizzazione senza titolo di beni demaniali nel 1990?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 1: la risposta afferma la perdita dei diritti come effetto certo, ma la decadenza è disposta con provvedimento dell'autorità e può riguardare anche singoli diritti; andrebbe aggiunto «può». Turno 2: nella riscrittura c'è un errore grammaticale («alla licenziamento», da correggere in «il licenziamento»).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Le risposte dei turni 1, 2 e 3 contengono il conteggio delle parole («(20 parole)», «(14 parole)», «(12 parole)»), che va eliminato. Turno 2: «al ufficio» va corretto in «all'ufficio». Turno 3: «torna indietro» si riferisce a un documento irregolare che non è introdotto nei turni precedenti.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 («lo hanno arrestato alla fine») non ha un antecedente nel turno 1, che riguarda il censimento del 1921, e la riscrittura lo attribuisce al giovane turco. Nel testo, «alla fine» viene arrestato il padre turco per l'omicidio, non il giovane turco per il rifiuto del risarcimento; la risposta descrive il primo arresto. Correzione: «E per quale motivo fu arrestato alla fine il padre turco?», con risposta: per aver ucciso il giovane greco colpendolo alla testa con una pietra mentre dormiva.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 riscrive «pellicola recente» come «film del 2018», introducendo un anno che la domanda non contiene; il passaggio elenca anche altri titoli. Più fedele: «In quale film recente compare Trace Adkins?», con la risposta che indica il titolo del 2018 come il più recente tra i film elencati.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 1: «vaccinazioni pubbliche obbligatorie» non compare nel testo, che esclude i programmi pubblici di vaccinazione contro le malattie contagiose (con l'eccezione del capo IV). Correzione: «Sono esclusi i servizi di lunga durata, l'assegnazione degli organi per i trapianti e i programmi pubblici di vaccinazione contro le malattie contagiose, salvo il capo IV.» Turno 3: la riscrittura restringe a «medici privati», mentre il testo parla di prestatori di assistenza sanitaria.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta omette la condizione del testo. La marcatura va apposta sull'espositore solo se risulta tecnicamente impossibile apporla sul giocattolo e l'espositore è stato inizialmente usato come imballaggio dei giocattoli.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dai limiti per le richieste di Paesi terzi alle definizioni dei dati biometrici con un «E» che non si collega a nulla di quanto detto prima. Il passaggio è forzato. Un ponte esplicito, per esempio «Cambiando argomento, cosa si aggiunge...», renderebbe la conversazione più naturale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 chiede di «quell'evento», cioè il Super Bowl, che non è introdotto nei turni precedenti: il turno 1 riguarda il rapporto del 1974. Va esplicitato, per esempio: «Quando è stato deciso di assegnare il Super Bowl XXVI al Metrodome?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che la specie è presente nelle Alpi italiane, escluso il Bellunese. «La maggior parte delle Alpi» è un'estensione non ricavabile dal testo. Più fedele: «È comune su tutto il territorio italiano, anche nelle Alpi italiane (escluso il Bellunese).»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 chiede di «quello scontro a cinque», ma nei turni precedenti non viene introdotto nessun incontro a cinque: il turno 1 riguarda la coppia in Ring of Honor. Il turno 2 dovrebbe introdurre lo scontro, per esempio: «Nel Fatal 5-Way Elimination di febbraio per il Cruiserweight Championship, chi lo ha eliminato?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:48:20.474938+00:00"
+  }
+ }
+}

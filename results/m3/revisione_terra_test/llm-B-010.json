@@ -1,0 +1,240 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T18:06:33.510869+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Manca la condizione che il volo interessi spazi o aeroporti in cui si applicano le misure ATFM. Traffico aereo generale non equivale necessariamente a volo civile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "L'anno della sfilata si ricava direttamente dal riferimento a febbraio 2019 e a marzo dello stesso anno; non è richiesto un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La norma riguarda la pubblicazione e fa salvo quanto disposto dal comma 7, non riportato; la risposta dovrebbe mantenere questa riserva.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta ripete il fatto esplicito che la città fu occupata quasi senza resistenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il totale di 124 deputati è già indicato esplicitamente; non occorre sommare i due gruppi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il testo dice già che i due aiutanti si rivelano più d'impaccio che di aiuto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La conservazione delle schede delle persone cancellate in una sezione distinta è esplicita; inoltre la domanda dovrebbe riferirsi all'anagrafe.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il divieto di effettuare una seconda volta il trattamento delle spezie è esplicito nel testo, tramite il rinvio al comma 1.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La norma riguarda l'esonero dalle tasse scolastiche, non genericamente la riduzione delle rette. Inoltre la spiegazione esclude erroneamente le quinte nel 2019/2020, anno da cui il beneficio si applica anche a esse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La sola sicura manuale soddisfa il requisito relativo alla sicura, ma non basta a stabilire il rispetto di tutti gli standard, che includono altre caratteristiche.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Le definizioni valgono, nel passaggio, per i giocattoli; la query parla invece di un articolo generico. Occorre specificare che si tratta di un giocattolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde"
+   ],
+   "nota": "Il ruolo di attaccante non è supportato: il testo lo indica come mediano sinistro a Piacenza. Inoltre le 30 partite al Novara sono riferite ai campionati indicati, non necessariamente a tutti i match.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Andrebbero specificati dieci dipendenti all'atto dell'assunzione e l'onere di riserva disciplinato dal testo: 'collaboratori' e 'lavoratori protetti' sono termini più generici.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio attribuisce esplicitamente il trascinamento alla curvatura dello spazio-tempo, anziché a una forza o coppia applicata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:33.510869+00:00"
+  }
+ }
+}

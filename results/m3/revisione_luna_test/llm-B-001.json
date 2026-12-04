@@ -1,0 +1,223 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T17:54:45.283622+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L’esito è detto direttamente nell’ultima frase: il protagonista decide di avvelenarsi; non serve un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "ricerca"
+   ],
+   "nota": "Il brano identifica la traduzione latina dell’Almagesto, ma non afferma che quella versione abbia causato la sua celebrità; inoltre, la risposta si ricava direttamente dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La valutazione di Smeraldo come superiore agli originali è riportata direttamente. La spiegazione, invece, non la dimostra: il «netto allontanamento» e la critica al requisito del Parco Lotta non implicano maggiore flessibilità o più contenuti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Dai soli anni si può ricavare un’età di 13 o 14 anni, non stabilire con certezza che ne avesse 14; la query richiede inoltre un calcolo, non un’implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio indica esplicitamente che per la partecipazione agli organi dell’articolo 21, paragrafo 5, provvede ENAV S.p.A.; è una ricerca diretta, non un quesito di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio richiede di escludere conflitti o sovrapposizioni d’interessi, ma non prescrive esplicitamente la separazione delle funzioni come unica modalità per farlo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio formula già esplicitamente il controfattuale della domanda e la relativa conclusione; non è necessario dedurla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:54:45.283622+00:00"
+  }
+ }
+}

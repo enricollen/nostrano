@@ -1,0 +1,235 @@
+{
+ "batch": "llm-C-009",
+ "esportato": "2026-11-27T16:18:18.164304+00:00",
+ "valutazioni": {
+  "C:normattiva:24G00156:7-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dalle sanzioni sul tabacco alla cauzione di P2, che riguarda un'altra imposta di consumo. «E per la cauzione» non ha alcun antecedente nella conversazione. La riscrittura perde «minima» e introduce «prodotti in giacenza». Il turno 3 contiene un errore grammaticale: «il titolare viene contestata». La conversazione non è naturale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:097G0178:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «questo nuovo ente» non è introdotto dal turno 1, che parla del Ministero soppresso e degli enti locali. La riscrittura del turno 3 dice solo «del Ministero», senza specificare quale. La risposta 3 è un elenco abbreviato e parziale, ma fedele al passaggio.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:476598:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 perde il soggetto (l'encoder), che nel passaggio è l'encoder incrementale ottico, mentre il contesto parlava di encoder assoluti. «Senza bisogno di contare gli impulsi precedenti» nella risposta 2 è dedotto, non scritto nel passaggio.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:21G00199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 3 chiede «queste regole» (plurale), ma la riscrittura le restringe al solo divieto di indicare come colpevole. La risposta tralascia sanzioni penali e disciplinari e risarcimento. Presenta inoltre la rettifica immediata come diritto dell'interessato, mentre è l'autorità a procedere se ritiene fondata la richiesta (entro 48 ore).",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:2364689:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:14G00174:14-28": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «queste nuove norme» si riferisce all'orario di lavoro sanitario, ma la riscrittura passa alle regole assicurative dell'art. 25 (IVASS): un salto di argomento non coperto dal contesto. Nel turno 3 «questa differenza» non è mai stata introdotta. La risposta non indica una scadenza e la conversazione è incoerente.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «quel titolo» non ha un referente chiaro: il contesto menziona il Cruiserweight Championship. La riscrittura invece parla del titolo (24/7) «conquistato il 17 agosto», dato preso da P2 e assente dalla conversazione. Non ha lo stesso significato della domanda.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:3207064:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 introducono nuovi personaggi (l'informatore, il musicista) senza alcun legame con il turno 1. La riscrittura ricostruisce nomi (Cersani, Vario) che il contesto non fornisce. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:001G0490:3-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:888217:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta 2 afferma che la spirale è sconsigliata alle nullipare e a chi ha partorito con cesareo. P2 dice solo che «molti ginecologi preferiscono non prescriverla» alle nullipare e che è consigliata a chi ha partorito per via vaginale. Le vere controindicazioni (infezioni genitali, abbondanti perdite) sono in P1.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:5416451:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "«Quell'ufficio» nel turno 3 non è stato menzionato prima. La riscrittura aggiunge «collega musicologo milanese» per Mariangela Donà, che il passaggio non descrive così.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:010G0248:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 3 chiede «quanto dura» l'accordo, ma il passaggio non fornisce una durata. La risposta riporta solo il criterio di coincidenza tra disciplina giuridica ed economica, senza dichiarare che non c'è una durata.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:1617099:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il turno 3 dà come risposta «Yu-Gi-Oh!». Il passaggio parla di «Yu degli spettri» (Koenma), quindi il titolo è sbagliato. Nel turno 2 «carta moneta bruciata» aggiunge «bruciata», che il passaggio non dice.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:074U0393:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "I turni cambiano argomento (vigilanza, licenza, trasporto) con riferimenti vaghi come «il documento durante il viaggio», senza vero legame col contesto. Le riscritture e le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:276727:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 chiede chi ricopre i ruoli politici in Italia. La riscrittura lo restringe a Presidente della Repubblica e Parlamentare e sembra chiedere i titolari delle cariche. La risposta elenca invece le categorie, che è la lettura corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:14G00028:1-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 3 parla del «tavolo di coordinamento», mai introdotto nella conversazione. Il turno 2 dice «piano integrativo», un termine improprio. Il salto da art. 7 a integrazione non è naturale. La risposta 3 è parziale: omette l'Ufficio del Ministro per l'integrazione, il Ministro per le pari opportunità, e altri.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:wiki:5089460:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la risposta (Skellefteå) è corretta ma il passaggio di riferimento è P2, che non la contiene: sta in P1. Nel turno 2 «quella serie play-out» non è nel contesto (il turno 1 parlava delle semifinali 1991) e la riscrittura introduce Grosseto 1992.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:091G0036:0-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 «restano disponibili» non ha un referente nel contesto (conguaglio). I «documenti relativi alla fusione» della riscrittura vengono da P2. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:001G0339:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "La risposta 1 dice «i comuni di Vicenza e Brescia» esercitano le funzioni; in realtà sono le province autonome a esercitarle, anche per i comuni delle province di Vicenza e Brescia che ne fanno richiesta. La riscrittura del turno 3 anticipa il Ministro delle finanze, che è la risposta alla domanda.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 («E chi garantisce la continuità dei servizi?») non è interpretabile dal contesto sull'immigrazione. La riscrittura aggiunge «sanitari» e «abrogazione delle norme sull'orario», informazioni assenti dalla conversazione. Il salto da immigrazione a sanità e poi di nuovo a immigrazione è artificiale.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:18.164304+00:00"
+  }
+ }
+}

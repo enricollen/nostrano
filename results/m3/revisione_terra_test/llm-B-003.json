@@ -1,0 +1,257 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T18:03:21.467608+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La comunicazione è riportata esplicitamente; il testo non attesta una conferma formale dell’idoneità da parte dell’istituzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query dovrebbe precisare che si tratta di scuola primaria statale e del trasporto verso la sede più vicina.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passo non data la Dichiarazione né la colloca chiaramente dopo il documento del 1997. La spiegazione inverte anche l’ordine dei riferimenti nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L’abrogazione della lettera non identifica l’organo né prova da sola che non sia previsto altrove o non sia più in carica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "L’esclusività riguarda la funzione di agente di sicurezza; il testo non vieta necessariamente altre mansioni alla stessa persona in altra veste.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Si può inferire la volontà di un trattamento più duro, ma il collegamento della sostituzione a una strategia repressiva meno visibile non è stabilito dal passo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il calcolo è corretto, ma la query non identifica né la nave né l’evento. Va specificata la Palestro.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passo enuncia criteri per una delega legislativa del 1976, non dimostra l’esistenza o le condizioni attuali di un diritto alla benzina scontata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il momento del riconoscimento è indicato direttamente nel testo. Inoltre «Sì» è inadatto a una domanda alternativa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Andrebbero specificati il contesto italiano e la cautela del passo, che parla di assenza di una gerarchia «propriamente» detta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda ripropone la condizione della norma e la risposta è enunciata direttamente, senza applicazione a un caso distinto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Conta la media dei dipendenti negli ultimi tre esercizi, non necessariamente il numero attuale. Occorre specificare che 4.900 è la media; inoltre la soglia è pari almeno a 5.000.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La norma riguarda le strutture per la nautica da diporto sul demanio marittimo e richiede un ingegnere iscritto all’albo, non genericamente abilitato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La query non identifica né la pellicola né l’opera shakespeariana. Va precisato che si tratta del film del 1968 Sogno di una notte di mezza estate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Febbraio 2023 segna l’inizio della costituzione, non la costituzione operativa completata. La domanda corretta chiederebbe il tempo fino all’inizio della costituzione; il tipo è calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La risposta è corretta, ma il ragionamento richiesto è un calcolo, non un’implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "non_risponde",
+    "tipo"
+   ],
+   "nota": "Non è detto che lo sponsor sia stato introdotto in quella stagione. Inoltre l’87ª stagione dell’Olimpia non prova che si tratti dell’87ª edizione del campionato. Il ragionamento previsto è un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Le finalità degli avvisi sono esplicite; la risposta omette quella di divulgare l’intenzione di bandire la gara.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La norma disciplina la consegna dei documenti al locale da parte degli abbonati, non vieta la successiva consegna a domicilio tramite corriere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:21.467608+00:00"
+  }
+ }
+}

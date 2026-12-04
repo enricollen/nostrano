@@ -1,0 +1,222 @@
+{
+ "batch": "llm-B-015",
+ "esportato": "2026-11-27T17:42:06.829710+00:00",
+ "valutazioni": {
+  "B:wiki:8629768:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio riporta anche che nel 2000 Beri divenne direttrice della casa e disegnò le collezioni prêt-à-porter, quindi la data di inizio è ambigua: 2000 darebbe 10 anni, 2002 darebbe 8. La risposta non è univoca; la domanda andrebbe precisata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:1426347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:3991557:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera la frase che nomina il Campidoglio in una scena ambientata in Grecia. La premessa che il Campidoglio sia a Roma non è nel testo (conoscenza esterna), quindi il ragionamento si riduce al riconoscimento di un elemento. Riformulare la domanda chiedendo di identificare il luogo nominato e il suo contrasto con l'ambientazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:216408:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:098G0485:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:9934843:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:007G0224:p36:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query è quasi una parafrasi dell'art. 16 comma 9: il passaggio dice esplicitamente che al cittadino è proposta una formula appropriata ed equivalente. Non c'è un passo di ragionamento; da scartare o riscrivere come caso più complesso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:22G00077:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:14G00050:p22:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:086U0008:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:6350419:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi alla lettera la frase sulle Glosse emilianensi, culla della lingua romanza ispanica e basca. Il passaggio non confronta il sito con altri monasteri, quindi 'unico' non è sostenuto dal testo. Da scartare o riscrivere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:9293258:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La query dice 'rispetto al decennio precedente', ma il confronto corretto è con il 1891, cioè vent'anni prima. La risposta 32 (58-26) è corretta; va solo corretta la formulazione della domanda.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 2006 (inizio carriera) al giugno 2009 passano circa 3 anni; 'tre anni e mezzo' è una stima imprecisa. L'anno di nascita 1988 nella spiegazione è una deduzione non presente nel testo, e la query chiama 'modella' un'attrice pornografica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:5587131:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "'Significativamente' non è nel testo: il passaggio dice solo che i patacones diventano maggiormente esposti alla contraffazione. Correzione: 'aumentò la possibilità di contraffazione'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:24G00128:p13:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La scadenza per la verifica è ambigua: il passaggio fissa il 31/12/2031 per sottoporre le quote alla verifica e il 31/12/2033 per il discarico. La spiegazione presenta il 2033 come 'periodo massimo di gestione', ma è la data di discarico. Precisare la domanda.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:normattiva:011G0098:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:4153293:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  },
+  "B:wiki:8623754:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:42:06.829710+00:00"
+  }
+ }
+}

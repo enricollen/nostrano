@@ -1,0 +1,226 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T19:05:52.125628+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'appartenenza a una ditta non legata al porto non basta, da sola, per escludere categoricamente la ricezione. Il criterio decisivo è la necessità di conoscere; la risposta dovrebbe essere: «Solo se il destinatario ne ha necessità».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La motivazione è espressa esplicitamente nel passaggio («in modo tale da non disturbare la popolazione locale»); non è necessaria un'inferenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio quantifica il carpinello al 23% e il castagno all'8,5%, ma non indica la percentuale del frassino, definito anch'esso dominante. Pertanto non permette di stabilire la specie più estesa fra tutte e tre.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La frase conclusiva del passaggio dichiara direttamente che il dubbio del protagonista riguarda la sparizione del padre; la risposta è estratta senza ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il progetto di fusione è incluso espressamente fra i documenti depositati e il passaggio afferma subito dopo che i soci possono ottenerne gratuitamente copia. Non occorre un vero ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "ricerca"
+   ],
+   "nota": "Il nome Ada è scritto esplicitamente, dunque manca il ragionamento richiesto. Inoltre la spiegazione inventa che Ada sia il cognome dell'assassina: il testo indica soltanto il nome Ada.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'anno 1714 è già riportato esplicitamente nella prima riga, quindi il calcolo 1704 + 10 non è necessario per rispondere.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il 2002 non è l'anno dell'ultima pubblicazione menzionata: l'elenco contiene anche due voci del 2005. Va chiarito il criterio oppure corretta l'ultima data rilevante.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma direttamente che gli inquadramenti comportano un incremento delle dotazioni organiche dell'amministrazione di destinazione; la risposta non richiede un'ulteriore inferenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:52.125628+00:00"
+  }
+ }
+}

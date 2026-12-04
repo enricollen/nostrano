@@ -1,0 +1,225 @@
+{
+ "batch": "llm-B-016",
+ "esportato": "2026-11-27T17:57:37.217563+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0443:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "inventato"
+   ],
+   "nota": "Il passaggio definisce le scorze con o senza endocarpo, ma non collega l'endocarpo alla parte bianca citata nella query; non permette quindi di concludere che quelle scorze siano ammesse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:071U0687:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il termine di cinque anni porta al 2024, ma la sostituzione è prevista «di norma» e resta a giudizio discrezionale del Ministero.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:000G0356:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "È richiesto di conservare gli originali, ma il passaggio non specifica che vadano conservati presso la sede professionale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:14G00028:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:7233110:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che la camera comunica con quella inferiore tramite l'oculus, non che vi si potesse accedere attraverso il foro.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:17G00151:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:9804824:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:2950225:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:6459678:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il totale di 12 è corretto, ma si tratta di una moltiplicazione (3 squadre per ciascuno di 4 gironi), quindi il tipo più appropriato è calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:24G00156:p7:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:9481431:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:2022909:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:8628418:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:001G0517:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:7896495:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo",
+    "travisa"
+   ],
+   "nota": "Il risparmio del trasporto fluviale è riportato direttamente nel passaggio e non richiede ragionamento; inoltre l'idea di un confronto con alternative terrestri è aggiunta dalla spiegazione. Il testo menziona anche l'esenzione da tasse di trasporto e dazi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:9673388:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'assenza di comunicazioni satellitari è dichiarata esplicitamente nel passaggio: la risposta è una semplice ricerca del fatto, non una query di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La regola citata riguarda il rinnovo delle concessioni irrigue, quindi non estende la verifica basata sulle colture all'uso industriale; la spiegazione, però, introduce senza supporto il caso dello scorrimento dell'acqua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:normattiva:009G0143:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  },
+  "B:wiki:2036777:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:57:37.217563+00:00"
+  }
+ }
+}

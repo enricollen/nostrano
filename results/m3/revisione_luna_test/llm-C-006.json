@@ -1,0 +1,209 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T17:59:52.151214+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Nel turno 1 si parla di registrare il controllo, non i mezzi, e si omette l’evacuazione in caso di pericolo.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 «quelle dichiarazioni» non ha antecedente nella conversazione. Nel turno 3 la risposta omette, tra l’altro, gli estremi dell’atto di nascita e il nome del coniuge.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la risposta riassume il divieto, ma omette le eccezioni previste dal passaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio dice che l’autorizzazione viene revocata, ma non specifica che la revoca sia «definitiva».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 la riscrittura inverte il rapporto: è Rossana a innamorarsi di Cristiano, non il cadetto a innamorarsi della cugina.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la risposta omette che l’esenzione vale per strumenti emessi o tratti da intermediari residenti o da Poste Italiane e recanti il nome del beneficiario.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la risposta omette che il personale non deve essere dipendente da ditte operanti nel settore della produzione di materiali di moltiplicazione della vite.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il passaggio parla di una prova ripetibile, ma non la identifica come «seconda prova pratica»; la riscrittura aggiunge questa specificazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce il sollevamento di persone, non collegato alle regole di circolazione del turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la domanda «lui» si riferisce al comandante sul posto del turno 1, mentre riscrittura e risposta riguardano il coordinatore delle ricerche in superficie.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:52.151214+00:00"
+  }
+ }
+}

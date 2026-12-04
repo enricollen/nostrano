@@ -1,0 +1,474 @@
+{
+ "batch": "llm-A-018",
+ "esportato": "2026-11-27T16:10:25.687204+00:00",
+ "valutazioni": {
+  "A:normattiva:052U0438:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:001G0517:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2342877:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:001G0339:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:24G00128:p13:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:1167493:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:007G0213:p6:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2548882:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio non parla di «ricercatore»: la motivazione (professionale, tecnica, di servizio o altro) è richiesta a chiunque voglia consultare narrativa o libri scolastici. Meglio «un utente»; per il resto la risposta è presente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:6350419:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:4119375:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:9157018:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:15G00201:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:1746556:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:097G0178:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:092G0131:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "La formulazione «prima che scada il termine» è ridondante e il testo parla di prescrizione in un anno. Meglio: «Entro quanto tempo si prescrive il diritto del lavoratore alla prestazione del Fondo di garanzia?».",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:14G00101:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:5592962:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:007G0217:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:7754567:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:4619668:p1:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "La domanda chiede un'informazione precisa (i nomi dei compagni), quindi è una domanda_specifica, non generica. Il passaggio risponde: Fidelio, Olivia, Gabriel e Billy.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2950225:p4:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:482223:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:1732038:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:3941783:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:916250:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:7482163:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:24G00070:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:000G0356:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:094G0730:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:8702939:p22:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:542729:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:5323977:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2796892:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:6459678:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "generica"
+   ],
+   "nota": "La query non cita la competizione (Coppa UEFA di calcio a 5 2017-2018). La restrizione per il Kosovo si applica a molte competizioni UEFA e ha più passaggi pertinenti. Aggiungere il riferimento al torneo.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:686320:p1:1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "generica",
+    "innaturale"
+   ],
+   "nota": "Query vaga («attrice hollywoodiana», «western spaghetti 1967») e con refuso («spaghettti»): non identifica la biografia di Anne Baxter e un motore di ricerca restituirebbe soprattutto pagine di film. Servirebbe almeno il nome dell'attrice o del film.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:098G0101:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:1587127:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2004127:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:493465:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:095G0237:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:17G00130:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:7726766:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio è la pagina pertinente dell'album, ma il testo mostrato non contiene la tracklist completa, solo l'introduzione e i crediti. Rimuovere «tracklist completa» oppure usare un passaggio con l'elenco dei brani.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:5458561:p2:1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Napaeozapus insignis non è descritto come «topo muschiato» nel passaggio; i topi muschiati (Ondatra) sono un'altra specie. Il passaggio riguarda la distribuzione di una specie diversa, quindi non è un risultato pertinente.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:2218865:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:3814698:p0:1": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Chiede un'informazione precisa su una specie precisa, quindi è più una domanda_specifica che generica. Il passaggio risponde: Congo e Angola.",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:wiki:3207064:p2:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:011G0098:p9:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  },
+  "A:normattiva:097G0178:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:10:25.687204+00:00"
+  }
+ }
+}

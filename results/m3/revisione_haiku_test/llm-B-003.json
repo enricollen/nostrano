@@ -1,0 +1,230 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T17:31:17.523603+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende alla lettera l'annotazione di abrogazione presente nel passaggio, con un passo di ragionamento minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è corretta per la funzione di sicurezza portuale (svolge 'esclusivamente' la funzione di punto di contatto). La spiegazione però estende il divieto a qualsiasi compito o mansione operativa nella struttura portuale, mentre il testo limita solo la funzione di sicurezza e l'incaricato è pur sempre personale dipendente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il testo non indica alcun obiettivo nascosto: dice che Schol fu sostituito dopo il richiamo di Hitler e che in Occidente si evitava la violenza aperta per non esacerbare l'opinione pubblica. La 'politica più repressiva e meno visibile' è un'attribuzione non presente nel passaggio, quindi la domanda non è risolvibile dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio è un criterio direttivo per decreti delegati da emanare entro il 30 settembre 1976, non una norma in vigore. La risposta presenta come regola vigente una direttiva di delega; andrebbe precisato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta quasi letterale all'ultimo periodo del comma sul riconoscimento. Il 'Sì' iniziale non risponde bene alla forma 'o solo alla fine?'; sarebbe meglio 'Solo alla fine, dopo la valutazione di tutti gli elaborati'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice che nelle categorie 'non vi è propriamente una gerarchia', formulazione letterale della risposta. La spiegazione va oltre affermando che il sindaco non è inferiore per rango al parlamentare, mentre il testo è più cauto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta ricalca la frase 'l'Ufficio centrale indica all'autorità richiedente lo Stato membro da cui provengono le informazioni'. La domanda riformula la condizione, ma il passo di ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta ricalca il comma 5 (firma di ingegnere iscritto all'albo). Il passo di ragionamento è minimo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta si ricava da una sola parola ('seconda trasposizione cinematografica'). Domanda molto semplice e poco ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il calcolo (87 meno 1, cioè 86) è corretto, ma il passaggio dice solo che la stagione 2019-2020 era sponsorizzata AX Armani Exchange, non che lo sponsor sia stato introdotto in quella stagione. La domanda presuppone un'informazione non presente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il passaggio regola la consegna che l'abbonato fa in proprio presso il locale del servizio, cioè il deposito dei documenti. Non disciplina la ricezione a domicilio tramite corriere. La risposta e la spiegazione estendono la norma a un caso non previsto; la risposta corretta è che il testo non regola questo caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:31:17.523603+00:00"
+  }
+ }
+}

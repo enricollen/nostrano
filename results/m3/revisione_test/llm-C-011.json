@@ -1,0 +1,216 @@
+{
+ "batch": "llm-C-011",
+ "esportato": "2026-11-27T16:18:46.096999+00:00",
+ "valutazioni": {
+  "C:normattiva:093G0591:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:16G00215:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «ne» non si risolve con la conversazione: il Comitato tecnico non è mai stato nominato (il turno 1 parla dei piani). La riscrittura aggiunge il Comitato. Risposta e turno 3 corretti.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la domanda («poterli spostare») nel contesto riguarda il personale richiamato, ma la riscrittura parla dei vincitori dei concorsi, un soggetto diverso e mai introdotto. Il cambio di argomento è innaturale. Riscrivere con soggetto coerente o cambiare turno.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:2796892:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «dopo le dimissioni» non ha antecedente: nessuno si è dimesso nella conversazione. La riscrittura introduce da sola Bartolomeo Suawe e la sede di Camin. Il passaggio non dice nemmeno che Giovanni Federico gli sia succeduto direttamente. Anche «collaboratore finale» del turno 3 è vago.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:2337402:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 la domanda chiede il «termine ultimo», che per il passaggio è l'inclusione nel Vangelo di Giovanni. La riscrittura lo cambia in un evento che aiuta a datare «prima del 70 d.C.», con la risposta già incorporata. La risposta (distruzione della Piscina di Betesda) è un indizio di datazione, non il termine ultimo.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:011G0098:12-16": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 2 dice che le convenzioni OIL «devono essere ratificate». Il passaggio le presenta come elementi da verificare (se il Paese le ha ratificate e attuate), non come obbligo. Per il resto la voce regge.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:2684001:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:505717:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 1 mantiene «questa struttura bizantina» senza nominare la Piccola Santa Sofia, quindi non è autosufficiente. Nel turno 2 «quei due elementi architettonici» non ha antecedente nella conversazione (portico e madrasa compaiono solo nella riscrittura).",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:6350419:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:20G00136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 la domanda parla di «scarti» in generale, ma la riscrittura restringe ai RAEE da fotovoltaico. Nel turno 3 «Cosa succede se non si corregge tutto in tempo?» segue una conversazione sul fotovoltaico, mentre la riscrittura salta allo statuto dei sistemi collettivi (art. 10, comma 8-bis) senza alcun aggancio.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:5312763:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «in quella stagione» rimanda al 2011, appena discusso (turno 2). La riscrittura usa invece la stagione 2014 di Division 1. Il miglior marcatore del 2011 non è nel passaggio, quindi la risposta (Mijaljevic, 20 gol) vale per un'altra stagione.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:076U0614:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «gli altri» è ambiguo: dopo i vini aromatizzati ci si aspetterebbe «gli altri contrassegni». La riscrittura introduce da sola l'esclusione dell'aceto. Nel turno 3 «controlli fisici» è vago. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:24G00226:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 «lì» rimanda agli uffici appena citati (quelli del 2027), ma la riscrittura parla della procura presso il tribunale ordinario, cioè degli uffici del turno 1. La riscrittura non ha il significato della domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:16G00119:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 l'utente chiede di chi lavora nelle scuole, ma la riscrittura chiede quale categoria scolastica ha l'ingresso gratuito, quindi rovescia la domanda e introduce «gratuito». Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:092G0131:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:1041896:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:095G0520:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:normattiva:011G0108:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta del turno 1 è incompleta: cita solo il requisito del 50% del fatturato e omette il rapporto di subfornitura con committenti ammesse all'amministrazione straordinaria dal 1° luglio 2008 e la definizione di piccola impresa.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:5243003:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  },
+  "C:wiki:9673388:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «la sua brigata» rimanda a Bagnold (turno 1), ma la riscrittura parla della brigata di Orde Wingate, una persona mai nominata nella conversazione. Il significato non coincide.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:18:46.096999+00:00"
+  }
+ }
+}

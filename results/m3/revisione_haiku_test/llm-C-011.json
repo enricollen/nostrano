@@ -1,0 +1,219 @@
+{
+ "batch": "llm-C-011",
+ "esportato": "2026-11-27T17:49:14.416204+00:00",
+ "valutazioni": {
+  "C:normattiva:093G0591:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:16G00215:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 2 'ne' non ha un antecedente chiaro nel turno 1, che parla dei piani; il Comitato tecnico compare solo nel passaggio P2. Esplicitare: 'Chi presiede il Comitato tecnico che elabora i piani di gestione?'. Il turno 1 risponde anche con il decreto, più del necessario.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 2 il pronome 'li' rimanda al personale richiamato del turno 1, ma la risposta riguarda i vincitori dei concorsi (P2): il cambio di soggetto non è segnalato. Correzione: 'E per i vincitori dei concorsi quanti anni di servizio servono prima di poterli trasferire fuori regione?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:2796892:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Al turno 2 'il suo posto' e 'dimissioni' non hanno antecedente nel turno 1, che parla di istruzione. Al turno 3 'fedele collaboratore finale' è una formulazione innaturale: 'il suo collaboratore più fidato' o simile.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:2337402:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il testo indica come termine ultimo della composizione l'inclusione nel Vangelo di Giovanni; il 70 d.C. è il riferimento per la datazione ('prima o poco dopo quella data'), non il termine ultimo. La riscrittura 'prima del 70' non corrisponde al testo e la risposta non risponde alla domanda. Correzione: domanda 'Quale evento storico permette di datare la composizione di questa fonte?'; risposta: la distruzione della Piscina di Betesda da parte dei Romani nel 70.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:011G0098:12-16": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 è incompleta: omette le aree per la protezione di ecosistemi o specie rari (lettera d) e l'eccezione 'a meno che non venga dimostrato'. Al turno 2 la risposta riassume le otto convenzioni OIL in quattro temi: accettabile come sintesi, ma andrebbe dichiarata come tale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:2684001:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 'la protagonista' è ambiguo, perché il protagonista del racconto è Gabriel. Scrivere 'Gretta' o 'la moglie di Gabriel'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:505717:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Al turno 2 'quei due elementi architettonici' (portico e madrasa) non sono nominati nei turni precedenti; al turno 3 'struttura scolastica' compare senza antecedente. Inoltre la domanda chiede 'chi occupa', ma la riscrittura chiede 'cosa si trova', mentre la risposta indica persone. Correzione: 'Chi occupa attualmente le celle della madrasa?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:6350419:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Alla domanda 'cosa gestisce esattamente' la risposta omette le eccezioni del testo: l'obbligo scolastico, i requisiti per il rilascio dei diplomi e i regimi pensionistici degli insegnanti restano a livello federale. Correzione: 'Gestisce l'istruzione dalla scuola dell'infanzia all'università, comprese le borse di studio; restano federali l'obbligo scolastico, i requisiti dei diplomi e le pensioni degli insegnanti.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:20G00136:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 3 'se non si corregge tutto in tempo' non ha un riferimento chiaro nel contesto (il turno 2 parla di finanziamento dei RAEE da fotovoltaico) e il cambio di argomento non è segnalato. Correzione: 'Cosa succede ai sistemi collettivi che non adeguano lo statuto in tempo?'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:5312763:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Al turno 3 'in quella stagione' riprende il 2011 del turno 2, ma la riscrittura e la risposta riguardano il 2014. Il testo non indica il capocannoniere del 2011. Correzione: 'E quante reti segnò il miglior marcatore nella stagione 2014?', con risposta Luka Mijaljevic, 20 reti in 26 partite.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:076U0614:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:24G00226:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 2 la risposta elenca solo alcuni uffici e omette la Procura per i minorenni, la Procura generale presso la corte d'appello e la Procura generale presso la Cassazione, che il comma 5 include nell'obbligo dal 2027. La domanda chiede 'dove', quindi la lista è fuorviante. Correzione: elencare tutti gli uffici delle lettere a)-h) del comma 5.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:16G00119:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:092G0131:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 3 la risposta afferma che il pagamento 'non è cumulabile' con integrazione salariale e indennità di mobilità, ma il testo prevede la non cumulabilità 'fino a concorrenza degli importi' e limita l'indennità di mobilità ai tre mesi successivi alla risoluzione. Correzione: 'Non è cumulabile, fino a concorrenza degli importi, con l'integrazione salariale straordinaria fruita nel periodo e con l'indennità di mobilità nei tre mesi successivi alla risoluzione del rapporto.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:1041896:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:095G0520:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:normattiva:011G0108:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta al turno 1 è incompleta: il requisito del 50% del fatturato è corretto, ma mancano il rapporto di subfornitura ai sensi della legge 192/1998, la durata minima di cinque anni dell'operazione e l'ammissione delle committenti alla amministrazione straordinaria a partire dal 1° luglio 2008. Al turno 3 'si tengono conto' va corretto in 'si tiene conto'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:5243003:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Al turno 2 la risposta aggiunge che Amalia spegne il faro 'per causare l'annegamento del marito della rivale': il testo dice solo che si vendica spegnendo il faro durante la bufera, senza esplicitare l'intento. Correzione: 'Si vendica spegnendo il faro proprio mentre infuria una bufera in mare.'",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  },
+  "C:wiki:9673388:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Al turno 2 'la sua brigata' rimanda, per come è costruita la frase, al maggiore Bagnold del turno 1, mentre la riscrittura parla di Wingate, introdotto solo qui. Al turno 3 'quell'altra forza' compare senza antecedente, perché i Merrill's Marauders non sono mai nominati prima. Introdurre esplicitamente i soggetti nelle domande.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:49:14.416204+00:00"
+  }
+ }
+}

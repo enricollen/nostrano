@@ -1,0 +1,230 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T17:55:21.869405+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio riporta già esplicitamente cosa indossa il Sim quando esce al freddo: la domanda riprende direttamente quel fatto, senza richiedere un ragionamento sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio indica le imitazioni di alcune politiche, ma non dice che Jan Hooks imitasse le first lady. Gli anni 1986 e 1994 permettono comunque di calcolare circa otto anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La regola vale nei casi di comorbilità descritti dal passaggio, per le patologie considerate nella sperimentazione e quelle ulteriori; la query la estende a due diagnosi qualsiasi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che il padre svolse in seguito lo stesso ruolo del nonno, ma non afferma che lo abbia ereditato da lui.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Gli oggetti sono nominati direttamente nel passaggio come assegnati alla principessa; inoltre, la spiegazione sostiene erroneamente che non siano menzionati tra i doni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il passaggio dichiara direttamente l’ispirazione al concetto aborigeno del dreamtime; non dice però che sia l’ispirazione principale del cambio di stile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:9108768:p0",
+    "wiki:9091172:p0"
+   ],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il fatto che nessuna opera risulti pubblicata non consente di concludere che non esistano copie originali né che una biblioteca comunale non possa conservarle o prestarle.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il divieto riguarda le denominazioni lesive della presunzione di innocenza, non qualunque denominazione scandalosa; la risposta andrebbe limitata a quelle lesive.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio afferma esplicitamente che la laurea amplia le mansioni e ne elenca i nuovi ambiti: la risposta è una ripresa diretta, senza un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:55:21.869405+00:00"
+  }
+ }
+}

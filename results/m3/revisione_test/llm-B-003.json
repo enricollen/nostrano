@@ -1,0 +1,227 @@
+{
+ "batch": "llm-B-003",
+ "esportato": "2026-11-27T16:13:28.923477+00:00",
+ "valutazioni": {
+  "B:wiki:907415:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice alla lettera che l'assistente sociale spiega a Cuddy che è 'proprio il genere di donna più adatto all'adozione'. La query è una semplice ricerca di fatto, senza ragionamento, e 'implicazione' non è giustificata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:17G00071:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:1909081:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:094G0516:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il passaggio dice solo che la lettera a-bis è abrogata, quindi è quasi una lettura letterale. La query non è autonoma: non nomina né il decreto né l'organo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:007G0213:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:1442357:p4:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che Schol fu sostituito perché 'troppo umano'. La spiegazione lo lega alla politica di evitare violenza aperta nell'Europa occidentale, e quel collegamento è un'invenzione del generatore: il passaggio non lo afferma. 'Obiettivo strategico' è una forzatura.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:3471387:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:076U0249:p5:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio è una delega al Governo con criteri direttivi per istituire un doppio mercato della benzina, non una norma in vigore. La query al presente ('posso comprare') e la spiegazione ('il passaggio stabilisce') trattano la delega come diritto vigente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:090G0319:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "È una ricerca quasi letterale ('il riconoscimento deve essere fatto a conclusione dell'esame'). La domanda è alternativa ma la risposta inizia con 'Sì', incoerente. La query è generica mentre la norma riguarda solo i concorsi della Polizia di Stato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:9452778:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:276727:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:22G00083:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Quasi una lettura letterale del comma. La risposta è incompleta: il testo prevede anche che le condanne di cui al comma 1, lettera b) non siano trasmesse. Andrebbe aggiunto questo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:14G00043:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:098G0058:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:9086147:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La query non identifica il film ('questa pellicola') e non è autonoma. Il ragionamento è minimo (seconda trasposizione implica una precedente). 'Dramma' invece di 'commedia'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:9768487:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:9349571:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:wiki:8697300:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio non dice che lo sponsor AX Armani Exchange sia stato 'introdotto' in quella stagione, ma solo che la stagione è sponsorizzata così. Il calcolo 87-1=86 è corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il comma dice testualmente che gli avvisi servono 'per divulgare l'intenzione di bandire la gara e raccogliere utili elementi informativi'. È una ricerca di fatto senza inferenza, e la spiegazione dichiara una deduzione che non c'è.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  },
+  "B:normattiva:099G0343:p11:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo dice che gli abbonati consegnano in proprio i documenti presso il locale (deposito), non che li ritirano. La spiegazione parla di 'ritiro' e la query di 'buste' e consegna a casa: il collegamento è forzato e la conclusione è solo plausibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:13:28.923477+00:00"
+  }
+ }
+}

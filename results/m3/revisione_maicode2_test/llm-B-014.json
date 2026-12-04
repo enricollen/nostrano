@@ -1,0 +1,228 @@
+{
+ "batch": "llm-B-014",
+ "esportato": "2026-11-27T19:07:39.294947+00:00",
+ "valutazioni": {
+  "B:wiki:3471387:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio prova il contrasto tra assoluzione e rancore, ma non afferma esplicitamente che il re giudicasse Persano colpevole; sarebbe più preciso parlare di valutazione personale negativa o di sfiducia.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:005G0218:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:1163749:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:4449387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La durata inferiore a un anno è esplicitamente scritta nel passaggio; non è necessario alcun calcolo né un confronto ulteriore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:048U0334:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il moltiplicatore «venti volte» è riportato letteralmente. Si tratta di ricerca di un dato, non di un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:1732038:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:16G00119:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:004G0007:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:2548882:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La pubblicazione del 1912 è dell'anno di fondazione della Deutsche Bücherei, non dell'anno precedente alla fondazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:7757324:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio dice «prima società», non specifica che si trattasse necessariamente di squadre «registrate». Il riferimento alla registrazione va eliminato dalla spiegazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:24G00060:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:004G0066:p82:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:1800446:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il passaggio distingue dispositivi a bassa e alta potenza, non dispositivi adatte a correnti alte. Occorre sostituire «correnti molto alte» con «alte potenze».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:052U0438:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Si tratta di una somministrazione per completare programmi di riassestamento aziendale, non genericamente di lavori nelle fabbriche. Inoltre il carattere «extra» non è indicato e l'importo è riportato direttamente nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:8443465:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:011G0097:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:9804824:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio riguarda specificamente i livelli uterini di anandamide, non livelli ormonali in generale. Inoltre suggerisce un intervallo favorevole, ma non stabilisce una raccomandazione clinica concreta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:wiki:2684001:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo attribuisce la scelta sia all'età di 81 anni sia alla malattia, senza indicare un unico fattore principale; la risposta dovrebbe menzionarli entrambi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:093G0591:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  },
+  "B:normattiva:092G0136:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:07:39.294947+00:00"
+  }
+ }
+}

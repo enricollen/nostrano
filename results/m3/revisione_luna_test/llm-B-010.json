@@ -1,0 +1,224 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T17:56:14.642452+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La soggezione all’ATFM vale anche solo quando l’aeromobile opera o intende operare in spazi aerei o aeroporti in cui si applicano le misure; la risposta omette questa condizione e la spiegazione equipara il traffico generale al volo civile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "L’anno è esplicitato nel passaggio e basta individuarlo: non è un calcolo né un ragionamento effettivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riprende quasi letteralmente che la capitale fu occupata «quasi senza resistenza»; non richiede un passaggio di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "Il passaggio dice direttamente che Trappola e Fiuto si rivelano «più d’impaccio che di aiuto»: la query è una semplice ricerca di tale informazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è coerente con l’esclusione delle quinte nel 2018/2019, ma la spiegazione afferma erroneamente che una quinta nel 2019/2020 non rientra: l’esonero per le quinte decorre proprio da quell’anno, alle condizioni previste.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "Il passaggio consente di verificare che la sicura manuale soddisfa quel requisito, ma non basta a stabilire che il dispositivo rispetti tutti gli standard elencati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La soglia di più di dieci dipendenti è corretta, ma il testo si riferisce ai datori di lavoro non agricoli e a dipendenti; la query generalizza a qualunque impresa e parla di collaboratori.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La spiegazione è riportata direttamente nel passaggio: il trascinamento dipende dalla curvatura dello spazio-tempo, non da forze o coppie applicate. Non serve un ragionamento ulteriore.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:56:14.642452+00:00"
+  }
+ }
+}

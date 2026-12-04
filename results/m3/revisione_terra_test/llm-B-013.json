@@ -1,0 +1,260 @@
+{
+ "batch": "llm-B-013",
+ "esportato": "2026-11-27T18:07:45.627295+00:00",
+ "valutazioni": {
+  "B:normattiva:14G00174:p28:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il brano non riporta il divieto del comma 1 né afferma che le differenze siano consentite solo per i contratti precedenti alla data indicata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:090G0016:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Per l'Islanda è indicato un articolo diverso, ma il contenuto delle disposizioni non è riportato: non si può concludere che le regole sostanziali siano diverse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:071U0687:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La domanda non specifica che l'auto sia un automezzo di servizio di una rappresentanza diplomatica o di un ufficio consolare interessato dalla norma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:5229608:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Leonora non è la madre di Cinzia, ma ciò non esclude altri legami di sangue. La domanda dovrebbe chiedere se è la sua vera madre.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:1617099:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il motivo è già nel passo; inoltre il testo parla di templi dedicati, non della grandezza dei santuari.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:17G00212:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La data di applicazione è riportata letteralmente e non viene presentato un caso concreto. Si potrebbe chiedere di applicarla a un aggiornamento di un anno specifico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:7597731:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La maggioranza si deduce dalla percentuale, ma il dato è riferito al censimento del 2010: la domanda dovrebbe indicare quell'anno.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:095G0238:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Organizzare mercenari non precisa la finalità prevista dall'articolo 4; inoltre la risposta omette l'eccezione dell'articolo 5 e confonde punibilità e processo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:9293258:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "I 297 anni si calcolano sulle date dell'occupazione franca; il passo non precisa esplicitamente che i Lusignano abbiano governato per l'intero intervallo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:010G0108:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La quota del 25% riguarda gli immobili del patrimonio disponibile attribuiti ai sensi del decreto, non la vendita di un immobile qualsiasi dell'ente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:493465:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La paura di nuove tassazioni come motivo della bocciatura è dichiarata direttamente nel passo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:9305421:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "L'appartenenza di write al data plane è esplicita; inoltre il passo usa Unix come esempio concettuale, non presenta la scrittura su file come operazione di rete.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:005G0085:p6:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La norma riguarda navi ro-ro da passeggeri, mentre la domanda parla di una nave ro-ro qualsiasi. Va precisato anche che i due metri sono un'altezza significativa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:17G00130:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Gli esercizi precedenti sono due, non tre; il terzo è quello in corso. Inoltre la verifica descritta riguarda gli aiuti de minimis, non qualunque piccolo sussidio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:5281304:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "La cinta è incompiuta, ma non segue che la singola torre fosse incompleta o non abbia mai funzionato per la difesa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:9820136:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "L'analisi trasversale della disuguaglianza di genere è dichiarata direttamente; il passo non la definisce necessariamente la tematica principale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:074U0393:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "La domanda generalizza: il passo riguarda specifici prodotti fabbricati senza licenza fiscale e la loro sottrazione all'accertamento o al pagamento dell'imposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:1911106:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La domanda chiede quando, ma la risposta indica cosa usare. Le condizioni sono già esplicite nel passo e non viene applicata la regola a un caso.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:normattiva:001G0230:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "L'esame riguarda l'accesso alla professione di trasportatore, non necessariamente la qualifica di autista. Il passo non stabilisce inoltre che il residente debba sostenere la prova a Trento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  },
+  "B:wiki:1580686:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il testo parla di un figlio e una figlia, non di più figlie; dice che la figlia fu selezionata per il crematorio, senza esplicitarne l'esito finale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:07:45.627295+00:00"
+  }
+ }
+}

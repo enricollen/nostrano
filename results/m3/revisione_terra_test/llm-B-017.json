@@ -1,0 +1,265 @@
+{
+ "batch": "llm-B-017",
+ "esportato": "2026-11-27T18:09:35.667027+00:00",
+ "valutazioni": {
+  "B:normattiva:048U0254:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "L'esempio è valido, ma il confronto trascura i figli inabili e, per i marittimi, gli importi sono minimi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:092G0131:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Non essere fallito non equivale a non essere assoggettabile alle procedure indicate. L'esecuzione può essere insufficiente anche solo in parte; la solvibilità non è un presupposto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:5459461:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:095G0405:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La certificazione non dimostra che l'altro motore sia già stato provato. La norma riguarda inoltre un esemplare singolo ed esclude le prove, non necessariamente ogni verifica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:7422242:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "I comportamenti sono indicati esplicitamente; la risposta trascura le sterzate per evitare i palloncini e la spiegazione inventa una causa principale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:2125674:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:012G0175:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "L'effetto dell'assenza di comunicazione è espresso direttamente. Il testo non afferma che la registrazione diventi definitivamente immodificabile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:9128553:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La somma conta le voci dei due cataloghi, ma non stabilisce il numero di stelle distinte: potrebbero esserci sovrapposizioni. La query dovrebbe chiedere la somma delle voci.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:009G0143:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta non sceglie la violazione formulata nella domanda. Il massimale maggiore riguarda l'omessa valutazione insieme alla mancata o inesatta relazione: 90.000 contro 60.000 euro.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:8733249:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il testo parla solo del catalogo ENIC e considera il film perduto; non dimostra che manchi da tutti gli archivi pubblici né che non esista alcuna copia.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:082U0883:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Si può chiedere l'utilizzo del contributo se la costruzione dell'altro fabbricato rurale era in corso all'epoca del sisma, non semplicemente iniziata prima.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:088G0076:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Mancano il tipo di prodotto e la condizione che i sacchetti non siano venduti singolarmente. La norma consente l'indicazione solo sull'imballaggio globale, non vieta di riportarla anche sui singoli pezzi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:2460329:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il destinatario dell'interpello per tributi provinciali è indicato alla lettera. Un tributo a carico della provincia non è necessariamente un tributo di sua competenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:1366617:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il motivo è già esplicito nel passaggio, che esclude un processo propagandistico, non necessariamente qualsiasi processo pubblico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:098G0451:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il passaggio non indica la pena prevista per il furto aggravato; non si può verificare la soglia richiesta dalla norma sulla sola base del testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:3591840:p15:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Il confronto riguarda la concezione, non la nascita, e i figli di Juan Cruz; non giustifica una regola generale per tutti gli ibridi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:096G0619:p16:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La domanda ripete la condizione generale e chiede il parametro espresso direttamente nel testo, senza applicarlo a un caso concreto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:153230:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "La sede a Mosca e il cosmodromo in Kazakistan sono indicati direttamente, ma il passaggio non specifica il Paese in cui si trova Mosca.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il rapporto tra incidenza, resistenza e velocità è già esplicito. La domanda lo presenta inoltre come inevitabile, mentre il testo parla di uno svantaggio comune e generale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  },
+  "B:normattiva:099G0567:p90:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "La possibilità di sostituzione con buoni in euro è esplicita. Il testo prevede che il ministro possa definirla con decreto su richiesta, non che la sostituzione avvenga automaticamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:09:35.667027+00:00"
+  }
+ }
+}

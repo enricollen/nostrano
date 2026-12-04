@@ -1,0 +1,223 @@
+{
+ "batch": "llm-B-005",
+ "esportato": "2026-11-27T20:15:47.550568+00:00",
+ "valutazioni": {
+  "B:wiki:4153293:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è contenuta alla lettera nel passaggio (\"quando fa freddo e il tuo Sim esce di casa cambierà look sfoderando quello previsto per 'Abiti per l'aria aperta'\"); il rimando al caso richiesto è quasi privo di ragionamento articolato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:22G00083:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:9652832:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:8082144:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:25G00098:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La regola (livello di sostegno = quello più elevato) è esplicitata nel passaggio; la query è sostanzialmente una riformulazione diretta dello scenario, non un ragionamento aggiuntivo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:686320:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "L'aritmetica 2+1+1+1+1=6 dipende dall'interpretazione che 'Castellana e FGC Noicattaro hanno scontato 1 punto ... per una rinuncia' significhi un punto per ciascuna delle due squadre (due punti); una lettura congiunta dei due team darebbe invece 5 punti. Regolabilità della voce con chiarimento dell'interpretazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:1327600:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta (specchio e anello) è esplicitamente esposta nel passaggio ('Alla giovane principessa vengono assegnati lo specchio e l'anello'); la spiegazione aggiunge un passaggio di esclusione non necessario e imprecisato (lo specchio e l'anello compaiono esplicitamente come doni).",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:4918473:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:9098161:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Contare le legislature XII, XIII e XIV non è un vero calcolo: è un semplice elenco enumerabile (nessuno dei valori è derivato); la spiegazione parla di 'sommando' e di 'mandati' in modo non pertinente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:1617099:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:7030422:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:3981658:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "inventato"
+   ],
+   "nota": "Il passaggio afferma solo che nessuna sua opera è pubblicata e che molti scrittori la laudatarono: non menziona biblioteche, prestiti o copie originali di nessun tipo. L'inferenza 'un archivio pubblico non può conservarne copie ufficiali' è inventata dal generatore e non è sostenuta dal testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:000G0356:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:722216:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:001G0490:p8:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La fonte dice che il notaio 'è affiancato da un esperto che rende apposita perizia'; il generatore recita 'tecnico specializzato', un leggero ampliamento (esperto ≠ tecnico specializzato), ma la risposta resta sostanzialmente corretta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:091G0048:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:5646488:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La somma 4 anni dipende dal conteggio inclusivo di Ragusa 1762-64 (3 anni: 1762, 1763, 1764); se si conteggia lo span, il totale sarebbe 3 anni. Interpretazione difendibile ma non esclusiva.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:normattiva:21G00199:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  },
+  "B:wiki:683797:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:15:47.550568+00:00"
+  }
+ }
+}

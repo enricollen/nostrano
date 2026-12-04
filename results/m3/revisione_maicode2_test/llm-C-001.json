@@ -1,0 +1,226 @@
+{
+ "batch": "llm-C-001",
+ "esportato": "2026-11-27T19:11:34.717742+00:00",
+ "valutazioni": {
+  "C:wiki:5872390:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Lui» e il sopravvissuto non sono stati introdotti nella conversazione. La riscrittura del turno 3 aggiunge inoltre che il personaggio si sia salvato dalla cucina, mentre il passaggio non stabilisce questa sequenza.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:098G0382:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Le proposte del turno 2 e il verbale del turno 3 non hanno antecedenti nella conversazione. Le riscritture introducono contesti procedurali mancanti nelle domande.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:086U0008:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Il turno 2, nel contesto, dovrebbe riferirsi alla pistola del turno 1, ma riscrittura e risposta trattano invece l'arma dei reparti speciali. Inoltre il limite minimo della canna viene presentato come se fosse massimo.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 «quelle» non ha antecedente: le spese di missione non erano state menzionate. La riscrittura aggiunge interamente questo riferimento.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:011G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il criterio di classificazione del rischio del turno 2 non deriva dal turno precedente. La riscrittura aggiunge sia l'oggetto del decreto sia il criterio di rischio, assenti nella domanda.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:2405549:14-15": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Quella nuova sala» non è stata presentata nella conversazione. La riscrittura introduce la nuova sede di piazza Cappuccini senza alcun antecedente contestuale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:4216792:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:099G0567:49-90": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "I buoni postali del turno 2 non sono collegati al tema delle graduatorie del turno 1; anche il turno 3 introduce un tema nuovo senza un ponte dialogico naturale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:094G0516:8-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 introduce direttori e uffici soppressi senza antecedenti. Nel turno 3 la domanda chiede un totale numerico, mentre riscrittura e risposta descrivono soltanto la composizione dell'organico.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "La prima domanda, in particolare «queste cose sul asfalto», è formulata in modo colloquiale e poco naturale, pur restando comprensibile grazie alla riscrittura.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:575313:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Il turno successivo» non è stato menzionato nella conversazione: la discussione precedente riguardava solo l'affiliazione alla FIFA. La riscrittura aggiunge le qualificazioni al mondiale in Qatar.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:095G0011:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:1366617:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "«Quelle formazioni» è plurale e non ha antecedenti: prima è stata discussa soltanto l'isola di Thompson. La riscrittura aggiunge anche i Chimneys, non menzionati nella conversazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:24G00060:6-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 non sono state introdotte né somme dovute né penali, pur essendo necessari per interpretare la domanda. La riscrittura aggiunge l'Agenzia e il mancato versamento.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:083U0230:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "«Questi costi» non ha antecedente nel turno 1, che tratta una scadenza relativa alle assunzioni. Anche il cambiamento dell'organico del turno 3 è introdotto senza continuità contestuale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  },
+  "C:normattiva:007G0217:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La riscrittura restringe impropriamente la soglia ai veicoli non assicurati e la risposta la generalizza. Il testo la prevede nel caso della lettera a), oltre 500 euro e solo per la parte eccedente, in presenza di danni gravi alla persona.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:11:34.717742+00:00"
+  }
+ }
+}

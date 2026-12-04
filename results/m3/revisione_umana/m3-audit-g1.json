@@ -1,0 +1,395 @@
+{
+ "batch": "m3-audit-g1",
+ "esportato": "2026-11-27T16:45:02.523Z",
+ "valutazioni": {
+  "A:wiki:9086147:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "negativi_validi": [],
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:31:27.209Z"
+  },
+  "A:normattiva:007G0213:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:31:43.003Z"
+  },
+  "A:normattiva:090G0069:p10:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:32:03.453Z"
+  },
+  "A:normattiva:24G00226:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:32:16.905Z"
+  },
+  "A:wiki:476598:p0:0": {
+   "voto": "accettabile",
+   "motivi": [],
+   "nota": "Il testo principale spiega come l'encoder relativo non legga direttamente la posizione istantanea e come si possa ricavare la posizione assoluta tramite conteggio e riferimento iniziale, ma manca la definizione/descrizione diretta dell'encoder assoluto vero e proprio, che è invece nel paragrafo p1 mancante",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:32:54.762Z"
+  },
+  "A:wiki:2238409:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:33:07.339Z"
+  },
+  "A:wiki:32666:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:33:24.253Z"
+  },
+  "A:wiki:9176811:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:33:35.967Z"
+  },
+  "A:wiki:6640824:p3:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:33:48.307Z"
+  },
+  "A:wiki:4449387:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:33:59.175Z"
+  },
+  "A:wiki:4577970:p0:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:34:08.939Z"
+  },
+  "A:wiki:1979331:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:34:38.747Z"
+  },
+  "A:wiki:4561593:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:34:50.217Z"
+  },
+  "A:wiki:3857547:p1:1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:35:04.646Z"
+  },
+  "A:wiki:3414677:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "A",
+   "aggiornato": "2026-11-27T16:35:19.025Z"
+  },
+  "B:wiki:1092205:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:35:35.307Z"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:35:48.837Z"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:36:03.741Z"
+  },
+  "B:wiki:907415:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:36:16.733Z"
+  },
+  "B:wiki:2950225:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:36:27.813Z"
+  },
+  "B:normattiva:24G00060:p29:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:36:39.523Z"
+  },
+  "B:normattiva:093G0329:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:36:49.389Z"
+  },
+  "B:wiki:1366617:p4:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:37:01.514Z"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:37:20.211Z"
+  },
+  "B:wiki:3183032:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "negativi_validi": [
+    "wiki:3183032:p0"
+   ],
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:37:51.729Z"
+  },
+  "B:wiki:3980423:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:38:03.825Z"
+  },
+  "B:wiki:3054293:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:38:16.249Z"
+  },
+  "B:wiki:2921269:p0:0": {
+   "voto": "accettabile",
+   "motivi": [],
+   "nota": "Il calcolo 2009 - 2006 = 3 anni è coerente con i dati del testo, ma l'aggiunta \"e mezzo\" non è ricavabile dal passaggio perché non viene indicato in che mese del 2006 ha iniziato a lavorare; inoltre la spiegazione fa un giro inutile sulla data di nascita",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:38:37.611Z"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:39:02.416Z"
+  },
+  "B:wiki:9671776:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:39:27.783Z"
+  },
+  "B:wiki:1167493:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:39:39.589Z"
+  },
+  "B:normattiva:090G0184:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:39:51.737Z"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:40:02.839Z"
+  },
+  "B:wiki:907415:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:40:13.681Z"
+  },
+  "B:wiki:1167493:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "aggiornato": "2026-11-27T16:40:38.518Z"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:40:52.755Z"
+  },
+  "C:wiki:1594863:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:02.381Z"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:12.139Z"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:21.175Z"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:29.633Z"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:43.943Z"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:41:53.543Z"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:03.777Z"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:13.967Z"
+  },
+  "C:wiki:5872390:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:20.643Z"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:28.499Z"
+  },
+  "C:normattiva:14G00174:1-14": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:45.653Z"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:42:53.761Z"
+  },
+  "C:wiki:6093357:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:43:02.100Z"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:43:10.817Z"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:43:19.439Z"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:43:33.763Z"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:43:47.681Z"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "accettabile",
+   "motivi": [],
+   "nota": "T1 e T3 sono coerenti con i testi: T1 indica l'Istituto Universitario Europeo di Firenze in P1 e T3 riporta il ruolo di vicepresidente della commissione ITRE nella IX legislatura in P2. T2 è coerente con il testo P2, ma l'uso del presente «siede ora» su dati del 2019 senza verifica temporale attuale la rende meno precisa sul presente rispetto a una formulazione ancorata al testo",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:44:12.741Z"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "aggiornato": "2026-11-27T16:44:20.541Z"
+  }
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "batch": "llm-C-011",
+ "esportato": "2026-11-27T18:14:26.341426+00:00",
+ "valutazioni": {
+  "C:normattiva:093G0591:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 la riscrittura omette il riferimento alle copie e rende la domanda più generica.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:16G00215:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 il Comitato tecnico non è stato introdotto: «ne» non permette di capire che si chieda del suo presidente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:085U0019:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «li» richiama il personale richiamato, non i vincitori di concorso mai menzionati. Inoltre la proroga del turno 1 richiede anche il permanere della vacanza in organico.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:2796892:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 Suawe e le sue dimissioni non sono stati introdotti; la risposta sembra inoltre attribuire a Suawe il figlio di Filippo. Anche il referente del turno 3 è ambiguo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:2337402:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano la fonte. Nel turno 3 la distruzione della piscina aiuta a datarla, ma il termine ultimo indicato è l'inclusione nel Vangelo di Giovanni; il passo ammette anche una data poco successiva al 70.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:011G0098:12-16": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Le prime due risposte omettono categorie importanti e le eccezioni ai divieti; il passo non afferma inoltre che tutte le convenzioni elencate debbano necessariamente essere ratificate.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:2684001:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Gretta non è stata introdotta prima di «lei»; le riscritture non identificano il film e l'ultima non precisa che il luogo è Dublino.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:505717:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il primo turno parla di «questa struttura» senza identificarla; nel secondo non sono stati menzionati i due elementi. Le riscritture successive non nominano la Piccola Santa Sofia.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:6350419:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 3 sarebbe opportuno precisare che alcune competenze sull'istruzione restano federali.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:20G00136:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 restringe senza motivo i RAEE alle apparecchiature fotovoltaiche; nel turno 3 non sono stati introdotti né lo statuto né le osservazioni dei ministeri.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:5312763:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel turno 3 «quella stagione» indica il 2011, mentre riscrittura e risposta riguardano il 2014.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:076U0614:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 l'esclusione dell'aceto non è ricavabile dalla conversazione e la risposta non copre tutti gli altri liquidi. Nel turno 3 non è stato introdotto il controllo della capacità.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:24G00226:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La risposta del turno 2 omette diverse procure. Nel turno 3 «lì» segue gli uffici del 2027, ma la riscrittura sceglie la procura ordinaria del turno 1. Anche la prima risposta omette le eccezioni transitorie.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:16G00119:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 la riscrittura presume l'ingresso gratuito per i docenti, ma il frammento non esplicita il beneficio associato alla lettera h-bis; la risposta non chiarisce quale beneficio spetti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:092G0131:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La prima risposta omette che il datore deve essere non assoggettabile alle procedure indicate e non considera gli altri casi oltre al fallimento. Le riscritture successive non identificano il Fondo di garanzia.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:1041896:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture non identificano il contesto dei videogiochi isometrici e aggiungono restrizioni non presenti nelle domande, come il primato nel turno 2 e il 1985 nel turno 3.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:095G0520:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 non chiarisce che si chieda una modifica della dotazione organica; nel turno 3 le qualifiche non sono entrambe identificate e la riscrittura lascia indeterminata la struttura.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:normattiva:011G0108:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "La prima risposta omette requisiti essenziali, tra cui il rapporto di subfornitura e l'ammissione della committente alla procedura. Le riscritture successive non identificano adeguatamente la garanzia e i soggetti interessati.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:5243003:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Nel turno 2 non è chiaro quale verità scopra Amalia; la riscrittura introduce lo smascheramento da parte di Salvatore. Il passo non esplicita che lei intenda causarne l'annegamento.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  },
+  "C:wiki:9673388:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «sua» rimanda a Bagnold, non a Wingate, mai introdotto. Nel turno 3 non è identificabile la forza dei Merrill's Marauders.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:14:26.341426+00:00"
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "batch": "llm-B-010",
+ "esportato": "2026-11-27T19:05:24.021958+00:00",
+ "valutazioni": {
+  "B:normattiva:17G00212:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il traffico aereo generale non equivale necessariamente a «volo civile», e «missione normale» non chiarisce da solo il contesto. Correggere la spiegazione mantenendo il requisito del traffico generale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:8798701:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "L'anno 2019 è già esplicitato nel riferimento alla sfilata e non richiede un calcolo; la domanda si risolve con estrazione e collegamento temporale diretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:24G00216:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:8755177:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il risultato è corretto, ma «organizzò l'avanzata» nella spiegazione è improprio: il ritiro e la conseguente quasi assenza di resistenza favorirono l'occupazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:15955:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:6350419:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il totale di 124 deputati è scritto esplicitamente nello stesso passaggio, quindi non è necessario effettuare né reperire un calcolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:112828:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:3613905:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:4169823:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:1454224:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:15G00002:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:096G0457:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio disciplina l'irradiazione, non la definisce «sterilizzazione radiologica». Riformulare il caso come nuova irradiazione o secondo trattamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:17G00071:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La spiegazione cita erroneamente uno studente della quinta nel 2019/2020 come escluso, mentre proprio da quell'anno la disposizione si applica alle quinte. Per il 2018/2019 il «no» della risposta è invece corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:22G00077:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "La sicura manuale soddisfa soltanto il requisito sulla tipologia di sicura; il rispetto complessivo degli standard dipende anche da tutti gli altri requisiti minimi elencati.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:011G0097:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La distinzione è stabilita specificamente per i giocattoli, mentre la query parla genericamente di un articolo. Occorre precisare che il prodotto è un giocattolo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:3791263:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio descrive Cappa come mediano sinistro, non come attaccante. Il totale di 58 presenze è comunque corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:normattiva:093G0157:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:2950225:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:5744937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  },
+  "B:wiki:2928863:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:05:24.021958+00:00"
+  }
+ }
+}

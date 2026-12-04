@@ -1,0 +1,247 @@
+{
+ "batch": "llm-C-001",
+ "esportato": "2026-11-27T18:11:21.871140+00:00",
+ "valutazioni": {
+  "C:wiki:5872390:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Frank e il sopravvissuto non sono introdotti nella conversazione; la riscrittura del terzo turno colloca inoltre la fuga dalla cucina prima del rifugio dal tossicodipendente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:098G0382:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel secondo turno non sono state introdotte le proposte delle associazioni; le riscritture dei turni successivi non identificano il consiglio interessato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:086U0008:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Nel secondo turno «queste prescrizioni» resta irrisolto nella riscrittura. Nel primo, cauzione e malleveria sono previste nel passo per la libertà provvisoria, non esplicitamente per la scarcerazione per decorrenza dei termini.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il secondo turno sembra riferirsi alla pistola a impulsi, ma riscrittura e risposta passano senza preavviso a un'altra arma. La prima risposta omette anche il limite di durata della scarica.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il primo passo non indica quando entrano in vigore i trattati, ma solo quando ne decorre l'esecuzione. Nel secondo turno le spese di missione non sono state introdotte e la riscrittura le aggiunge arbitrariamente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:011G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel secondo turno i criteri di classificazione del rischio non sono stati introdotti; la riscrittura attribuisce arbitrariamente questo significato alla domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:2405549:14-15": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La «nuova sala» del secondo turno non è stata menzionata: non si può ricavare dal dialogo che sia il teatro di piazza Cappuccini.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:4216792:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il passo dice che Del Monte fu allievo di Salvatore Battaglia, ma non che questi fosse suo professore all'Università di Napoli.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:099G0567:49-90": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel secondo turno non sono stati introdotti i buoni postali: la riscrittura identifica arbitrariamente l'oggetto del rimborso anticipato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:094G0516:8-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "I capi degli uffici soppressi non sono identificabili con i direttori generali degli enti soppressi. Il terzo turno chiede un totale numerico, mentre la riscrittura chiede come si compone l'organico.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il primo turno parla di «queste cose» senza alcun antecedente: non è possibile dedurre che si tratti di piattaforme semoventi.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano la battaglia di Praga del 1794; la terza limita inoltre alle vittime polacche una domanda sulle perdite umane in generale.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:575313:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel secondo turno non è stato menzionato alcun turno precedente di qualificazione; la riscrittura introduce le qualificazioni al mondiale in Qatar senza base nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:095G0011:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il Comitato permanente delle politiche agroalimentari e forestali, necessario per renderle autosufficienti.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:1366617:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il passo non precisa che la dichiarazione fosse ufficiale o del 1929, né che avvenne durante la spedizione. Gli iceberg sono presentati dagli studiosi come spiegazione, non come fatto certo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:24G00060:6-14": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non identificano il contesto delle concessioni di gioco. Per il dimezzamento occorre pagare quanto eventualmente dovuto e la penale entro sette giorni dal ricevimento della contestazione.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "inventato"
+   ],
+   "nota": "Le riscritture dei turni 2 e 3 non nominano Morcelli; la seconda aggiunge lo studio del latino, non esplicitato dal passo.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:083U0230:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il passo non collega la vecchia data del 1º gennaio 1983 alle assunzioni. Nel secondo turno i costi della quiescenza anticipata non sono stati introdotti e la riscrittura li specifica arbitrariamente.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  },
+  "C:normattiva:007G0217:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il terzo turno attribuisce la soglia di 500 euro ai veicoli non assicurati, mentre il passo la prevede per un diverso caso e in presenza di danni gravi alla persona. Nel secondo turno il riferimento all'assicurazione come parte in giudizio non è esplicitato.",
+   "dataset": "C",
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:11:21.871140+00:00"
+  }
+ }
+}

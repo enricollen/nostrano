@@ -1,0 +1,218 @@
+{
+ "batch": "llm-C-006",
+ "esportato": "2026-11-27T17:47:13.085874+00:00",
+ "valutazioni": {
+  "C:normattiva:099G0432:5-9": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 riscrittura aggiunge una seconda domanda («cosa serve se l'attrezzatura non è per persone») assente nella domanda originale, che chiedeva solo come si segnalano gli accessori di sollevamento. Riscrittura da limitare a: «Come devono essere contrassegnati gli accessori di sollevamento?», e risposta da adeguare di conseguenza.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:098G0058:3-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Il turno 3 usa «file» per i documenti del progetto, termine poco naturale in un testo amministrativo. La riscrittura è corretta («documenti del progetto definitivo»); la domanda originale andrebbe corretta di conseguenza.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:15G00002:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 2 risponde «secondo le modalità indicate», che rimanda a allegati non presenti nel passaggio. Il turno 3 indica la società solo per rinvio all'art. 1, comma 306, della legge 228/2012, senza nominarla: corretto ma poco informativo.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:098G0101:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:099G0396:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:wiki:9420168:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:097G0178:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:012G0175:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 3 è corretto ma incompleto: mancano estremi dell'atto di nascita e cognome e nome del coniuge, presenti nel passaggio. La risposta va completata.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:083U0230:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 2 omette le eccezioni alla regola del divieto di nuove assunzioni (ottavo e quindicesimo comma, mobilità per riorganizzazione); la risposta va completata con «salvo le eccezioni previste».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:17G00130:2-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:21G00021:41-43": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il turno 3 aggiunge «definitivamente», non presente nel testo: il comma 4 prevede la revoca in caso di inosservanza reiterata. Eliminare l'avverbio. La sospensione iniziale (comma 3) è omessa, ma non è un errore.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:wiki:5646488:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 aggiunge «dopo essere tornato a Chiari», un presupposto non esplicito nel passaggio. Basterebbe «Dove morì Morcelli?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:wiki:1732038:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 è sgrammaticato («E per chi nutre segretamente amore la sua cugina?») e la riscrittura cambia il senso: chiede quale cadetto sia amato dalla cugina, mentre la domanda originale chiedeva di chi è segretamente innamorato Cyrano. La risposta corretta è Rossana, sua cugina. Riformulare come «Di chi è segretamente innamorato Cyrano?» con risposta «Di Rossana, sua cugina».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:097G0158:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 1 limita la soglia alle valute estere, mentre il testo dice «importo superiore a venti milioni di lire o al relativo controvalore», senza questa limitazione. Correggere la risposta.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:21G00019:15-31": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 2 è sbagliato: «settore vitivinicolo» non è nel testo. Il requisito è non svolgere attività economiche nella produzione e nel commercio dei materiali di moltiplicazione della vite e non essere dipendenti di ditte del settore. La risposta va riscritta su questi termini.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:24G00049:4-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 «E se sbaglio quella successiva?» non ha un antecedente chiaro, perché nel turno 1 non si parla di prove. Riformulare come «E se sbaglio la seconda prova?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:099G0432:1-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 «E quando si può fare diversamente?» non ha un antecedente nel turno 1, che riguarda la circolazione dei mezzi; la riscrittura cambia argomento. Il turno va collegato al sollevamento di persone, ad esempio «E per sollevare persone con mezzi non previsti?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:012G0175:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:004G0333:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il turno 1 non elenca i sei uffici ma dà solo gli estremi («dal supporto... alla gestione del personale»). Il turno 3 parla di «vecchio laboratorio», non presente nel testo, che indica il laboratorio di Roma previsto dal DM 12 agosto 1986, di livello non dirigenziale con sede a Roma.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  },
+  "C:normattiva:094G0688:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Il turno 2 chiede cosa fa «lui», cioè il comandante sul posto (OSC) citato nel turno 1, ma la riscrittura e la risposta passano al CSS. Riformulare come «Cosa fa il comandante sul posto appena assume il compito?»; risposta: si conforma alle direttive dell'I.M.R.C.C. o dell'M.R.S.C./U.C.G. delegato (comma 4). Il turno 3 andrebbe poi riallineato all'OSC.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:13.085874+00:00"
+  }
+ }
+}

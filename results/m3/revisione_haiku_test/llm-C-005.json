@@ -1,0 +1,209 @@
+{
+ "batch": "llm-C-005",
+ "esportato": "2026-11-27T17:47:26.918608+00:00",
+ "valutazioni": {
+  "C:wiki:3890089:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:9293258:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: l'origine da 'gastina' è presentata come ipotesi nel passaggio («secondo un'ipotesi»), non come certezza; la risposta va attenuata. Turno 2: «a Angastina» va corretto in «ad Angastina». Turno 3: «pur essendo» introduce un contrasto che non esiste.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:26G00192:3-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta è un frammento («Del «Gruppo residui», …») non autonomo; andrebbe riformulata come «Il Gruppo residui, che svolge funzioni di supporto e consultive.»",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:2918752:4-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «quel legame ideologico» non ha antecedente, perché il turno 1 chiede solo della posizione del brano nell'album e non accenna all'ideologia. Il passaggio di argomento è brusco. Andrebbe ricollegato al turno precedente, ad esempio con «E chi ha notato l'aspetto ideologico del brano?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:20G00056:0-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:093G0329:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la domanda chiede «per quante volte» si può rinnovare, ma la riscrittura chiede «per quanto tempo». Va corretta in «Quante volte può essere rinnovata la licenza di attingimento secondo le nuove disposizioni?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:6501457:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:9157018:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:1442357:4-9": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta è vaga e non riporta il contenuto dell'iscrizione. Il passo è quello che inizia con «Spiavano i nostri passi…», sulla persecuzione degli ebrei; andrebbe indicato.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:091G0036:3-12": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:7993204:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 2: la riscrittura chiede cosa fu «aggiunto sopra la porta», ma nel passaggio il rosone sostituisce la finestra rotonda. Le due finestre laterali e le statue non sono sopra la porta. La risposta («Fu sostituita…») non ha soggetto e mescola elementi diversi. Correzione: riscrittura «Cosa fu fatto alla finestra sopra la porta principale tra il 1863 e il 1865?», risposta «Fu sostituita da un rosone».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:088G0076:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:5459461:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «l'ufficiale citato» presuppone una menzione precedente che nella conversazione non c'è. La riscrittura chiarisce il riferimento, ma la domanda originale sarebbe più naturale come «E quale opera ha dedicato a quell'ufficiale?».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:4709434:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:093G0157:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2 («Posso chiedere aiuto per la selezione dei candidati?») è una domanda autonoma, senza legame con il turno 1. Turno 3 («quelle con diritto di precedenza») non ha antecedente, perché il diritto di precedenza non è mai stato menzionato. I tre turni sembrano domande scollegate.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:5243003:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:099G0374:11-15": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 3 della domanda usa «gruppo di valutazione», termine assente nel testo. La riscrittura corregge correttamente con «comitato» (art. 7, comma 3), ma la domanda originale andrebbe allineata.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:095G0520:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:wiki:2684001:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura chiede «quanti Premi Oscar ha ricevuto», ma il film non ha vinto premi: ha ottenuto due candidature, come dice la risposta. Andrebbe riformulata come «Quante candidature agli Oscar 1988 ha ottenuto il film?». Errore minore: «ai Independent» va corretto in «agli Independent».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  },
+  "C:normattiva:011G0097:0-12": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:26.918608+00:00"
+  }
+ }
+}

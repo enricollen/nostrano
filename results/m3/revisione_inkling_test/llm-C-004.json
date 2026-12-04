@@ -1,0 +1,205 @@
+{
+ "batch": "llm-C-004",
+ "esportato": "2026-11-27T20:50:15.411149+00:00",
+ "valutazioni": {
+  "C:wiki:296442:5-8": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda chiede la 'causa principale' del triplicamento del debito, ma la risposta elenca quattro fattori: nel passaggio la recessione internazionale e la siccità locale colpiscono l'economia, mentre è esplicitamente il taglio degli alberi e la caduta del prezzo dello zucchero a produrre il triplicamento del debito. Correggere indicando le due cause citate specificamente per il debito.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:090G0225:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: il parere della regione è sentito dal Ministro prima della presentazione della domanda all'esame del CIPI, non dal CIPI stesso; la risposta confonde i soggetti.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:755488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:2004127:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:096G0389:1-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:098G0261:13-24": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:1732038:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 3: la riscrittura suggerisce che Cyrano si renda conto di essere amato (in realtà è Rossana a capire di amare lui), e la risposta descrive l'evento tragico (l'imboscata) che precede la rivelazione anziché il destino successivo alla rivelazione (la morte di Cyrano), come richiede la domanda nel contesto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:007G0217:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la risposta omette la condizione che la copertura assicurativa vale 'nei limiti in cui sussista la responsabilità civile dei conducenti'; aggiungere tale precisazione.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:1555199:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la riscrittura chiede la differenza tra idrarto ed emartro, ma la risposta si limita a 'si parla di emartro' (cioè con sangue) senza esplicitare che idrarto è puro accumulo d'acqua. Specifica: idrarto = accumulo d'acqua, emartro = presenza anche di sangue.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:096G0265:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:074U0393:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:729780:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:1454224:3-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: la risposta copre solo il movente economico (povero, entrate in calo) ed è una lieve inferenza ('debiti'); omette il movente politico/prestigio dell'Impero e della Casa d'Austria, dichiarato nel passaggio (l'unione con una ricca principessa in ascesa era di gradimento della Casa d'Austria).",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:098G0372:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:4169823:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: refuso nella risposta – 'Le Volpi di paluzione' invece di 'Le Volpi di palude' (termine errato, pur identificando il gruppo giusto).",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:804271:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:7993204:3-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura dice che le campane furono requisite 'tra il 1917 e il 1918', mentre il passaggio indica il periodo dal 29 marzo 1917 al 9 novembre 1917. La risposta (7 campane, eccettuate quella del 1818 e la piccola del 1734) è corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:wiki:2918752:1-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:17G00151:6-9": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  },
+  "C:normattiva:15G00148:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: nel testo il procuratore generale non dice espressamente di presiedere, ma 'compone' la Conferenza permanente nelle sedi non capoluogo nelle materie di sicurezza; la risposta 'oppure il procuratore generale' è plausibile ma non letterale. In alternativa correggere con 'presidente del tribunale' e aggiungere il riferimento alla sicurezza su richiesta del PG.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:50:15.411149+00:00"
+  }
+ }
+}

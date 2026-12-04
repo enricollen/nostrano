@@ -1,0 +1,221 @@
+{
+ "batch": "llm-C-010",
+ "esportato": "2026-11-27T18:00:41.798116+00:00",
+ "valutazioni": {
+  "C:normattiva:078U0641:4-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa alle proprietà dell’ENS, senza legame con il trasferimento delle funzioni chiesto al turno 1; il turno 3 cambia ancora argomento, dagli immobili al costo del trasferimento del personale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:010G0248:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:21G00021:43-63": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La domanda parla di falsificare un documento di trasporto, mentre la riscrittura chiede della sostituzione irregolare di un passaporto delle piante: non hanno lo stesso significato.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:8798701:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:048U0254:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La norma parla di un solo superstite, non di un unico erede; la riscrittura corregge il termine, ma modifica leggermente la formulazione della domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:099G0479:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La definizione riportata è incompleta: il passaggio esclude anche salvagente anulare e cintura di salvataggio e precisa che l’apparecchio conserva forma e caratteristiche.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:088G0351:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:2950225:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:076U0249:4-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dall’IVA sui film alle sanzioni per la benzina; il turno 3 introduce poi le regole di notifica, senza dipendere dai precedenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:6501457:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Dopo la domanda sul matrimonio, «subito dopo» non chiarisce che ci si riferisca alla laurea; la riscrittura introduce questo riferimento e cambia l’interpretazione della domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:17G00212:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "La conversazione è corretta e collegata, ma nel turno 2 c’è un errore grammaticale: «il errore» andrebbe corretto in «l’errore».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:090G0184:6-10": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 passa dal rimborso dei pasti alla festa patronale, senza dipendere dalla domanda precedente; il turno 3 torna alle missioni.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:32666:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "La domanda sugli ingredienti dei dolci non dipende da quella sulla vetta; anche la domanda sul casato introduce un argomento diverso.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:505717:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:079U0376:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La rateizzazione per le imprese danneggiate, chiesta al turno 2, non dipende dalla proroga dei termini per le cessioni di beni e servizi del turno 1.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:3309347:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:8382374:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La domanda sulle riprese non dipende da quella sull’interprete del padre adottivo: introduce un argomento nuovo.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:722216:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "La domanda sul sostituto non dipende da quella sui canali italiani. Inoltre Chris Noth e la sua squadra si alternano a quella di Goren; Goldblum sostituisce Noth più avanti, non entrambi sostituiscono D’Onofrio dopo il collasso.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:wiki:5345580:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "La domanda sulla miscela per far volare l’auto non dipende da quella sulla nazionalità e sul regista; anche la domanda sul libro cambia argomento rispetto al turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  },
+  "C:normattiva:096G0619:16-57": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "La domanda sulla segnaletica non dipende dall’adeguamento dell’indennizzo. Inoltre «obbligo» sostituito da «prescrizione» riguarda l’articolo 84, non l’articolo 83.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:41.798116+00:00"
+  }
+ }
+}

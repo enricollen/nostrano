@@ -1,0 +1,228 @@
+{
+ "batch": "llm-B-009",
+ "esportato": "2026-11-27T17:38:57.351114+00:00",
+ "valutazioni": {
+  "B:wiki:722216:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è corretta ma quasi letterale: il passaggio dice che, con il calo degli ascolti, Goldblum decide di lasciare la serie. Il collegamento è esplicito e non richiede un vero passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:007G0213:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice solo che l'informazione va ai soggetti interessati secondo il criterio della necessità di conoscere, da valutare caso per caso. Non dice che le ditte non legate al porto ne siano escluse, quindi il 'No' è un'inferenza non sostenuta. La spiegazione aggiunge il requisito 'coinvolto direttamente', che nel testo non compare. Correzione: dal testo non si può stabilire con certezza; dipende dalla valutazione dell'Autorità di sicurezza del porto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:6347254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:1442357:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma quasi letterale: il passaggio dice che la località doveva essere sufficientemente distante dalle zone abitate per non disturbare la popolazione locale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:4119375:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo dà il 23% per il carpinello e l'8,5% per il castagno, ma nessuna percentuale per il frassino, che è solo detto 'dominante'. Non si può quindi stabilire quale delle tre specie sia la più estesa, mentre la risposta confronta solo due specie. La domanda andrebbe riformulata sui soli dati disponibili.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:099G0541:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Il passaggio non data il decreto ministeriale al 2001, e la spiegazione suppone un'installazione nel 2001: sono presupposti non presenti nel testo. La risposta resta corretta, perché il regime vale solo fino al 31 dicembre 2000; conviene togliere il riferimento al 2001 dalla domanda.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:010G0248:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma letterale: il passaggio dice che la durata va stabilita in modo che vi sia coincidenza tra la vigenza della disciplina giuridica e quella economica. Inoltre la domanda sì/no ('è possibile?') non riceve una risposta esplicita 'no'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:093G0329:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il passaggio dice che installazione e manutenzione dei misuratori sono a spese del concessionario, ma solo su prescrizione dell'ufficio competente. La risposta 'Sì' omette questa condizione. Correzione: 'Sì, se l'ufficio competente lo prescrive, è a tuo carico'.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:4619668:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è nel testo, che dice che il dubbio più grande di Charlie sarà legato alla sparizione del padre. Il ragionamento richiesto è minimo: basta individuare la frase finale del passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:476598:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:091G0036:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma letterale: il passaggio dice che i soci hanno diritto di ottenere gratuitamente copia dei documenti depositati, tra cui il progetto di fusione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:095G0005:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:5771877:p8:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:3800452:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il 1714 è scritto esplicitamente nel passaggio ('duca di Joyeuse (1714)'), quindi il calcolo dai due anni è superfluo. Per un vero calcolo, la domanda dovrebbe basarsi solo sulla data della morte del padre e sul decennio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:1809517:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:3054293:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:17G00222:p472:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:099G0432:p9:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:wiki:3814698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  },
+  "B:normattiva:001G0305:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Risposta corretta ma letterale: il passaggio dice che gli inquadramenti comportano un incremento delle dotazioni organiche dell'amministrazione di destinazione. Il testo parla di personale della Presidenza del Consiglio, quindi 'trasferiti dal commissario' è una semplificazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:38:57.351114+00:00"
+  }
+ }
+}

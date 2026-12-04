@@ -1,0 +1,212 @@
+{
+ "batch": "llm-C-008",
+ "esportato": "2026-11-27T18:00:05.318983+00:00",
+ "valutazioni": {
+  "C:wiki:8755177:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:9259954:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:9673388:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il turno 3 non ha un antecedente chiaro nella conversazione; inoltre la riscrittura attribuisce a un generale il comando della forza, mentre il passaggio dice che Stilwell ne richiese il dispiegamento e che l'unità divenne nota come Merrill's Marauders.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:9817564:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 l'episodio e la relativa sanzione non sono stati introdotti nei turni precedenti; la domanda dovrebbe esplicitare l'incidente con il giornalista.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:2788776:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:21G00199:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 i dati statistici non sono stati introdotti prima; il turno 3 cambia nuovamente argomento senza un riferimento chiaro al turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:098G0302:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:096G0389:11-19": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:004G0007:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "L'elenco da consegnare non è stato menzionato nel turno 1, e nel turno 3 non è stato introdotto il documento irregolare a cui allude la domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:001G0305:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 3 la riscrittura inverte la direzione del passaggio: il personale transita dalla Presidenza del Consiglio all'Amministrazione civile dell'interno, non da quest'ultima.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:9293258:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il giovane turco e il suo arresto non sono stati introdotti prima del turno 2; la domanda dovrebbe specificare a chi si riferisce «lo».",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:1971925:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:14G00050:0-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "non_dipendente"
+   ],
+   "nota": "Il passaggio non dice che i programmi pubblici di vaccinazione siano obbligatori e precisa che l'esclusione vale salvo il capo IV. Inoltre il turno 2 introduce le statistiche senza un legame con la conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:011G0097:12-18": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta"
+   ],
+   "nota": "Il vincolo per l'organismo di valutazione non è introdotto nel turno precedente; inoltre la risposta sul posizionamento della marcatura omette la condizione che l'espositore sia stato inizialmente usato come imballaggio.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:normattiva:22G00083:2-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 le definizioni biometriche non sono state introdotte nei turni precedenti; il turno 3 cambia argomento senza un collegamento chiaro con il turno precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:493465:2-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:3054293:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:6093357:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Lo scontro a cinque del turno 2 non è stato menzionato nel turno precedente; la domanda dovrebbe specificare l'incontro.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:7605262:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  },
+  "C:wiki:2548882:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:00:05.318983+00:00"
+  }
+ }
+}

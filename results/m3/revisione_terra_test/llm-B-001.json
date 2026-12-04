@@ -1,0 +1,248 @@
+{
+ "batch": "llm-B-001",
+ "esportato": "2026-11-27T18:03:05.496972+00:00",
+ "valutazioni": {
+  "B:wiki:8312760:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:2238409:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato",
+    "ricerca"
+   ],
+   "nota": "Il testo dice che decide di avvelenarsi, non che muore. Inoltre la decisione è riportata esplicitamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:6198698:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:4136501:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La conclusione sui recensori è corretta, ma il testo non documenta la ricezione presso il pubblico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:005G0232:p47:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il divieto di rivalutazione riguarda gli effetti del comma 2, non riportato; dal brano non si può dedurre un'esenzione generale dalle multe.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:5592962:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:5421134:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "Il passaggio formula già la risposta e il motivo; inoltre presenta la conclusione come probabile, non certa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:004G0007:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Occorre precisare che vengono meno condizioni del rilascio e che restituzione e distruzione seguono la revoca; il divieto riguarda la circolazione di prova.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:482223:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "inventato"
+   ],
+   "nota": "Il testo menziona la traduzione e la fama dell'opera, ma non attribuisce a quella versione la sua celebrità nel Medioevo cristiano.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:001G0312:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La query non specifica che si tratta di servizi pubblici mediante apparecchi connessi alla rete pubblica, né che le specifiche riguardano le interfacce.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:3207064:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il motivo è già esplicito: Edwards non distrusse il furgone, che fu trovato dalla polizia. La risposta generica sulle prove non descrive la svista.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:090G0225:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La maggiorazione si applica al contributo richiesto; la query non chiarisce se questo coincida con l'anticipo né specifica il contesto del contributo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:133332:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "Il giudizio comparativo è già espresso da Bailey. La critica di Thomas non dimostra una maggiore flessibilità rispetto agli originali.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:2413322:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "tipo"
+   ],
+   "nota": "Senza la data dell'episodio nel 1862 poteva avere 13 o 14 anni. Il tipo sarebbe calcolo, non implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:14G00101:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa"
+   ],
+   "nota": "L'articolo associa direttamente ENAV all'organo indicato, senza richiedere un confronto. Inoltre riguarda la partecipazione dei rappresentanti propri di ENAV.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:5012219:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde"
+   ],
+   "nota": "La serie fantasy non è identificata: il brano menziona anche True Blood, con un personaggio descritto come fata. Occorre specificare C'era una volta o Gedeone.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:096G0667:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il testo richiede modalità che escludano conflitti o sovrapposizioni di interessi, ma non prescrive espressamente la separazione delle funzioni operative.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:normattiva:16G00254:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:261464:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato",
+    "travisa"
+   ],
+   "nota": "Il testo risponde già allo stesso scenario ipotetico; non dice che la specifica teoria etnica sia stata criticata e parla di importanza dei principi, non della loro validità.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  },
+  "B:wiki:1732038:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:03:05.496972+00:00"
+  }
+ }
+}

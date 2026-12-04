@@ -1,0 +1,227 @@
+{
+ "batch": "llm-C-003",
+ "esportato": "2026-11-27T19:10:55.670123+00:00",
+ "valutazioni": {
+  "C:normattiva:17G00222:110-472": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "I turni 2 e 3 introducono autonomamente temi del tutto nuovi (CONI e Invitalia); non vi sono riferimenti necessari al contesto precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:000G0356:2-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «lì» non individua nessuna disposizione sull'imposta di bollo: la riscrittura aggiunge un contesto assente dalla conversazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:8798701:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "La diagnosi è corretta, ma «durante un controllo medico a Parigi» non compare nel passaggio; basta rimuovere tale precisazione.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:095G0011:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:7581062:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 il gruppo e il pianista non sono stati introdotti. Inoltre «impiego permanente nel 1959» è inventato: il passaggio parla di una nomina che forniva entrate.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 parla di locazioni senza un antecedente e «quella normativa» è indefinito; la riscrittura identifica arbitrariamente gli alloggi eccedenti.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:2796892:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 «la coppia» è un riferimento non stabilito: Maria di Sassonia compare soltanto nella riscrittura, non nella conversazione precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:2125674:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:076U0249:5-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "La «relazione annuale» non è collegata all'IVA del turno precedente. Il turno 3 identifica arbitrariamente come trimestrale una «prima relazione periodica» mai introdotta.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il passaggio prevede informazioni da ufficiali che hanno o hanno avuto l'ufficiale alle proprie dipendenze, non informazioni fornite dai «sottoposti» dell'ufficiale.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:005G0232:127-130": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il regresso spetta a chi ha risarcito il danno, non al danneggiato risarcito. Inoltre vanno considerati anche gravità delle colpe e conseguenze, con ripartizione paritaria nel dubbio.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:8949931:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:098G0451:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Il passaggio indica requisiti per la concessione del servizio, non per ottenere la licenza di rimessa, che il soggetto deve già possedere.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:4561593:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 usa «lei» senza che una donna sia stata menzionata nella conversazione; la riscrittura introduce Takao e la donna misteriosa dal nulla.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:24G00128:5-13": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:2548882:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:071U0687:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "«Questi mezzi» rimanda all'autovettura di rappresentanza del turno 1, per la quale il carburante è a carico dell'utilizzatore, mentre risposta e riscrittura riguardano invece gli automezzi di servizio.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:wiki:4136501:0-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 «la creatura» non è stata identificata nella conversazione; la riscrittura aggiunge arbitrariamente che si tratta della strega raccontata dai cosacchi.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  },
+  "C:normattiva:17G00071:3-8": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Il turno 2 chiama «relativo» un decreto mai menzionato e la riscrittura introduce il sistema dei voucher senza che ciò sia comprensibile dal contesto precedente.",
+   "dataset": "C",
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:10:55.670123+00:00"
+  }
+ }
+}

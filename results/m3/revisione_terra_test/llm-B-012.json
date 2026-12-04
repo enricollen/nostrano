@@ -1,0 +1,251 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T18:06:36.212660+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'obbligo per le fustaie non esclude che valga anche per altri boschi; inoltre la martellata riguarda gli alberi destinati al taglio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Lo scomputo può essere parziale: realizzare le opere non esclude sempre il pagamento di una quota residua.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il testo riguarda diritti e prerogative, non lo status di ente riconosciuto; richiede inoltre il riconoscimento degli addebiti e fissa il termine in 60 giorni, non due mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La norma riguarda l'UNIDO e prevede che gli emolumenti siano considerati nel calcolo, ma non stabilisce che le imposte sugli altri redditi aumentino sempre.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La domanda ripropone le condizioni generali del testo e chiede un'informazione esplicitamente riportata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "inventato"
+   ],
+   "nota": "La relazione causale richiesta è già espressa nel passaggio; inoltre il testo non parla esplicitamente di matrimonio forzato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Il passaggio colloca la sede a Erbil, ma non specifica che si tratti della sede legale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "L'inizio è indicato tra il 1592 e il 1593: la stima è di circa 4–5 anni. Inoltre la query non identifica chiaramente quali strutture siano considerate.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La benzina è a carico di chi ha la disponibilità dell'auto, non necessariamente del guidatore; la risposta è anche formulata come una motivazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La query non precisa che l'elaborato insufficiente sia esaminato per primo. Occorre specificare l'ordine di valutazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "Il rinvio alla normativa per le elementari non ne espone il contenuto e non dimostra da solo che la verifica del reddito non sia necessaria.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "58 kg è la massa di ferro prevista nella prova di galleggiamento per 24 ore, non il peso massimo sostenibile.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "tipo"
+   ],
+   "nota": "L'UNESCO ha inserito la danza, non la maschera. La domanda richiede un calcolo: tra la creazione della maschera e il 2017 sono trascorsi circa 58–67 anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "I figli conviventi del coniuge sono equiparati, ma la domanda dell'assegno richiede anche gli altri requisiti, fra cui la presenza di almeno tre figli minori nella famiglia anagrafica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il termine di dieci anni vale se l'impresa è stata riconosciuta disastrata o gravemente danneggiata entro il 30 giugno 1979 secondo le leggi indicate; la query non precisa tale condizione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La scomparsa delle ostriche presso Königsbrück è già riportata esplicitamente; non occorre un passo di ragionamento.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:06:36.212660+00:00"
+  }
+ }
+}

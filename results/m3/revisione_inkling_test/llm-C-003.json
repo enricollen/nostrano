@@ -1,0 +1,194 @@
+{
+ "batch": "llm-C-003",
+ "esportato": "2026-11-27T20:52:08.500135+00:00",
+ "valutazioni": {
+  "C:normattiva:17G00222:110-472": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:000G0356:2-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1 tautologico: la risposta ('Viene eseguita automaticamente a seguito della presentazione del modello unico informatico') ripete la domanda invece di esplicitare la condizione temporale; contenuto corretto ma poco sfruttabile.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:8798701:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Turno 2: la risposta dice che il cancro al colon fu 'scoperto durante un controllo medico a Parigi'; il passaggio non menziona alcun controllo medico (i medici francesi 'scoprirono' il cancro). Dettaglio inventato non essenziale.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:095G0011:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:7581062:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura attribuisce 'un impiego permanente nel 1959', ma nel 1959 la Parlow fu nominata capo del College of Music della University of Western Ontario (che le fornì le entrate); l'impiego permanente è del 1941 a Toronto. La risposta è corretta, la riscrittura non lo è.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:082U0883:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:2796892:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:2125674:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:010G0108:2-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:076U0249:5-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:008G0012:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:005G0232:127-130": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:8949931:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:098G0451:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:4561593:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:24G00128:5-13": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:2548882:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:071U0687:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:wiki:4136501:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Le tre risposte riportano annotazioni di conteggio delle parole ('(14 parole)', '(3 parole)', '(7 parole)') che vanno rimosse; il contenuto delle risposte è corretto.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  },
+  "C:normattiva:17G00071:3-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:52:08.500135+00:00"
+  }
+ }
+}

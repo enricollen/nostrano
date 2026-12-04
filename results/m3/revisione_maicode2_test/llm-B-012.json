@@ -1,0 +1,237 @@
+{
+ "batch": "llm-B-012",
+ "esportato": "2026-11-27T19:06:47.248373+00:00",
+ "valutazioni": {
+  "B:wiki:2300818:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il passaggio afferma che la martellata è richiesta per le fustaie, ma non esclude che sia richiesta anche per altre forme di gestione. La conclusione negativa non è logicamente giustificata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:001G0429:p24:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il semplice impegno non esclude necessariamente il versamento: lo scomputo può essere totale o parziale e richiede obblighi, modalità e garanzie comunali. Andava detto che il pagamento non è necessario solo per la quota effettivamente scomputata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:098G0372:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:096G0389:p11:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La norma tutela i diritti e le prerogative, non uno «status di ente riconosciuto», e richiede anche il riconoscimento della fondatezza degli addebiti. La risposta dovrebbe essere formulata in termini di assenza di decadenza da tali diritti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:9577745:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:084U0972:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il testo impone solo di considerare gli emolumenti esenti nel calcolo delle imposte su altri redditi. Non afferma né consente di determinare con certezza un aumento dell'aliquota o dell'imposta.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:007G0224:p43:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:8702939:p17:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "La vicenda attribuisce a Emile, non al patrigno, l'ira, l'uccisione dei Martels e la trasformazione in Jeritza. La query chiama inoltre evento causale un fatto espresso direttamente nel testo senza un vero passaggio inferenziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:8767543:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio indica la sede o quartier generale a Erbil, non la sede legale. La risposta presenta quindi come attestata una nozione giuridica che il testo non fornisce.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:9259954:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "La query parla genericamente delle strutture commissionate dai Duodo: il positivo documenta i lavori alla chiesetta nel 1592-1597, mentre il negativo 1 dà un altro cantiere coerente con la domanda, le sei cappelle del 1606-1615. Per la risposta attesa serviva specificare la chiesa di San Giorgio.",
+   "dataset": "B",
+   "negativi_validi": [
+    "wiki:9259954:p1"
+   ],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:071U0687:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è formulata come una spiegazione e non indica chiaramente il soggetto. Va corretta in: «Paga la benzina chi dispone dell'autovettura, quindi l'ambasciatore o l'altro avente diritto all'uso».",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:090G0319:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è vera solo se l'elaborato insufficiente precede quello valido; la query non chiarisce l'ordine. Inoltre «Non» è un errore di forma.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:099G0396:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:099G0479:p2:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il requisito riguarda un apparecchio collettivo galleggiante gonfiabile, non un salvagente individuale, e indica la massa richiesta nella prova di galleggiabilità, non una capienza massima certificata. Il calcolo di 14,5 × 4 è comunque corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:9651553:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il calcolo dell'intervallo fra gli anni Cinquanta e il 2017 rende più appropriato il tipo «calcolo» che «implicazione». Una risposta più precisa sarebbe circa 58-67 anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:2704510:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:14G00028:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:001G0157:p21:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:normattiva:079U0376:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  },
+  "B:wiki:6159130:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il secondo «No» nella risposta è ridondante e va eliminato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:47.248373+00:00"
+  }
+ }
+}

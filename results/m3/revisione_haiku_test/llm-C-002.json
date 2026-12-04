@@ -1,0 +1,218 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T17:45:46.781559+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: il decreto è pubblicato sul Bollettino del personale del Ministero dell'interno, mentre in Gazzetta Ufficiale va solo un avviso, non il decreto. Turno 3: la domanda chiede chi forma la commissione (nomina con decreto del Capo del Dipartimento), ma la risposta descrive solo la composizione.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: refuso «insufficientente» nella riscrittura, da correggere in «insufficiente».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Turno 3: la risposta è scorretta e inventa «una al medico». Il testo dice che il certificato è rilasciato in tre copie, due delle quali prodotte dalla lavoratrice al datore di lavoro e all'istituto assicuratore, senza indicare a chi va la terza. Correzione: «Tre copie; due vanno prodotte dalla lavoratrice al datore di lavoro e all'istituto assicuratore». Turno 2: risposta incompleta (manca la sede di lavoro e l'istituto assicuratore).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «E chi gestiva la struttura per anziani?» non riprende nulla del turno 1 e introduce un argomento nuovo senza legame con la conversazione. Andrebbe collegato al contesto o l'argomento andrebbe cambiato in modo esplicito.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: la domanda chiede «strutture speciali», ma la risposta include «lotte di palle di neve», che non è una struttura. Meglio chiedere «strutture o attività».",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "riscrittura"
+   ],
+   "nota": "Turno 1: per atti dal 1 gennaio 1987 al 31 dicembre 1988 il moltiplicatore è 2, non 3 (il 3 vale per il periodo 1985-1986). Turno 3: 924.000 lire per ettaro è l'importo fissato per la prima classe, non un minimo; il minimo di 60.000 lire è previsto dal comma 2. La riscrittura «canone minimo» è quindi errata.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 3: «quel servizio» e «gli iscritti» non hanno antecedente nella conversazione, perché lo scambio di documenti non viene mai introdotto. Il turno 2 passa dal servizio universale all'autoprestazione senza alcun collegamento. Serve introdurre lo scambio di documenti nei turni precedenti e collegare i turni tra loro.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «quel responsabile» non ha antecedente, perché il comandante Schol non è introdotto prima. Turno 3: la riscrittura parla di «dopo il 1942» e di confronto con altri siti, mentre la domanda chiede il ruolo nel 1942.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «quelle non ricaricabili» si riferisce a bombole che non sono mai state menzionate nei turni precedenti. Il riferimento andrebbe esplicitato.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «quella sede» non ha antecedente, perché il turno 1 parla del Giro d'Italia. Turno 3: «quella società» non ha antecedente, perché il turno 2 parla del Centro Civico. I turni 2 e 3 sono domande scollegate. La conversazione deve svilupparsi dal turno precedente.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 2: la pesca è corretta, ma i molluschi non sono indicati come base economica: il testo dice solo che il loro sfruttamento ha prodotto accumuli di conchiglie. Risposta da correggere togliendo il riferimento ai molluschi.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 3: la risposta omette la condizione che si applica solo al personale non in possesso della patente D. La patente B con relativo CAP vale solo in questo caso.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 3: la riscrittura «se autorizza modifiche non regolari» inverte il senso. Il direttore risponde di aver ordinato o lasciato eseguire modifiche senza regolare autorizzazione. Turno 1: gli ordini di servizio devono essere scritti solo quando non si usano strumenti informatici, quindi «scritti» va precisato.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «E chi lo rilascia?» si riferisce al certificato, che non è introdotto nel turno 1. La conversazione passa dalla definizione al certificato senza un collegamento esplicito.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:45:46.781559+00:00"
+  }
+ }
+}

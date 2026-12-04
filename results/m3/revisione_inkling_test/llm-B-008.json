@@ -1,0 +1,220 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T20:26:26.874786+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo",
+    "travisa"
+   ],
+   "nota": "La risposta (encoder relativo) è corretta e supportata da 'ma non la posizione istantanea', ma il confronto va a vuoto perché il testo non descrive l'encoder assoluto: la spiegazione afferma che per l'assoluto serve un conteggio dei segnali, quando il testo dice che la posizione assoluta può essere ricavata mantenendo un costante conteggio dei segnali (il conteggio serve a ricavare l'assoluto, non è proprio dell'encoder assoluto). La domanda è di identificazione/implicazione più che confronto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "travisa"
+   ],
+   "nota": "Risposta 40 mesi errata: i corsi si svolgono per anni sette (comma 5), e i 'massimo di quattro corsi' (comma 7) riguarda solo il massimo dell'assegno speciale, non la durata dei corsi; ogni corso dura circa dieci mesi (comma 2), quindi 7 x 10 = 70 mesi, non 4 x 10 = 40. La spiegazione confonde il riferimento dei quattro corsi con la durata totale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta è corretta e plausibile (il dipinto fu trasmesso al Salaì alla morte di Leonardo), ma la catena di ragionamento è debole: la vendita dei parenti del Salaì, avvenuta dopo la morte dell'allievo, è irrilevante ai fini della domanda sul decesso di Leonardo; la conclusione discende solo dal passaggio 'alla morte di Leonardo'. Inoltre, 'era già di proprietà' esagera rispetto al passaggio al momento della scomparsa.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Approssimazione prudente ma non precisa: la data esatta del sinodo non è nota (solo il 1762), la morte è il 14 luglio 1763 e il testo aggiunge 'morendo dopo poco', suggerendo un arco temporale più breve di un anno; la formula 'circa un anno' è però una stima lecita.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta è quasi letterale nel passaggio ('richiede un tempo inferiore rispetto al carattere 9'); il ragionamento è di mera riformulazione del vantaggio pratico (velocità di trasmissione), senza salto teorico sostanziale.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo (comma 2) indica che i SISTEMI DI GESTIONE determinano l'importo del contributo e depositano il relativo importo nel proprio trust; il produttore finanzia il contributo (comma 1) ma non deposita direttamente. Inoltre il riferimento al 'sistema collettivo riconosciuto' appartiene al comma 1 (impianti incentivati già installati), non al caso dei nuovi moduli, dove la norma parla di 'proprio trust' dei sistemi di gestione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:26:26.874786+00:00"
+  }
+ }
+}

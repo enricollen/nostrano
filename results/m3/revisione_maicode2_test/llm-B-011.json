@@ -1,0 +1,225 @@
+{
+ "batch": "llm-B-011",
+ "esportato": "2026-11-27T19:06:06.780876+00:00",
+ "valutazioni": {
+  "B:normattiva:092G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:3591840:p19:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Il 2018 è citato solo come anno dei flashback, non come anno dal quale i ragazzi partono: non è quindi possibile ricavare il 2040 dal passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:3341306:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il contatto con il cinema a 17 anni precede il 1936 di un intervallo non indicato; da 1936 − 17 non si può dedurre la nascita intorno al 1919.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:25G00098:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:5814299:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La risposta è supportata, ma il passaggio parla di “paniers”, non li definisce come “fianchi rigidi”. Sarebbe più fedele chiedere cosa si usava nelle versioni precedenti ai paniers.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:004G0007:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:090G0069:p10:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "L'esonero richiede che la differenza non sia imputabile né a dolo né a colpa; la sola assenza di dolo non basta. Inoltre, in caso di eccesso oltre il 10%, la regola opera con conseguenze diverse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:1696420:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:6226294:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:011G0097:p18:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:051U0558:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:730261:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:001G0157:p26:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:3471387:p3:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "tipo"
+   ],
+   "nota": "Il risultato è corretto, ma il conteggio 7 + 2 + 1 è un calcolo, non un'implicazione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:3358512:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Dal 25 febbraio 2004 all'inizio di novembre 2012 la durata è circa 8 anni e 8 mesi, non 9; la differenza è piccola ma il calcolo andrebbe corretto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:9507189:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il passaggio colloca nel 1822 la morte dei genitori, mentre l'inizio del lavoro come istitutrice è indicato soltanto come successivo. Non si può attribuire con certezza anche quest'ultimo evento al 1822.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:3309347:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:normattiva:012G0175:p1:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:9452778:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La risposta riformula direttamente l'affermazione conclusiva del passaggio e non richiede un reale passaggio inferenziale. “Ha evitato” aggiunge inoltre un'intenzionalità non dimostrata.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  },
+  "B:wiki:2185937:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "mai-code-2",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T19:06:06.780876+00:00"
+  }
+ }
+}

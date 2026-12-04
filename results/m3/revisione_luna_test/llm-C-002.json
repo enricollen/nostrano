@@ -1,0 +1,216 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T17:59:11.503173+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La risposta omette i passaggi sulla formazione e redazione della graduatoria e sulla dichiarazione dei vincitori; inoltre il decreto è pubblicato sul Bollettino, mentre in Gazzetta Ufficiale è dato avviso della pubblicazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "La risposta è corretta; nella riscrittura del turno 3 c’è un refuso («insufficientente»).",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Il turno 2 cambia argomento senza un legame con il turno 1. Il testo non dice che la terza copia del certificato vada al medico: specifica solo che due copie sono presentate al datore di lavoro e all’istituto assicuratore.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 passa dal carnevale alla casa di riposo senza un riferimento contestuale che introduca la struttura.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 1 non sono stati menzionati gli alieni, quindi il riferimento del turno 2 alla fascia oraria in cui arrivano non dipende dal dialogo precedente.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 3 passa dal salvataggio durante la guerra alla data del Palio senza un collegamento contestuale.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 cambia argomento senza legarsi all’autoprestazione. Nel turno 3 «quel servizio» rinvia al servizio universale appena menzionato, mentre la riscrittura lo sostituisce con il servizio di scambio documenti.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 1 non introduce il comandante Schol né un responsabile del campo, quindi il riferimento del turno 2 non è risolvibile dal dialogo.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 1 non è stata menzionata l’unità soccorsa, perciò il riferimento del turno 2 all’esplosione non dipende dal dialogo.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce una sede non menzionata nel turno 1 e il turno 3 passa a una società sportiva senza un antecedente nella conversazione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 introduce i vecchi certificati da sostituire, non menzionati nel turno 1; il riferimento del turno 3 dipende invece dal tema introdotto lì.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il passaggio parla di modifiche al progetto non disposte dal direttore, non necessariamente di modifiche prive della sua autorizzazione; la riscrittura del turno 2 restringe e altera la condizione.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "riscrittura"
+   ],
+   "nota": "Il turno 1 definisce una nave, non introduce un certificato a cui possa riferirsi «lo» nel turno 2. La riscrittura aggiunge autonomamente il certificato e cambia il riferimento implicito della domanda.",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "gpt-6-luna",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:59:11.503173+00:00"
+  }
+ }
+}

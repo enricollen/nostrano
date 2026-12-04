@@ -1,0 +1,222 @@
+{
+ "batch": "llm-C-002",
+ "esportato": "2026-11-27T16:16:06.031332+00:00",
+ "valutazioni": {
+  "C:normattiva:012G0100:6-7": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:090G0319:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nella riscrittura del turno 3 c'è un refuso ('insufficientente'). Per il resto la voce è valida.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:076U1026:5-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta",
+    "inventato"
+   ],
+   "nota": "Turno 3: «una al medico» non è nel passaggio. Il testo dice che due copie vanno prodotte dalla lavoratrice al datore di lavoro e all'istituto assicuratore. Le tre copie non sono assegnate al medico, e «due alla lavoratrice» confonde il ruolo. Correzione: tre copie, due da produrre a cura della lavoratrice al datore di lavoro e all'istituto assicuratore.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:1234352:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «la struttura per anziani» non ha antecedente nel turno 1, che parlava del carnevale. La riscrittura aggiunge la casa di riposo «Alberto Gori» senza che il contesto lo giustifichi. Il salto di argomento è brusco, ma risposte e riscritture sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:4153293:2-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «arrivano» non ha antecedente, perché il turno 1 parlava di strutture invernali e non di alieni. La riscrittura introduce gli alieni senza alcun appiglio nella conversazione. Servirebbe un turno 1 sugli alieni, oppure una domanda che li nomini.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:094G0688:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Le riscritture dei turni 1 e 2 spostano un poco il significato. Il turno 1 restringe a «esecuzione della convenzione» ciò che l'utente chiede come soccorso in mare. Il turno 2 aggiunge la condizione «se sono presenti mezzi della Marina o delle Capitanerie», che l'utente non ha posto. Le risposte sono corrette secondo i passaggi.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:098G0302:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Turno 1: per gli atti del 1987-1988 il moltiplicatore è 2, non 3 (la sequenza è 6, 4, 3,5, 3, 2, 1,5 per i periodi successivi). Turno 3: 924.000 lire/ettaro è il canone fissato per la prima classe, non il «minimo». Il minimo di 60.000 lire riguarda l'importo annuo complessivo, quindi domanda e risposta non combaciano.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:2453048:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 3: «la gara dei quartieri» è una domanda autonoma, poiché cambia argomento e non dipende dal contesto. Risposta e riscrittura sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:099G0343:7-11": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 3: «quel servizio» e «gli iscritti» seguono naturalmente il turno 2 (servizio universale), mentre la riscrittura si riferisce allo scambio di documenti del turno 1. La riscrittura non coincide con la domanda nel contesto. Anche «operatore principale» nel turno 2 è vago.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:1442357:0-4": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «quel responsabile» non ha antecedente, perché il turno 1 non nomina alcun comandante. La riscrittura introduce Schol da sola. Nel turno 3 la riscrittura aggiunge «rispetto ad altri siti europei», non richiesto. «ebrei olandesi» nella risposta è un'aggiunta rispetto al passaggio.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:25G00098:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:3471387:3-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «l'unità soccorsa» non ha antecedente nel turno 1, che non menziona la Palestro. La riscrittura la introduce con le informazioni del passaggio. Risposte corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:099G0479:2-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:1809517:3-5": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turni 2 e 3: «quella sede» e «quella società» non hanno antecedenti, perché il turno 1 parlava del Giro d'Italia. Le riscritture introducono il Centro Civico della cascina Maséé e l'Albatese Atletica, che nel contesto non compaiono. La conversazione è un insieme di domande slegate con pronomi vuoti.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:8082144:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:099G0079:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:18G00074:2-13": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:005G0218:4-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2: «questa funzione di raccolta dati» non è introdotta nei turni precedenti e il salto da P2 a P1 è poco naturale. La riscrittura risolve il riferimento e la risposta è corretta.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:normattiva:005G0085:1-6": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "innaturale"
+   ],
+   "nota": "Turno 2: «lo» non ha antecedente, poiché il turno 1 definiva solo la nave ro-ro esistente e il certificato non è stato nominato. La riscrittura introduce il «certificato di conformità» senza supporto nella conversazione. Il turno 3 dipende dal turno 2 e resta ambiguo.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  },
+  "C:wiki:2004127:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 2: la riscrittura aggiunge «dopo le riparazioni a Boston», che l'utente non ha detto, anche se è coerente con P1. Turno 3: «fatto controverso» è vago. Le risposte sono corrette.",
+   "dataset": "C",
+   "revisore": "claude-sonnet-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T16:16:06.031332+00:00"
+  }
+ }
+}

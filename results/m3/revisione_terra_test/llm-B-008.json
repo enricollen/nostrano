@@ -1,0 +1,256 @@
+{
+ "batch": "llm-B-008",
+ "esportato": "2026-11-27T18:04:55.325161+00:00",
+ "valutazioni": {
+  "B:wiki:476598:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "travisa",
+    "tipo"
+   ],
+   "nota": "La risposta è esplicita, senza confronto. La spiegazione attribuisce erroneamente il conteggio all'encoder assoluto anziché a quello relativo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:088G0351:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Quattro è il massimo dei corsi con assegno, non della frequenza: questa può proseguire e i corsi si svolgono per sette anni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:2704510:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'opera divenne proprietà di Salaì alla morte di Leonardo: non si deduce che fosse già sua prima, né che fosse esclusa dalla collezione di Leonardo al momento della morte.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:2004127:p2:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:17G00130:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Va precisato che le indicazioni devono comprovare la sussistenza del segreto industriale: non tutti i dati tecnici sono automaticamente protetti.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:010G0248:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La regola è esplicita e la risposta omette l'eccezione: se la certificazione negativa riguarda solo singole clausole, il contratto può essere sottoscritto senza efficacia di tali clausole.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:2229637:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Manca la data del sinodo: circa un anno è solo una stima, poiché l'intervallo effettivo può variare approssimativamente da sei a diciotto mesi.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:5106481:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "Il vantaggio di trasmissione è già enunciato esplicitamente come motivo della sostituzione.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:14G00028:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "tipo"
+   ],
+   "nota": "La domanda riprende direttamente la regola e non presenta un caso concreto a cui applicarla.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:5646488:p0:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Meglio rispondere «circa dieci anni»: il trasferimento avvenne quando aveva dieci anni, non necessariamente al compimento esatto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:005G0218:p5:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La nave non è caratterizzata abbastanza: occorre specificare che rientra nell'ambito del decreto, è diretta a un porto nazionale e che la destinazione è nota alla partenza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:011G0012:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "L'influenza della gravità è esplicita; inoltre il testo non garantisce che due imprese con infrazioni di diversa gravità abbiano necessariamente classificazioni diverse.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:9452778:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "È la società petrolifera a sostenere l'APPG, non viceversa. Il potenziale conflitto è già descritto nel passaggio.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:083U0230:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:001G0339:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca",
+    "risposta"
+   ],
+   "nota": "La garanzia su posizione giuridica e trattamento economico è esplicita; «non cambia nulla» è inoltre troppo ampio rispetto al testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:098G0261:p24:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il testo vieta oneri aggiuntivi rispetto alle commissioni per operazioni analoghe; non stabilisce che il costo debba essere identico.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:076U1026:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La domanda generalizza a qualsiasi documentazione medica dopo la fine del contratto. Va specificato il caso della certificazione relativo alla tutela della gravidanza.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:wiki:916794:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "L'iscrizione al PCI nel 1970 è riportata direttamente: il calcolo proposto non è necessario.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:20G00136:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde"
+   ],
+   "nota": "Per i nuovi moduli il deposito è effettuato dai sistemi di gestione nel proprio trust; il testo non dice che il produttore debba depositare direttamente in un sistema collettivo riconosciuto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  },
+  "B:normattiva:099G0343:p19:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Precisare che si tratta di servizi postali e di sanzioni amministrative. Senza il settore, anche il primo negativo risponde al confronto, indicando massimi uguali.",
+   "dataset": "B",
+   "negativi_validi": [
+    "normattiva:010G0049:p9"
+   ],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:04:55.325161+00:00"
+  }
+ }
+}

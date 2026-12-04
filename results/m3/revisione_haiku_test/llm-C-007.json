@@ -1,0 +1,218 @@
+{
+ "batch": "llm-C-007",
+ "esportato": "2026-11-27T17:47:24.879020+00:00",
+ "valutazioni": {
+  "C:wiki:8706523:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura",
+    "non_dipendente"
+   ],
+   "nota": "Il turno 2 domanda 'E contro chi vinse quella finale l'anno successivo?', ma dal turno 1 (Gosei 2020) l'anno successivo sarebbe il 2021; la riscrittura invece riporta la finale dell'Honinbo 2023, che non è collegata al turno 1. Correggere la riscrittura del turno 2 in modo coerente con il turno 1 (es. 'Contro chi ha perso Ryō Ichiriki nella finale del Gosei dell'anno successivo?'). Il turno 3 chiama 'finale' la partita per il bronzo: il 4-1 è il risultato della squadra giapponese contro Taiwan, non una finale vinta da Ichiriki.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:007G0213:5-6": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 2 il 'suo referente locale' si riferisce, nel turno 1, al punto di contatto nazionale, che non è locale. La riscrittura lo interpreta come agente di sicurezza del porto: plausibile, ma il collegamento andrebbe reso esplicito.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:095G0405:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:4190883:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 chiede 'E con chi firmò l'anno dopo?' rispetto al contratto del febbraio 2009 (quindi nel 2010), ma la riscrittura chiede della firma del 3 settembre 2012 con i Raiders, che non è l'anno successivo. Correggere la riscrittura in modo coerente con la domanda, oppure cambiare la domanda in 'E con chi firmò nel 2012?'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:6062456:1-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Il contenuto della risposta del turno 2 è corretto, ma il verbo è sbagliato: 'Produca opere' va corretto in 'Produsse opere' (errore di forma).",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:1454224:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "Nel turno 2 la risposta 'ascesa al potere di Braganza' è un'interpretazione: il testo dice che Braganza è ora il primo uomo alla corte, senza parlare di una presa del potere. Nel turno 3 il pronome 'lui' non ha un antecedente chiaro nei turni precedenti; la riscrittura lo risolve, ma sarebbe meglio citare Federico III nella domanda.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:008G0046:0-1": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_dipendente",
+    "innaturale"
+   ],
+   "nota": "Nel turno 2 'E con quale cadenza esce su carta stampata?' non ha un antecedente nel turno 1, che parla della dichiarazione alla SIAE e non di un elenco pubblicato. La riscrittura, sulla pubblicazione semestrale in Gazzetta Ufficiale, è corretta, ma la conversazione non è coerente. Riformulare il turno 2 come 'E con quale cadenza viene pubblicato l'elenco degli aventi diritto non identificati?'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:2460329:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Nel turno 1 la risposta aggiunge 'dalla presentazione dell'istanza' come punto di partenza dei 90 giorni, che nel testo non è precisato. Il turno 3 riporta solo uno degli elementi richiesti, perché l'elenco nel passaggio è troncato; la risposta resta valida.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:16G00215:6-8": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:1068529:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "La riscrittura del turno 3 inserisce 'prima della fine del 1517', che non è nel testo: la Satira II risale alla fine del 1517 e il viaggio a Roma avviene 'dopo' la sua stesura. Meglio: 'Per quale motivo l'autore intraprese un viaggio a Roma alla fine del 1517?'.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:701053:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:099G0374:15-16": {
+   "voto": "accettabile",
+   "motivi": [
+    "inventato"
+   ],
+   "nota": "Nel turno 3 la risposta definisce la nuova formulazione 'più ampia' come se fosse un dato del testo: il testo dice solo che la norma riguarda 'i centri di ricerca scientifica e tecnologica, con particolare riguardo' a quelli produttivi. L'interpretazione è plausibile ma non letterale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:093G0157:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 2 'E se decide di non usarla?' ha un pronome senza antecedente nel turno 1, che non menziona la richiesta nominativa. La riscrittura chiarisce la domanda, ma la conversazione non è del tutto naturale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:009G0143:4-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Nel turno 1 la riscrittura dice 'sopra le 10 tonnellate', mentre il testo dice 'pari o superiori a 10 tonnellate': il limite è inesatto. Nel turno 2 'pena' e nel turno 3 'multa' non corrispondono al termine 'sanzione amministrativa pecuniaria' usato dal testo.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:3054293:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:1366617:1-3": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Turno 1: il testo dice che i socialdemocratici locali di Brema hanno rifiutato di trasportare la colonna, non quelli di Amburgo. La domanda e la riscrittura devono riferirsi ai socialdemocratici di Brema. La risposta sul pretesto del crumiraggio è corretta.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:9820136:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Nel turno 3 'quella commissione' non ha un antecedente nella conversazione: la commissione è citata solo nel passaggio P2 e non nelle risposte precedenti. La riscrittura la nomina correttamente, ma il riferimento è poco naturale.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:001G0305:1-2": {
+   "voto": "sbagliato",
+   "motivi": [
+    "riscrittura"
+   ],
+   "nota": "Il turno 2 chiede 'E per chi invece non vale questa regola?' dopo un turno sul termine di tre mesi per il personale di Trento. La riscrittura passa invece al ruolo locale di Bolzano, cambiando l'argomento. Correggere la riscrittura in modo coerente con il turno 1, oppure ritoccare la domanda in modo che riguardi Bolzano.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:wiki:4119375:1-5": {
+   "voto": "accettabile",
+   "motivi": [
+    "innaturale"
+   ],
+   "nota": "Nel turno 3 'l'associazione di cui parliamo' presuppone un'associazione mai menzionata nei turni precedenti, che riguardavano il ponte di ferro e i mammiferi. La riscrittura la identifica correttamente, ma il passaggio è brusco.",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  },
+  "C:normattiva:007G0224:36-43": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "claude-haiku-5.5",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T17:47:24.879020+00:00"
+  }
+ }
+}

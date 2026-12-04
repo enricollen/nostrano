@@ -1,0 +1,195 @@
+{
+ "batch": "llm-C-001",
+ "esportato": "2026-11-27T20:47:24.748868+00:00",
+ "valutazioni": {
+  "C:wiki:5872390:0-2": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2 usa il pronome «lui» senza un antecedente esplicito nella conversazione (nessuno ha nominato Frank): la domanda è ambigua, sebbene il riscrittura «il protagonista» la chiarisca e la risposta sia corretta.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:098G0382:5-6": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:086U0008:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:22G00077:1-2": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:16G00161:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:011G0012:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:2405549:14-15": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:4216792:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:099G0567:49-90": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:094G0516:8-11": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:15G00201:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:8755177:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:575313:0-1": {
+   "voto": "accettabile",
+   "motivi": [
+    "non_dipendente"
+   ],
+   "nota": "Turno 2 usa «il turno successivo» senza un referente preciso nella conversazione (non è menzionato il percorso del Qatar); la riscrittura specifica e la risposta sono corrette.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:095G0011:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:1366617:3-4": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:8030083:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:24G00060:6-14": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:wiki:5646488:0-1": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:083U0230:1-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "risposta"
+   ],
+   "nota": "La domanda collega la vecchia scadenza ai divieti di assunzione nei porti, ma il comma citato (12°) in P1 non riguarda esplicitamente l'assunzione; la risposta (1 gennaio 1983) è tecnicamente corretta per quel comma.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  },
+  "C:normattiva:007G0217:2-3": {
+   "voto": "accettabile",
+   "motivi": [
+    "riscrittura",
+    "risposta"
+   ],
+   "nota": "Turno 3 collega la soglia di 500 euro ai «veicoli non assicurati»: nel testo la soglia si applica al caso di cui alla lettera a) con danni gravi alla persona; per i casi b), d-bis) e d-ter) (incl. veicolo privo di assicurazione) il risarcimento per danni alle cose è dovuto senza soglia. Risposta completa ma condizione mancante.",
+   "dataset": "C",
+   "revisore": "inkling-2-mini",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T20:47:24.748868+00:00"
+  }
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "batch": "llm-B-014",
+ "esportato": "2026-11-27T18:08:26.330178+00:00",
+ "valutazioni": {
+  "B:wiki:3471387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta"
+   ],
+   "nota": "Il rancore del re non dimostra una sua convinzione di colpevolezza né che il tribunale abbia escluso il pericolo percepito dal sovrano.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:005G0218:p4:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "ricerca"
+   ],
+   "nota": "L'esclusiva riguarda la funzione di monitoraggio e informazione disciplinata dal decreto, non qualsiasi raccolta di informazioni sul traffico. Inoltre l'esclusiva è esplicita nel testo.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:1163749:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:4449387:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "ricerca"
+   ],
+   "nota": "La durata inferiore a un anno è già esplicita. Per richiedere un calcolo si potrebbe domandare il numero di giorni trascorsi tra le date.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:048U0334:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il passo parla delle pensioni straordinarie alle vedove dei Mille di Marsala, non di una battaglia. Il moltiplicatore venti è inoltre scritto esplicitamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:1732038:p3:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:16G00119:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "Non è specificato che il professore insegni nella scuola né che il museo rientri nell'ambito della disposizione. Inoltre il documento richiesto ai docenti a termine è indicato direttamente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:004G0007:p2:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "non_risponde",
+    "ricerca"
+   ],
+   "nota": "La norma riguarda la sospensione del collegamento e una specifica insegna, non qualsiasi blocco di accesso o insegna aziendale; il divieto di esposizione è esplicito.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:2548882:p1:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "La spiegazione colloca erroneamente il 1912 nell'anno precedente alla fondazione: è l'anno della fondazione, mentre la raccolta inizia nel 1913.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:7757324:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "travisa"
+   ],
+   "nota": "Essere la prima società calcistica non esclude necessariamente che esistessero prima squadre informali. La domanda dovrebbe riferirsi alle società calcistiche.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:24G00060:p6:0": {
+   "voto": "accettabile",
+   "motivi": [
+    "travisa"
+   ],
+   "nota": "Il testo richiede che modifica o abrogazione siano esplicite; non specifica necessariamente una citazione formale della disposizione precedente.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:004G0066:p82:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:1800446:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "risposta",
+    "non_risponde"
+   ],
+   "nota": "Il passo associa T all'alta potenza, non alle correnti alte, e non dice che T debba essere la prima lettera del codice.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:052U0438:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il passo riguarda il completamento di programmi di riassestamento, non necessariamente lavori nelle fabbriche; la somministrazione di sei miliardi è esplicita e il suo carattere aggiuntivo non è precisato.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:8443465:p0:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:011G0097:p12:0": {
+   "voto": "corretto",
+   "motivi": [],
+   "nota": "",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:9804824:p3:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "risposta"
+   ],
+   "nota": "Il passo non definisce l'anandamide un ormone né prescrive di intervenire sui suoi livelli. Riporta un'associazione fra livelli estremi e maggiore rischio di aborto.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:wiki:2684001:p1:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "inventato",
+    "travisa",
+    "ricerca"
+   ],
+   "nota": "Il testo attribuisce la scelta all'età e alla malattia, senza indicare un fattore principale o un'impossibilità di girare a Dublino; non specifica che la malattia fosse fisica.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:093G0591:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "L'assenza di altri dispositivi non esclude il possesso di una casella elettronica, alternativa al terminale fax. Occorre specificare anche l'assenza dei requisiti di abbonamento o casella.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  },
+  "B:normattiva:092G0136:p0:0": {
+   "voto": "sbagliato",
+   "motivi": [
+    "non_risponde",
+    "risposta"
+   ],
+   "nota": "La conversione prevista riguarda impianti da benzina normale con piombo a super senza piombo. Inoltre due mesi non equivalgono sempre a sessanta giorni.",
+   "dataset": "B",
+   "negativi_validi": [],
+   "revisore": "gpt-6.1-terra",
+   "prompt": "R-v1",
+   "aggiornato": "2026-11-27T18:08:26.330178+00:00"
+  }
+ }
+}
