@@ -201,6 +201,18 @@ decisions (Section~\ref{sec:construction}).}
 \section{Building Nostrano}
 \label{sec:construction}
 
+Figure~\ref{fig:pipeline} summarises the pipeline; the rest of this section describes
+each stage.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/pipeline.pdf}
+\caption{The Nostrano pipeline. Copper boxes use the generator (Qwen 3.8 27B) as writer
+or judge; green boxes are the retrieval and reranking models that mine and score the
+negatives. Every stage ran on one RTX 3090.}
+\label{fig:pipeline}
+\end{figure}
+
 \subsection{Corpus}
 
 \textbf{Sources.} Italian Wikipedia (dump \texttt{20231101.it}) and the national
@@ -747,7 +759,20 @@ batch 32 is 0.6\,GB.}
 Setaccio is the fastest model with a public mean above 0.66 (Table~\ref{tab:speed}):
 2.3$\times$ faster than bge-reranker-v2-m3 on CPU and 1.5$\times$ on GPU, and 4.3$\times$
 faster than Nemotron-3.5-Rerank-1B on GPU. The models that are faster on CPU all have a
-public mean of 0.658 or lower (1.7--7.3\,s per query).
+public mean of 0.658 or lower (1.7--7.3\,s per query). Figure~\ref{fig:tradeoff} puts
+quality and CPU cost together.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/rerankers.pdf}
+\caption{Quality against CPU cost for the rerankers of Table~\ref{tab:rerankers}. Marker
+area grows with the parameter count. The dashed line is the best public mean reachable
+within each CPU budget: Setaccio lies on it, between faster but clearly weaker models and
+bge-reranker-v2-m3, which is 2.3$\times$ slower. Models above 650M parameters were not
+timed on CPU and are shown on the right by quality only. Setaccio v1 is omitted;
+bge-reranker-v2-m3-italian and the osiria MiniLM overlap the models they derive from.}
+\label{fig:tradeoff}
+\end{figure}
 
 \subsection{Contamination}
 \label{sec:contamination}

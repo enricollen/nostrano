@@ -11,7 +11,11 @@ export PATH="$HOME/.TinyTeX/bin/x86_64-linux:$PATH"   # if you use TinyTeX
 make            # -> nostrano.pdf (two pdflatex passes)
 make clean
 make arxiv      # -> nostrano-arxiv.tar.gz, ready to upload
+make figures    # regenerate figures/*.pdf with matplotlib (via uv)
 ```
+
+The two figures are vector PDFs produced by `figures/make_figures.py`; the reranker
+plot reads `results/reranker/rapporto.md`.
 
 Packages: `article`, `natbib`, `booktabs`, `tabularx`, `caption`, `microtype`,
 `hyperref`, `geometry`, `lmodern`, `hyphenat`, `babel`, `graphicx`.

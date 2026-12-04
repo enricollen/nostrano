@@ -88,6 +88,11 @@
 !/paper/README.md
 !/paper/Makefile
 !/paper/nostrano.tex
+!/paper/figures/
+/paper/figures/*
+!/paper/figures/make_figures.py
+!/paper/figures/pipeline.pdf
+!/paper/figures/rerankers.pdf
 
 # documents
 !/cards/
