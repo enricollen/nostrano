@@ -1,0 +1,214 @@
+{
+  "ricampionamenti": 10000,
+  "metrica": "nDCG@10",
+  "nostrano vs e5-small": {
+    "NanoBEIR-it": {
+      "base": 0.5328,
+      "affinato": 0.527,
+      "guadagno": -0.0058,
+      "ic95": [
+        -0.0204,
+        0.0086
+      ],
+      "p_unilaterale": 0.7848
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.8044,
+      "affinato": 0.7881,
+      "guadagno": -0.0163,
+      "ic95": [
+        -0.0524,
+        0.0197
+      ],
+      "p_unilaterale": 0.8086
+    },
+    "JuriFindIT": {
+      "base": 0.4478,
+      "affinato": 0.47,
+      "guadagno": 0.0222,
+      "ic95": [
+        -0.0133,
+        0.0588
+      ],
+      "p_unilaterale": 0.11
+    },
+    "MLDR-it": {
+      "base": 0.4084,
+      "affinato": 0.4708,
+      "guadagno": 0.0624,
+      "ic95": [
+        0.0298,
+        0.0968
+      ],
+      "p_unilaterale": 0.0
+    }
+  },
+  "lighton vs e5-small": {
+    "NanoBEIR-it": {
+      "base": 0.5328,
+      "affinato": 0.5537,
+      "guadagno": 0.0209,
+      "ic95": [
+        0.0091,
+        0.0329
+      ],
+      "p_unilaterale": 0.0002
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.8044,
+      "affinato": 0.7637,
+      "guadagno": -0.0407,
+      "ic95": [
+        -0.0715,
+        -0.0112
+      ],
+      "p_unilaterale": 0.9972
+    },
+    "JuriFindIT": {
+      "base": 0.4478,
+      "affinato": 0.4872,
+      "guadagno": 0.0394,
+      "ic95": [
+        0.0087,
+        0.071
+      ],
+      "p_unilaterale": 0.0054
+    },
+    "MLDR-it": {
+      "base": 0.4084,
+      "affinato": 0.4747,
+      "guadagno": 0.0663,
+      "ic95": [
+        0.0371,
+        0.0978
+      ],
+      "p_unilaterale": 0.0
+    }
+  },
+  "nickprock vs e5-small": {
+    "NanoBEIR-it": {
+      "base": 0.5328,
+      "affinato": 0.4949,
+      "guadagno": -0.0379,
+      "ic95": [
+        -0.0525,
+        -0.0236
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.8044,
+      "affinato": 0.7666,
+      "guadagno": -0.0378,
+      "ic95": [
+        -0.0685,
+        -0.0076
+      ],
+      "p_unilaterale": 0.9938
+    },
+    "JuriFindIT": {
+      "base": 0.4478,
+      "affinato": 0.428,
+      "guadagno": -0.0197,
+      "ic95": [
+        -0.0501,
+        0.0111
+      ],
+      "p_unilaterale": 0.8956
+    },
+    "MLDR-it": {
+      "base": 0.4084,
+      "affinato": 0.4183,
+      "guadagno": 0.0099,
+      "ic95": [
+        -0.0198,
+        0.0399
+      ],
+      "p_unilaterale": 0.2502
+    }
+  },
+  "nostrano vs lighton": {
+    "NanoBEIR-it": {
+      "base": 0.5537,
+      "affinato": 0.527,
+      "guadagno": -0.0267,
+      "ic95": [
+        -0.039,
+        -0.0141
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.7637,
+      "affinato": 0.7881,
+      "guadagno": 0.0244,
+      "ic95": [
+        -0.0032,
+        0.0523
+      ],
+      "p_unilaterale": 0.0422
+    },
+    "JuriFindIT": {
+      "base": 0.4872,
+      "affinato": 0.47,
+      "guadagno": -0.0172,
+      "ic95": [
+        -0.0467,
+        0.0116
+      ],
+      "p_unilaterale": 0.8812
+    },
+    "MLDR-it": {
+      "base": 0.4747,
+      "affinato": 0.4708,
+      "guadagno": -0.0039,
+      "ic95": [
+        -0.0269,
+        0.0185
+      ],
+      "p_unilaterale": 0.6336
+    }
+  },
+  "nostrano vs nickprock": {
+    "NanoBEIR-it": {
+      "base": 0.4949,
+      "affinato": 0.527,
+      "guadagno": 0.0321,
+      "ic95": [
+        0.0197,
+        0.0446
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.7666,
+      "affinato": 0.7881,
+      "guadagno": 0.0215,
+      "ic95": [
+        -0.0078,
+        0.0501
+      ],
+      "p_unilaterale": 0.0758
+    },
+    "JuriFindIT": {
+      "base": 0.428,
+      "affinato": 0.47,
+      "guadagno": 0.042,
+      "ic95": [
+        0.0088,
+        0.0758
+      ],
+      "p_unilaterale": 0.0076
+    },
+    "MLDR-it": {
+      "base": 0.4183,
+      "affinato": 0.4708,
+      "guadagno": 0.0525,
+      "ic95": [
+        0.025,
+        0.0809
+      ],
+      "p_unilaterale": 0.0
+    }
+  }
+}

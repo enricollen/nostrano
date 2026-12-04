@@ -1,0 +1,138 @@
+{
+  "paraphrase-multilingual-MiniLM-L12-v2@128": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.4018
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.4822,
+      "recall@100": 0.815
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.2891,
+      "recall@100": 0.5466
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.2216,
+      "recall@100": 0.48
+    }
+  },
+  "multilingual-e5-small": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5327
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.8044,
+      "recall@100": 0.975
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.4478,
+      "recall@100": 0.6611
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.4084,
+      "recall@100": 0.69
+    }
+  },
+  "granite-embedding-107m-multilingual": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5004
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.6121,
+      "recall@100": 0.925
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.3478,
+      "recall@100": 0.6344
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.4218,
+      "recall@100": 0.67
+    }
+  },
+  "modernbert-6L-stage2": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.3389
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.328,
+      "recall@100": 0.63
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.2007,
+      "recall@100": 0.4804
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.2329,
+      "recall@100": 0.45
+    }
+  },
+  "e5-small-nostrano-stage1": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5277
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.8001,
+      "recall@100": 1.0
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.4647,
+      "recall@100": 0.7004
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.4721,
+      "recall@100": 0.7
+    }
+  },
+  "e5-small-nostrano-stage2": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5386
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.8483,
+      "recall@100": 0.99
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.4838,
+      "recall@100": 0.7047
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.4611,
+      "recall@100": 0.725
+    }
+  },
+  "granite-107m-nostrano-stage1": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5004
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.6376,
+      "recall@100": 0.94
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.3558,
+      "recall@100": 0.6548
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.412,
+      "recall@100": 0.68
+    }
+  },
+  "granite-107m-nostrano-stage2": {
+    "NanoBEIR-it": {
+      "ndcg@10": 0.5017
+    },
+    "NanoMuPLeR-it": {
+      "ndcg@10": 0.6479,
+      "recall@100": 0.94
+    },
+    "JuriFindIT": {
+      "ndcg@10": 0.3589,
+      "recall@100": 0.6623
+    },
+    "MLDR-it": {
+      "ndcg@10": 0.418,
+      "recall@100": 0.685
+    }
+  }
+}

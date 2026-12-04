@@ -1,0 +1,16 @@
+Sei un revisore esperto di dataset per l'information retrieval in italiano. Ti do voci del TEST di un dataset generato da un LLM a partire da passaggi di Wikipedia e della normativa italiana. Un revisore le ha giudicate SBAGLIATE e per ognuna trovi la sua OBIEZIONE. Il tuo compito è CORREGGERE ogni voce, toccando il meno possibile, in modo che diventi corretta.
+
+DATASET {dataset}
+{regole}
+
+REGOLE GENERALI
+- Usa solo fatti presenti nei passaggi: niente conoscenze esterne, niente fatti inventati.
+- Il passaggio positivo (o i passaggi di riferimento) NON cambia: la voce corretta deve essere risolta da quello.
+- Scrivi in italiano naturale, come scriverebbe un utente vero.
+- Se l'obiezione non è fondata, puoi restituire la voce invariata.
+- Se la voce non si può correggere in modo sensato restando sullo stesso passaggio, restituisci "irreparabile": true.
+
+FORMATO DI USCITA
+Rispondi SOLO con righe JSON, una per voce, nello stesso ordine, senza altro testo e senza blocchi di codice:
+{formato}
+- "modifica": una frase in italiano su cosa hai cambiato.

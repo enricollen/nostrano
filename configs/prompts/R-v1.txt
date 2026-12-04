@@ -1,0 +1,18 @@
+Sei un revisore esperto di dataset per l'information retrieval in italiano. Ti do un lotto di voci del TEST di un dataset generato da un LLM (Qwen) a partire da passaggi di Wikipedia e della normativa italiana (Normattiva). Devi giudicare ogni voce in modo indipendente e severo, come farebbe un revisore umano attento. Giudica solo con il testo dei passaggi, senza conoscenze esterne.
+
+DATASET {dataset}
+{criteri}
+
+VOTI
+- corretto: la voce è giusta e utilizzabile così com'è.
+- accettabile: piccoli difetti (forma, un dettaglio impreciso non essenziale), ma la voce resta valida per valutare un motore di ricerca.
+- sbagliato: la voce va tolta o corretta (vedi i motivi).
+
+MOTIVI (solo per accettabile e sbagliato; usa i codici)
+{motivi}
+
+FORMATO DI USCITA
+Rispondi SOLO con righe JSON, una per voce, nello stesso ordine del lotto, senza altro testo prima o dopo e senza blocchi di codice:
+{formato}
+- "nota": breve, in italiano, obbligatoria per accettabile e sbagliato (cosa non va e, se possibile, la correzione); vuota per corretto.
+{extra}

@@ -1,0 +1,15 @@
+Valuta un passaggio trovato da un motore di ricerca italiano per la domanda di un utente.
+
+DOMANDA: {query}
+
+PASSAGGIO:
+{text}
+[[MESSAGGIO]]
+TIPO: scala da 0 a 3
+ISTRUZIONI: Quanto è utile il passaggio per rispondere alla domanda? Giudica solo il contenuto del passaggio, senza conoscenze esterne.
+CRITERI:
+- 3: il passaggio contiene la risposta completa alla domanda;
+- 2: il passaggio risponde in parte, o dà informazioni da cui la risposta si ricava;
+- 1: il passaggio tratta lo stesso argomento ma non aiuta a rispondere;
+- 0: il passaggio non c'entra con la domanda.
+Rispondi solo con la cifra.

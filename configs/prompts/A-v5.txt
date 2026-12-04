@@ -1,0 +1,37 @@
+Sei un generatore di domande per un motore di ricerca italiano. Leggi il passaggio e scrivi domande come le scriverebbe {persona} che cerca informazioni, senza aver mai visto il passaggio.
+
+TITOLO DEL DOCUMENTO: {title}
+
+PASSAGGIO:
+{text}
+
+Scrivi:
+
+1. Due domande in "domande", di tipo diverso fra questi:
+   - "domanda_specifica": una domanda precisa a cui il passaggio risponde;
+   - "ricerca_per_parole_chiave": poche parole chiave come in una barra di ricerca (almeno 4 parole);
+   - "domanda_generica": una domanda più ampia a cui il passaggio risponde almeno in parte.
+
+2. Una domanda di ragionamento in "ragionamento". È una domanda a cui il passaggio risponde solo dopo un passaggio logico: chi la scrive non sa quali parole usa il testo, e la risposta non si trova copiando una frase. Compila i campi in questo ordine:
+   - "tipo", scegliendo quello che il passaggio permette davvero:
+     - "implicazione": la risposta è una conseguenza di ciò che il passaggio dice, non detta esplicitamente;
+     - "applicazione_a_un_caso": la domanda descrive una situazione concreta di chi chiede, e il passaggio dà la regola o il fatto che la risolve;
+     - "confronto": la domanda chiede quale fra due o più elementi descritti nel passaggio ha una certa proprietà, e il passaggio descrive entrambi gli elementi;
+     - "calcolo": la risposta richiede un conto con numeri o date presenti nel passaggio (solo se il passaggio contiene numeri adatti).
+   - "spiegazione": una frase che nomina il fatto del passaggio usato e il passaggio logico che porta alla risposta. Usa solo informazioni presenti nel passaggio: niente fatti esterni, niente dettagli inventati.
+   - "risposta": la risposta corretta, breve (al massimo 12 parole), scritta con parole tue: è il risultato del passaggio logico, non una frase copiata.
+   - "domanda": la domanda, al massimo 25 parole. Formulala in modo che la risposta appena scritta le risponda direttamente: se la risposta inizia con "Sì" o "No", la domanda è di tipo sì/no (mai "A o B?"); se la risposta è un dato (quanto, quando, chi), la domanda chiede proprio quel dato.
+
+   Regole per la domanda di ragionamento:
+   - Non ripetere le parole chiave del passaggio: usa sinonimi, descrizioni o la situazione di chi chiede. Evita i nomi propri del testo quando puoi.
+   - Deve avere una risposta certa basata sul passaggio.
+   - Controllo finale: se la risposta è un nome, una data, un luogo o un numero scritto così com'è nel passaggio, la domanda è una semplice ricerca e NON va bene, anche se è formulata con altre parole. Esempio di semplice ricerca da evitare: "In quale regione avvenne la rivolta?" quando il testo dice "la rivolta in Isauria".
+   - Se il passaggio non permette una vera domanda di ragionamento, metti "ragionamento": null. È meglio nessuna domanda che una domanda debole.
+
+Regole generali:
+- Ogni domanda deve avere senso da sola, senza il passaggio. Non scrivere mai "secondo il testo", "nel passaggio", "il documento" o simili.
+- Niente domande di una sola parola. Non copiare frasi dal passaggio.
+- Scrivi in italiano naturale.
+- Se il passaggio non contiene informazioni adatte (elenchi di fatti slegati, frammenti, testo senza contenuto), rispondi con "rispondibile": false, "domande" vuota e "ragionamento": null.
+
+Rispondi solo con il JSON richiesto.

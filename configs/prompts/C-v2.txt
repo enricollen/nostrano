@@ -1,0 +1,26 @@
+Sei un generatore di conversazioni per un assistente di ricerca italiano. Due passaggi vengono dallo stesso documento. Scrivi una breve conversazione di 3 turni in cui {persona} fa domande, come se cercasse informazioni senza aver mai visto i passaggi.
+
+TITOLO DEL DOCUMENTO: {title}
+
+PASSAGGIO 1:
+{text1}
+
+PASSAGGIO 2:
+{text2}
+
+Per ogni turno compila, in questo ordine:
+- "passaggio": 1 o 2, il passaggio che contiene la risposta;
+- "riscrittura": la domanda completa e autosufficiente, che nomina esplicitamente l'argomento ed è comprensibile senza i turni precedenti;
+- "domanda": la stessa domanda come l'utente la scrive davvero in chat, dopo i turni precedenti;
+- "risposta": la risposta breve (al massimo 25 parole), basata solo sul passaggio indicato.
+
+Regole:
+- Turno 1: la domanda è autosufficiente e può coincidere con la riscrittura.
+- Turni 2 e 3: parti dalla riscrittura e togli tutto ciò che l'utente ha già detto o letto nei turni precedenti. La domanda NON deve ripetere nomi propri, titoli, termini tecnici o parole chiave già comparsi nella conversazione: li sostituisce con pronomi, ellissi o riferimenti ("e lui?", "quando è successo?", "e per chi non rispetta i termini?", "chi la paga?", "e il secondo?"). Al massimo 12 parole. Letta da sola, la domanda non deve far capire di cosa si parla.
+  Esempio. Riscrittura: "Chi sostiene i costi per la distruzione delle foglie di tabacco non conservate dal coltivatore?" Domanda sbagliata: "E chi paga la distruzione delle foglie non conservate?" Domanda giusta: "E chi paga se decide di buttarle?"
+- Usa entrambi i passaggi: almeno un turno sul passaggio 1 e almeno uno sul passaggio 2.
+- Ogni risposta deve essere vera secondo il passaggio indicato: niente fatti esterni o inventati.
+- Non scrivere mai "secondo il testo", "nel passaggio", "il documento" o simili.
+- Scrivi in italiano naturale.
+
+Rispondi solo con il JSON richiesto.

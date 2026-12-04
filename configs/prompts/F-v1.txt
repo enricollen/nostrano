@@ -1,0 +1,9 @@
+Controlla una domanda generata per un motore di ricerca.
+
+PASSAGGIO:
+{text}
+
+DOMANDA: {question}
+{answer_line}
+La domanda{answer_clause} contiene solo fatti presenti nel passaggio o deducibili da esso, senza informazioni inventate, travisate o attribuite alla persona sbagliata?
+Rispondi solo «sì» o «no».

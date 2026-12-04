@@ -1,0 +1,13 @@
+Valuta un passaggio trovato da un motore di ricerca italiano per la domanda di un utente.
+
+DOMANDA: {query}
+
+PASSAGGIO:
+{text}
+[[MESSAGGIO]]
+TIPO: sì/no
+ISTRUZIONI: Il passaggio contiene la risposta alla domanda? Giudica solo il contenuto del passaggio, senza conoscenze esterne.
+CRITERI:
+- sì: chi legge solo questo passaggio può rispondere correttamente alla domanda;
+- no: la risposta manca, è incompleta in un punto essenziale, o richiede altre fonti.
+Rispondi solo «sì» o «no».

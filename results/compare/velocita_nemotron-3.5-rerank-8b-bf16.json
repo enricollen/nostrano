@@ -1,0 +1,47 @@
+{
+ "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
+ "pairs": 800,
+ "token_pairs": {
+  "p50": 488,
+  "p95": 640,
+  "max": 749,
+  "over_768": 0.0
+ },
+ "configs": [
+  {
+   "config": "base: batch 8, non ordinato, 1024",
+   "coppie_al_secondo": 7.9,
+   "vram_picco_gb": 16.33,
+   "max_diff_logit": 0.0,
+   "corr_con_base": 1.0
+  },
+  {
+   "config": "ordinato, batch 8, 1024",
+   "coppie_al_secondo": 7.9,
+   "vram_picco_gb": 16.33,
+   "max_diff_logit": 0.0071,
+   "corr_con_base": 1.0
+  },
+  {
+   "config": "ordinato, batch 16, 1024",
+   "coppie_al_secondo": 7.7,
+   "vram_picco_gb": 17.05,
+   "max_diff_logit": 0.013,
+   "corr_con_base": 0.99999
+  },
+  {
+   "config": "ordinato, batch 32, 1024",
+   "coppie_al_secondo": 5.1,
+   "vram_picco_gb": 18.5,
+   "max_diff_logit": 0.0136,
+   "corr_con_base": 0.99999
+  },
+  {
+   "config": "ordinato, batch 32, 768",
+   "coppie_al_secondo": 5.2,
+   "vram_picco_gb": 18.5,
+   "max_diff_logit": 0.0136,
+   "corr_con_base": 0.99999
+  }
+ ]
+}

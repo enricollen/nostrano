@@ -1,0 +1,130 @@
+{
+  "ricampionamenti": 10000,
+  "metrica": "nDCG@10",
+  "nostrano vs e5-small": {
+    "NanoBEIR-it": {
+      "base": 0.5328,
+      "affinato": 0.5378,
+      "guadagno": 0.0049,
+      "ic95": [
+        -0.0065,
+        0.0166
+      ],
+      "p_unilaterale": 0.2074
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.8044,
+      "affinato": 0.8511,
+      "guadagno": 0.0467,
+      "ic95": [
+        0.0158,
+        0.0784
+      ],
+      "p_unilaterale": 0.002
+    },
+    "JuriFindIT": {
+      "base": 0.4478,
+      "affinato": 0.5043,
+      "guadagno": 0.0565,
+      "ic95": [
+        0.0253,
+        0.0888
+      ],
+      "p_unilaterale": 0.0004
+    },
+    "MLDR-it": {
+      "base": 0.4084,
+      "affinato": 0.4581,
+      "guadagno": 0.0497,
+      "ic95": [
+        0.0243,
+        0.0775
+      ],
+      "p_unilaterale": 0.0002
+    }
+  },
+  "lighton vs e5-small": {
+    "NanoBEIR-it": {
+      "base": 0.5328,
+      "affinato": 0.554,
+      "guadagno": 0.0212,
+      "ic95": [
+        0.0094,
+        0.033
+      ],
+      "p_unilaterale": 0.0002
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.8044,
+      "affinato": 0.7927,
+      "guadagno": -0.0117,
+      "ic95": [
+        -0.0403,
+        0.0152
+      ],
+      "p_unilaterale": 0.7957
+    },
+    "JuriFindIT": {
+      "base": 0.4478,
+      "affinato": 0.488,
+      "guadagno": 0.0402,
+      "ic95": [
+        0.0114,
+        0.0697
+      ],
+      "p_unilaterale": 0.0027
+    },
+    "MLDR-it": {
+      "base": 0.4084,
+      "affinato": 0.453,
+      "guadagno": 0.0446,
+      "ic95": [
+        0.0131,
+        0.0766
+      ],
+      "p_unilaterale": 0.0021
+    }
+  },
+  "nostrano vs lighton": {
+    "NanoBEIR-it": {
+      "base": 0.554,
+      "affinato": 0.5378,
+      "guadagno": -0.0163,
+      "ic95": [
+        -0.0294,
+        -0.0031
+      ],
+      "p_unilaterale": 0.9915
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.7927,
+      "affinato": 0.8511,
+      "guadagno": 0.0584,
+      "ic95": [
+        0.0276,
+        0.0893
+      ],
+      "p_unilaterale": 0.0
+    },
+    "JuriFindIT": {
+      "base": 0.488,
+      "affinato": 0.5043,
+      "guadagno": 0.0163,
+      "ic95": [
+        -0.0119,
+        0.0451
+      ],
+      "p_unilaterale": 0.1315
+    },
+    "MLDR-it": {
+      "base": 0.453,
+      "affinato": 0.4581,
+      "guadagno": 0.0051,
+      "ic95": [
+        -0.0224,
+        0.0327
+      ],
+      "p_unilaterale": 0.356
+    }
+  }
+}

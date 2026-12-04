@@ -1,0 +1,74 @@
+{
+  "soglie": {
+    "ngramma_documenti": 13,
+    "ngramma_query": 8,
+    "quota_documento": 0.5
+  },
+  "NanoBEIR-it": {
+    "documenti": 51409,
+    "documenti_con_qualche_sovrapposizione": 16,
+    "documenti_contaminati": 0,
+    "query": 649,
+    "query_toccate": 1,
+    "quota_query_toccate": 0.0015,
+    "query_toccate_id": {
+      "NanoArguAna": [],
+      "NanoClimateFEVER": [],
+      "NanoDBPedia": [],
+      "NanoFEVER": [
+        "158897"
+      ],
+      "NanoFiQA2018": [],
+      "NanoHotpotQA": [],
+      "NanoMSMARCO": [],
+      "NanoNFCorpus": [],
+      "NanoNQ": [],
+      "NanoQuoraRetrieval": [],
+      "NanoSCIDOCS": [],
+      "NanoSciFact": [],
+      "NanoTouche2020": []
+    }
+  },
+  "NanoMuPLeR-it": {
+    "documenti": 10000,
+    "documenti_con_qualche_sovrapposizione": 62,
+    "documenti_contaminati": 1,
+    "query": 200,
+    "query_toccate": 0,
+    "quota_query_toccate": 0.0,
+    "query_toccate_id": {
+      "NanoMuPLeR-it": []
+    }
+  },
+  "JuriFindIT": {
+    "documenti": 20144,
+    "documenti_con_qualche_sovrapposizione": 3218,
+    "documenti_contaminati": 295,
+    "query": 179,
+    "query_toccate": 6,
+    "quota_query_toccate": 0.0335,
+    "query_toccate_id": {
+      "JuriFindIT": [
+        "q116",
+        "q127",
+        "q152",
+        "q165",
+        "q28",
+        "q97"
+      ]
+    }
+  },
+  "MLDR-it": {
+    "documenti": 10000,
+    "documenti_con_qualche_sovrapposizione": 1470,
+    "documenti_contaminati": 1,
+    "query": 200,
+    "query_toccate": 1,
+    "quota_query_toccate": 0.005,
+    "query_toccate_id": {
+      "MLDR-it": [
+        "q-it-1024"
+      ]
+    }
+  }
+}

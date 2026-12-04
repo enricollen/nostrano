@@ -1,0 +1,49 @@
+# Fonti del corpus.
+
+wiki:
+  repo: wikimedia/wikipedia
+  revision: b04c8d1ceb2f5cd4588862100d08de323dccfbaa
+  config: 20231101.it
+  license: CC-BY-SA-4.0
+  domain: generale
+
+normattiva:
+  api: https://api.normattiva.it/t/normattiva.api/bff-opendata/v1
+  vigenza: V          # testo vigente alla data di scaricamento
+  export_format: JSON
+  license: CC-BY-4.0  # dati.normattiva.it, dal 1° gennaio 2026
+  attribution: "Fonte: Normattiva (www.normattiva.it), Istituto Poligrafico e Zecca dello Stato. Testo non ufficiale."
+  domain: normativa
+  # Collezioni precompilate scelte: atti di rango primario e regolamenti moderni.
+  # Escluse: Regi decreti (lingua arcaica), DPR (47k atti, in gran parte puntuali),
+  # DL decaduti, decreti luogotenenziali.
+  collections:
+    - Codici
+    - Testi Unici
+    - Leggi costituzionali
+    - Decreti Legislativi
+    - DL e leggi di conversione
+    - Leggi finanziarie e di bilancio
+    - Atti di recepimento direttive UE
+    - Regolamenti governativi
+    - Regolamenti ministeriali
+    - Regolamenti di delegificazione
+    - DPCM
+
+anac:
+  url: https://data.open-contracting.org/en/publication/117/download?name={year}.jsonl.gz
+  license: CC-BY-4.0
+  domain: appalti
+  status: in_sospeso  # campi testuali troppo corti per passaggi da 120 parole
+
+# Corpora dei benchmark: servono solo per escludere dal nostro corpus i loro documenti.
+benchmarks:
+  mldr_it:
+    repo: Shitao/MLDR
+    file: mldr-v1.0-it/corpus.jsonl.gz
+    excludes_from: wiki
+  jurifindit:
+    repo: jurifindit/JuriFindIT
+    revision: d765a61998a0dc962a9c06394ab546b5a5ee0aa5
+    file: corpus/corpus.parquet
+    excludes_from: normattiva

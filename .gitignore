@@ -1,0 +1,101 @@
+# Whitelist: everything is ignored except the code and documents listed below.
+# Left out on purpose: shell orchestration (*.sh), working notes,
+# data and models (data/ points to /mnt/e), abandoned experiments, per-query result dumps.
+/*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/docs/
+/docs/*
+!/docs/licenze.md
+
+# library
+!/src/
+/src/nostrano/train/rewriter.py
+
+# tests
+!/tests/
+
+# configuration: corpus sources, personas, prompts used by the published data and by the test review
+!/configs/
+/configs/*
+!/configs/sources.yaml
+!/configs/personas.yaml
+!/configs/prompts/
+/configs/prompts/*
+!/configs/prompts/A-v5.txt
+!/configs/prompts/C-v2.txt
+!/configs/prompts/D-pert-v2.txt
+!/configs/prompts/D-ans-v2.txt
+!/configs/prompts/F-v1.txt
+!/configs/prompts/R-v1.txt
+!/configs/prompts/R-fix-v1.txt
+
+# scripts: dataset pipeline, test review, teacher choice, evaluations behind the published claims
+!/scripts/
+/scripts/*
+!/scripts/m1/
+!/scripts/pipeline/
+!/scripts/compare/
+!/scripts/reranker/
+!/scripts/pub/
+!/scripts/m3/
+/scripts/m3/*
+!/scripts/m3/prepare_run.py
+!/scripts/m3/report.py
+!/scripts/m4/
+/scripts/m4/*
+!/scripts/m4/train_v2.py
+!/scripts/m4/evaluate_v2.py
+!/scripts/m5/
+/scripts/m5/*
+!/scripts/m5/train.py
+!/scripts/m5/compare_data.py
+!/scripts/m5/bootstrap.py
+!/scripts/m5/benchmark.py
+!/scripts/m5/evaluate.py
+!/scripts/review/
+/scripts/review/*
+!/scripts/review/llm_review.py
+!/scripts/review/build_test_review.py
+!/scripts/review/passage_view.py
+!/scripts/review/collect_test_review.py
+!/scripts/review/template_test.html
+
+# documents
+!/scheda/
+!/results/
+/results/*
+!/results/contaminazione.json
+!/results/compare/
+/results/compare/*
+!/results/compare/rapporto.md
+!/results/compare/metriche.json
+!/results/compare/velocita_nemotron-3.5-rerank-8b-bf16.json
+!/results/m3/
+/results/m3/*
+!/results/m3/rapporto.md
+!/results/m4/
+/results/m4/*
+!/results/m4/confronto_v2.json
+!/results/m5/
+/results/m5/*
+!/results/m5/benchmark.json
+!/results/m5/bootstrap.json
+!/results/m5/confronto_dataset.json
+!/results/m5/confronto_dataset_completo.json
+!/results/reranker/
+/results/reranker/*
+!/results/reranker/rapporto.md
+!/results/reranker/bootstrap.json
+!/results/reranker/robustezza/
+/results/reranker/robustezza/*
+!/results/reranker/robustezza/rapporto.md
+!/results/reranker/robustezza/bootstrap.json
+
+# everywhere
+*.sh
+__pycache__/
+*.pyc
+.pytest_cache/

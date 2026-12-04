@@ -1,0 +1,150 @@
+{
+  "ricampionamenti": 10000,
+  "metrica": "nDCG@10",
+  "medie": {
+    "v1": {
+      "NanoBEIR-it": 0.5554,
+      "NanoMuPLeR-it": 0.9328,
+      "JuriFindIT": 0.4846,
+      "MLDR-it": 0.403
+    },
+    "v1+lighton": {
+      "NanoBEIR-it": 0.527,
+      "NanoMuPLeR-it": 0.9032,
+      "JuriFindIT": 0.4821,
+      "MLDR-it": 0.4117
+    },
+    "v1+nostrano": {
+      "NanoBEIR-it": 0.5206,
+      "NanoMuPLeR-it": 0.9386,
+      "JuriFindIT": 0.5021,
+      "MLDR-it": 0.4718
+    }
+  },
+  "v1+nostrano vs v1": {
+    "NanoBEIR-it": {
+      "base": 0.5554,
+      "affinato": 0.5206,
+      "guadagno": -0.0347,
+      "ic95": [
+        -0.0477,
+        -0.0223
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9328,
+      "affinato": 0.9386,
+      "guadagno": 0.0058,
+      "ic95": [
+        -0.011,
+        0.0211
+      ],
+      "p_unilaterale": 0.2341
+    },
+    "JuriFindIT": {
+      "base": 0.4846,
+      "affinato": 0.5021,
+      "guadagno": 0.0175,
+      "ic95": [
+        -0.0104,
+        0.0459
+      ],
+      "p_unilaterale": 0.1125
+    },
+    "MLDR-it": {
+      "base": 0.403,
+      "affinato": 0.4718,
+      "guadagno": 0.0689,
+      "ic95": [
+        0.0345,
+        0.1034
+      ],
+      "p_unilaterale": 0.0001
+    }
+  },
+  "v1+lighton vs v1": {
+    "NanoBEIR-it": {
+      "base": 0.5554,
+      "affinato": 0.527,
+      "guadagno": -0.0283,
+      "ic95": [
+        -0.0399,
+        -0.0175
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9328,
+      "affinato": 0.9032,
+      "guadagno": -0.0297,
+      "ic95": [
+        -0.0469,
+        -0.0146
+      ],
+      "p_unilaterale": 1.0
+    },
+    "JuriFindIT": {
+      "base": 0.4846,
+      "affinato": 0.4821,
+      "guadagno": -0.0026,
+      "ic95": [
+        -0.0287,
+        0.0229
+      ],
+      "p_unilaterale": 0.5696
+    },
+    "MLDR-it": {
+      "base": 0.403,
+      "affinato": 0.4117,
+      "guadagno": 0.0087,
+      "ic95": [
+        -0.0233,
+        0.0403
+      ],
+      "p_unilaterale": 0.2935
+    }
+  },
+  "v1+nostrano vs v1+lighton": {
+    "NanoBEIR-it": {
+      "base": 0.527,
+      "affinato": 0.5206,
+      "guadagno": -0.0064,
+      "ic95": [
+        -0.021,
+        0.0078
+      ],
+      "p_unilaterale": 0.8042
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9032,
+      "affinato": 0.9386,
+      "guadagno": 0.0355,
+      "ic95": [
+        0.0126,
+        0.0588
+      ],
+      "p_unilaterale": 0.0009
+    },
+    "JuriFindIT": {
+      "base": 0.4821,
+      "affinato": 0.5021,
+      "guadagno": 0.02,
+      "ic95": [
+        -0.0115,
+        0.0517
+      ],
+      "p_unilaterale": 0.1049
+    },
+    "MLDR-it": {
+      "base": 0.4117,
+      "affinato": 0.4718,
+      "guadagno": 0.0602,
+      "ic95": [
+        0.026,
+        0.0951
+      ],
+      "p_unilaterale": 0.0002
+    }
+  }
+}

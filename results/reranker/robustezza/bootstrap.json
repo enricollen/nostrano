@@ -1,0 +1,500 @@
+{
+  "nostro": "setaccio-v2",
+  "ricampionamenti": 10000,
+  "nemotron-3.5-rerank-1b": {
+    "test-A": {
+      "base": 0.9831,
+      "affinato": 0.9819,
+      "guadagno": -0.0012,
+      "ic95": [
+        -0.0108,
+        0.0083
+      ],
+      "p_unilaterale": 0.61
+    },
+    "test-B": {
+      "base": 0.9085,
+      "affinato": 0.914,
+      "guadagno": 0.0055,
+      "ic95": [
+        -0.011,
+        0.022
+      ],
+      "p_unilaterale": 0.2517
+    },
+    "NanoBEIR-it": {
+      "base": 0.6555,
+      "affinato": 0.5733,
+      "guadagno": -0.0822,
+      "ic95": [
+        -0.0989,
+        -0.0657
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9883,
+      "affinato": 0.9742,
+      "guadagno": -0.0141,
+      "ic95": [
+        -0.0294,
+        -0.0005
+      ],
+      "p_unilaterale": 0.9805
+    },
+    "JuriFindIT": {
+      "base": 0.721,
+      "affinato": 0.6301,
+      "guadagno": -0.091,
+      "ic95": [
+        -0.1222,
+        -0.0614
+      ],
+      "p_unilaterale": 1.0
+    },
+    "MLDR-it": {
+      "base": 0.5805,
+      "affinato": 0.5533,
+      "guadagno": -0.0272,
+      "ic95": [
+        -0.0593,
+        0.0038
+      ],
+      "p_unilaterale": 0.9574
+    }
+  },
+  "llama-nemotron-rerank-1b-v2": {
+    "test-A": {
+      "base": 0.9715,
+      "affinato": 0.9819,
+      "guadagno": 0.0103,
+      "ic95": [
+        -0.0018,
+        0.0238
+      ],
+      "p_unilaterale": 0.0484
+    },
+    "test-B": {
+      "base": 0.866,
+      "affinato": 0.914,
+      "guadagno": 0.048,
+      "ic95": [
+        0.0258,
+        0.071
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.6388,
+      "affinato": 0.5733,
+      "guadagno": -0.0655,
+      "ic95": [
+        -0.0834,
+        -0.0476
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9813,
+      "affinato": 0.9742,
+      "guadagno": -0.0071,
+      "ic95": [
+        -0.0223,
+        0.0066
+      ],
+      "p_unilaterale": 0.8351
+    },
+    "JuriFindIT": {
+      "base": 0.723,
+      "affinato": 0.6301,
+      "guadagno": -0.0929,
+      "ic95": [
+        -0.1292,
+        -0.059
+      ],
+      "p_unilaterale": 1.0
+    },
+    "MLDR-it": {
+      "base": 0.5672,
+      "affinato": 0.5533,
+      "guadagno": -0.0139,
+      "ic95": [
+        -0.0496,
+        0.0213
+      ],
+      "p_unilaterale": 0.7826
+    }
+  },
+  "zerank-1-small": {
+    "test-A": {
+      "base": 0.9798,
+      "affinato": 0.9819,
+      "guadagno": 0.0021,
+      "ic95": [
+        -0.0094,
+        0.0138
+      ],
+      "p_unilaterale": 0.3658
+    },
+    "test-B": {
+      "base": 0.8596,
+      "affinato": 0.914,
+      "guadagno": 0.0544,
+      "ic95": [
+        0.029,
+        0.0797
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.6289,
+      "affinato": 0.5733,
+      "guadagno": -0.0556,
+      "ic95": [
+        -0.0749,
+        -0.036
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.956,
+      "affinato": 0.9742,
+      "guadagno": 0.0182,
+      "ic95": [
+        -0.0034,
+        0.04
+      ],
+      "p_unilaterale": 0.0467
+    },
+    "JuriFindIT": {
+      "base": 0.7459,
+      "affinato": 0.6301,
+      "guadagno": -0.1159,
+      "ic95": [
+        -0.1554,
+        -0.0774
+      ],
+      "p_unilaterale": 1.0
+    },
+    "MLDR-it": {
+      "base": 0.5571,
+      "affinato": 0.5533,
+      "guadagno": -0.0037,
+      "ic95": [
+        -0.0463,
+        0.0383
+      ],
+      "p_unilaterale": 0.5687
+    }
+  },
+  "bge-reranker-v2-m3": {
+    "test-A": {
+      "base": 0.9832,
+      "affinato": 0.9819,
+      "guadagno": -0.0013,
+      "ic95": [
+        -0.0116,
+        0.0086
+      ],
+      "p_unilaterale": 0.6066
+    },
+    "test-B": {
+      "base": 0.8208,
+      "affinato": 0.914,
+      "guadagno": 0.0932,
+      "ic95": [
+        0.0688,
+        0.1187
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.6406,
+      "affinato": 0.5733,
+      "guadagno": -0.0673,
+      "ic95": [
+        -0.0843,
+        -0.0499
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9628,
+      "affinato": 0.9742,
+      "guadagno": 0.0114,
+      "ic95": [
+        -0.0034,
+        0.0266
+      ],
+      "p_unilaterale": 0.0643
+    },
+    "JuriFindIT": {
+      "base": 0.6658,
+      "affinato": 0.6301,
+      "guadagno": -0.0357,
+      "ic95": [
+        -0.0679,
+        -0.0047
+      ],
+      "p_unilaterale": 0.9866
+    },
+    "MLDR-it": {
+      "base": 0.5921,
+      "affinato": 0.5533,
+      "guadagno": -0.0388,
+      "ic95": [
+        -0.0722,
+        -0.0065
+      ],
+      "p_unilaterale": 0.9899
+    }
+  },
+  "bge-reranker-v2-m3-italian": {
+    "test-A": {
+      "base": 0.9846,
+      "affinato": 0.9819,
+      "guadagno": -0.0027,
+      "ic95": [
+        -0.0129,
+        0.0068
+      ],
+      "p_unilaterale": 0.7062
+    },
+    "test-B": {
+      "base": 0.8331,
+      "affinato": 0.914,
+      "guadagno": 0.0809,
+      "ic95": [
+        0.0576,
+        0.106
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.6371,
+      "affinato": 0.5733,
+      "guadagno": -0.0639,
+      "ic95": [
+        -0.0812,
+        -0.0466
+      ],
+      "p_unilaterale": 1.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9694,
+      "affinato": 0.9742,
+      "guadagno": 0.0048,
+      "ic95": [
+        -0.012,
+        0.0218
+      ],
+      "p_unilaterale": 0.2863
+    },
+    "JuriFindIT": {
+      "base": 0.6604,
+      "affinato": 0.6301,
+      "guadagno": -0.0303,
+      "ic95": [
+        -0.0638,
+        0.0021
+      ],
+      "p_unilaterale": 0.9672
+    },
+    "MLDR-it": {
+      "base": 0.5927,
+      "affinato": 0.5533,
+      "guadagno": -0.0394,
+      "ic95": [
+        -0.0751,
+        -0.0052
+      ],
+      "p_unilaterale": 0.9876
+    }
+  },
+  "setaccio-v1": {
+    "test-A": {
+      "base": 0.982,
+      "affinato": 0.9819,
+      "guadagno": -0.0001,
+      "ic95": [
+        -0.0065,
+        0.0072
+      ],
+      "p_unilaterale": 0.5651
+    },
+    "test-B": {
+      "base": 0.9052,
+      "affinato": 0.914,
+      "guadagno": 0.0088,
+      "ic95": [
+        -0.001,
+        0.0191
+      ],
+      "p_unilaterale": 0.0396
+    },
+    "NanoBEIR-it": {
+      "base": 0.5751,
+      "affinato": 0.5733,
+      "guadagno": -0.0018,
+      "ic95": [
+        -0.0114,
+        0.0076
+      ],
+      "p_unilaterale": 0.6471
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.97,
+      "affinato": 0.9742,
+      "guadagno": 0.0042,
+      "ic95": [
+        -0.0048,
+        0.0133
+      ],
+      "p_unilaterale": 0.1795
+    },
+    "JuriFindIT": {
+      "base": 0.6152,
+      "affinato": 0.6301,
+      "guadagno": 0.0148,
+      "ic95": [
+        -0.0039,
+        0.0347
+      ],
+      "p_unilaterale": 0.0615
+    },
+    "MLDR-it": {
+      "base": 0.5615,
+      "affinato": 0.5533,
+      "guadagno": -0.0081,
+      "ic95": [
+        -0.022,
+        0.0051
+      ],
+      "p_unilaterale": 0.8812
+    }
+  },
+  "modernbert-it-lighton": {
+    "test-A": {
+      "base": 0.9617,
+      "affinato": 0.9819,
+      "guadagno": 0.0201,
+      "ic95": [
+        0.007,
+        0.0341
+      ],
+      "p_unilaterale": 0.0009
+    },
+    "test-B": {
+      "base": 0.8036,
+      "affinato": 0.914,
+      "guadagno": 0.1104,
+      "ic95": [
+        0.0841,
+        0.1378
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.5765,
+      "affinato": 0.5733,
+      "guadagno": -0.0032,
+      "ic95": [
+        -0.018,
+        0.0121
+      ],
+      "p_unilaterale": 0.6547
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9453,
+      "affinato": 0.9742,
+      "guadagno": 0.0289,
+      "ic95": [
+        0.0105,
+        0.0482
+      ],
+      "p_unilaterale": 0.0007
+    },
+    "JuriFindIT": {
+      "base": 0.634,
+      "affinato": 0.6301,
+      "guadagno": -0.0039,
+      "ic95": [
+        -0.0327,
+        0.0247
+      ],
+      "p_unilaterale": 0.6047
+    },
+    "MLDR-it": {
+      "base": 0.5307,
+      "affinato": 0.5533,
+      "guadagno": 0.0226,
+      "ic95": [
+        -0.009,
+        0.0549
+      ],
+      "p_unilaterale": 0.0813
+    }
+  },
+  "vincolle-bert-italian": {
+    "test-A": {
+      "base": 0.7966,
+      "affinato": 0.9819,
+      "guadagno": 0.1852,
+      "ic95": [
+        0.151,
+        0.2204
+      ],
+      "p_unilaterale": 0.0
+    },
+    "test-B": {
+      "base": 0.6726,
+      "affinato": 0.914,
+      "guadagno": 0.2414,
+      "ic95": [
+        0.2059,
+        0.2777
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoBEIR-it": {
+      "base": 0.486,
+      "affinato": 0.5733,
+      "guadagno": 0.0873,
+      "ic95": [
+        0.069,
+        0.1053
+      ],
+      "p_unilaterale": 0.0
+    },
+    "NanoMuPLeR-it": {
+      "base": 0.9268,
+      "affinato": 0.9742,
+      "guadagno": 0.0474,
+      "ic95": [
+        0.0285,
+        0.0681
+      ],
+      "p_unilaterale": 0.0
+    },
+    "JuriFindIT": {
+      "base": 0.495,
+      "affinato": 0.6301,
+      "guadagno": 0.1351,
+      "ic95": [
+        0.0908,
+        0.1812
+      ],
+      "p_unilaterale": 0.0
+    },
+    "MLDR-it": {
+      "base": 0.3637,
+      "affinato": 0.5533,
+      "guadagno": 0.1896,
+      "ic95": [
+        0.1401,
+        0.2402
+      ],
+      "p_unilaterale": 0.0
+    }
+  }
+}

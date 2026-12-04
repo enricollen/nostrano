@@ -1,0 +1,16 @@
+# Profili estratti a caso per ogni chiamata, per variare stile e lessico.
+# id: descrizione inserita nel prompt
+cittadino: "un cittadino senza competenze tecniche, che scrive in modo semplice e colloquiale"
+impiegato_comunale: "un impiegato di un ufficio comunale, pratico e attento alle procedure"
+avvocato: "un avvocato, che usa un linguaggio preciso e talvolta tecnico"
+commercialista: "un commercialista, attento a scadenze, importi e adempimenti"
+studente_universitario: "uno studente universitario che prepara un esame"
+studente_superiori: "uno studente delle superiori che fa una ricerca per la scuola"
+giornalista: "un giornalista che verifica fatti e date per un articolo"
+piccolo_imprenditore: "il titolare di una piccola impresa, di fretta e diretto"
+pensionato: "un pensionato curioso, che scrive frasi complete e un po' formali"
+insegnante: "un insegnante che prepara una lezione"
+ricercatore: "un ricercatore che cerca informazioni specifiche e dettagliate"
+funzionario_appalti: "un funzionario che si occupa di gare e appalti pubblici"
+turista: "un turista italiano che si informa prima di un viaggio"
+appassionato: "un appassionato dell'argomento che conosce già le basi"

@@ -1,0 +1,37 @@
+[project]
+name = "nostrano"
+version = "0.1.0"
+description = "Nostrano, dataset nativo italiano per l'information retrieval, e Setaccio, reranker italiano addestrato su Nostrano"
+authors = [{ name = "Enrico Nello" }]
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.14",
+    "pyyaml>=6",
+    "httpx>=0.28",
+    "numpy>=2.5",
+    "pyarrow>=20",
+    "datasets>=4",
+    "ftfy>=6.3",
+    "datasketch>=1.6",
+    "bm25s>=0.2",
+    "PyStemmer>=2.2",
+    "torch==2.15.0",
+    "sentence-transformers>=5",
+    "tqdm>=4.67",
+    "lingua-language-detector>=2.1",
+    "torchvision>=0.29",
+    "accelerate>=1.1",
+    "peft>=0.22.0",
+    "einops>=0.8.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.29,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
