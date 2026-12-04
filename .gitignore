@@ -4,6 +4,7 @@
 /*
 !/.gitignore
 !/README.md
+!/LICENSE
 !/pyproject.toml
 !/uv.lock
 !/docs/
@@ -64,7 +65,13 @@
 !/scripts/review/template_test.html
 
 # documents
-!/scheda/
+!/cards/
+/cards/*
+!/cards/nostrano/
+!/cards/setaccio/
+/cards/*/*
+!/cards/nostrano/README.md
+!/cards/setaccio/README.md
 !/results/
 /results/*
 !/results/contaminazione.json
