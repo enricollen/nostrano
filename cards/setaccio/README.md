@@ -19,6 +19,10 @@ tags:
 
 # Setaccio: Italian reranker (base, 135M)
 
+<div align="center">
+  <img src="https://huggingface.co/enricollen/setaccio-reranker-base/resolve/main/assets/banner.jpg" alt="Setaccio banner" width="550">
+</div>
+
 Setaccio ("sieve" in Italian) is a cross-encoder reranker for Italian. It reorders the candidates of a first-stage retriever (BM25, a dense embedding model, or both) in search and retrieval-augmented generation (RAG) pipelines.
 
 - **Monolingual Italian, native data.** It is built on [Italian-ModernBERT-base](https://huggingface.co/DeepMount00/Italian-ModernBERT-base) and trained only on [Nostrano](https://huggingface.co/datasets/enricollen/nostrano), our Italian retrieval dataset. Nostrano is generated from texts originally written in Italian (Wikipedia and national legislation from Normattiva), not translated from English.

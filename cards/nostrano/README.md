@@ -49,6 +49,10 @@ configs:
 
 # Nostrano
 
+<div align="center">
+  <img src="https://huggingface.co/datasets/enricollen/nostrano/resolve/main/assets/banner.jpg" alt="Nostrano banner" width="550">
+</div>
+
 Nostrano ("homegrown" in Italian) is a dataset for Italian information retrieval and retrieval-augmented generation (RAG). It is built from **texts originally written in Italian**, not translated from English:
 - Italian Wikipedia;
 - national legislation from Normattiva.
