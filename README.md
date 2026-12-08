@@ -11,6 +11,7 @@ Two resources for Italian information retrieval.
 
 | What | Name |
 |---|---|
+| Paper | [Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384) (arXiv:2612.08384) |
 | Dataset (Hugging Face) | [`enricollen/nostrano`](https://huggingface.co/datasets/enricollen/nostrano) |
 | Reranker (Hugging Face) | [`enricollen/setaccio-reranker-base`](https://huggingface.co/enricollen/setaccio-reranker-base) |
 | Interactive demo | [Setaccio on Hugging Face Spaces](https://huggingface.co/spaces/enricollen/Setaccio-demo) |
@@ -33,6 +34,7 @@ The cards in `cards/` describe data, training, evaluation and limitations. In th
 | `configs/` | sources, personas, prompts |
 | `cards/` | Hugging Face cards of the dataset and of the reranker |
 | `demo/setaccio/` | browser-only reranker demo and ONNX export |
+| `paper/` | LaTeX source and figures of the preprint |
 | `results/` | reports and comparison results (in Italian) |
 | `docs/licenze.md` | dataset and model licensing notes (in Italian) |
 
@@ -43,6 +45,20 @@ The cards in `cards/` describe data, training, evaluation and limitations. In th
 - **Not in the repository:** data and model weights.
 
 Tests: `uv run pytest -q tests`.
+
+## Citation
+
+```bibtex
+@misc{nello2026nostrano,
+  title         = {Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It},
+  author        = {Nello, Enrico},
+  year          = {2026},
+  eprint        = {2612.08384},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+  url           = {https://arxiv.org/abs/2612.08384}
+}
+```
 
 ## License
 

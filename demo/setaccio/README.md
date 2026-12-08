@@ -29,7 +29,7 @@ La demo riordina solo i passaggi forniti, non cerca nuovi documenti. Gli esempi 
 
 Il modello gira nel browser con WebAssembly, senza inviare domande o passaggi a un server. Al primo utilizzo scarica la variante ONNX INT8 (~137 MB). Richiede un browser recente; i punteggi possono differire da quelli del checkpoint originale.
 
-Codice: [enricollen/nostrano](https://github.com/enricollen/nostrano/tree/main/demo/setaccio). Ispirato alla [demo di ItColBERT](https://huggingface.co/spaces/enricollen/ItColBERT-demo).
+Paper: [arXiv:2612.08384](https://arxiv.org/abs/2612.08384). Codice: [enricollen/nostrano](https://github.com/enricollen/nostrano/tree/main/demo/setaccio). Ispirato alla [demo di ItColBERT](https://huggingface.co/spaces/enricollen/ItColBERT-demo).
 
 ## Esecuzione locale
 

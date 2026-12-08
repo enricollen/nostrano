@@ -2,7 +2,8 @@
 
 Paper describing the Nostrano dataset, the controlled comparison with machine-translated
 training data, and the Setaccio reranker. Single-column LaTeX with an inline
-bibliography, like the ItColBERT preprint.
+bibliography, like the ItColBERT preprint. Published as
+[arXiv:2612.08384](https://arxiv.org/abs/2612.08384).
 
 ## Build
 

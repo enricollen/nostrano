@@ -31,6 +31,8 @@ Setaccio ("sieve" in Italian) is a cross-encoder reranker for Italian. It reorde
 - **Strongest on legal text and on reasoning questions.** On EU-law retrieval in Italian (NanoMuPLeR-it) it is on par with most 0.6–1.7B rerankers; only Nemotron-3.5-Rerank-1B is significantly better. On our test of reasoning questions it ties the best model we evaluated.
 - **Not state of the art overall.** Rerankers 4–13× larger stay ahead, especially on general-domain benchmarks (NanoBEIR-it) and on JuriFindIT. See [Limitations](#limitations).
 
+**Paper:** [Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384) (arXiv:2612.08384). It describes the dataset, the training and the full evaluation.
+
 ## Usage
 
 [Try Setaccio in the browser](https://huggingface.co/spaces/enricollen/Setaccio-demo): edit the Italian passages, compare input and reranked order, and inspect tokenization and scores. The demo runs a quantized INT8 version locally in the browser, so its scores can differ from the original checkpoint.
@@ -208,12 +210,16 @@ The weights do not contain the dataset.
 
 ## Citation
 
+If you use Setaccio, please cite the paper:
+
 ```bibtex
-@misc{nello2026setaccio,
-  author       = {Nello, Enrico},
-  title        = {Setaccio: an Italian reranker distilled on native Italian data},
-  year         = {2026},
-  publisher    = {Hugging Face},
-  howpublished = {\url{https://huggingface.co/enricollen/setaccio-reranker-base}}
+@misc{nello2026nostrano,
+  title         = {Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It},
+  author        = {Nello, Enrico},
+  year          = {2026},
+  eprint        = {2612.08384},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+  url           = {https://arxiv.org/abs/2612.08384}
 }
 ```
